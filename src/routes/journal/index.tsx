@@ -15,6 +15,30 @@ type Article = {
 
 const articles: Article[] = [
   {
+    slug: "how-much-of-your-life-do-you-spend-on-the-toilet",
+    title: "How much of your life do you spend on the toilet?",
+    date: "2026-10-09",
+    readingTime: "3 min",
+    excerpt:
+      "Seven short visits and one longer sitting come to about ten minutes a day, or 285 waking days over 75 years. The popular year and a half is best documented in a retailer's 2021 survey of half an hour a day, counted in full days.",
+  },
+  {
+    slug: "how-much-time-do-you-spend-on-homework",
+    title: "How much time do you spend on homework in a lifetime?",
+    date: "2026-10-02",
+    readingTime: "3 min",
+    excerpt:
+      "Time diaries put American children aged 6 to 17 at just under four hours of homework a week. Over twelve grades that is about 1,730 hours, or 108 waking days, against 2,340 under the 10-minute rule of ten minutes a night per grade.",
+  },
+  {
+    slug: "how-much-of-your-life-do-you-spend-waiting-in-line",
+    title: "How much of your life do you spend waiting in line?",
+    date: "2026-09-25",
+    readingTime: "3 min",
+    excerpt:
+      "A 2009 British poll put queuing at about 67 hours a year, roughly 11 minutes a day and 251 waking days over an adult life. The American 37 billion hours has no published method, and the famous five years comes from a 1988 consultancy study.",
+  },
+  {
     slug: "how-much-time-do-you-spend-on-hold",
     title: "How much time do you spend on hold in a lifetime?",
     date: "2026-09-18",
