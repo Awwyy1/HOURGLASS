@@ -132,6 +132,11 @@ export function FigureCard({ children }: { children: React.ReactNode }) {
 
 const fmtInt = (n: number) => Math.round(n).toLocaleString("en-US");
 
+/** What one counted day is: every day, a school day (180 a year) or a working day. */
+function dayWordFor(perYear: number) {
+  return perYear === 365 ? "a day" : perYear === 180 ? "a school day" : "a working day";
+}
+
 /** Days a year and years in the span, read from the figure's own steps ("× 365", "× 60"). */
 export function spanOf(data: LifeFigureData) {
   const num = (s: string) => Number(s.replace(/[^\d.]/g, ""));
@@ -169,7 +174,7 @@ function personalise(data: LifeFigureData, hours: number): LifeFigureData {
       ...data.day,
       hours,
       value: share(hours),
-      text: `of every day, at ${duration(hours)} a day.`,
+      text: `of ${perYear === 365 ? "every day" : `every ${dayWordFor(perYear).slice(2)}`}, at ${duration(hours)}.`,
     },
     year: {
       days: Math.min(365, Math.round(days)),
@@ -197,7 +202,7 @@ function cardFor(
   const sleep = slug.endsWith("-sleeping");
   const lifeYears = (data.life.years / data.day.hours) * hours;
   const days = (data.year.days / data.day.hours) * hours;
-  const dayWord = perYear === 365 ? "a day" : perYear === 180 ? "a school day" : "a working day";
+  const dayWord = dayWordFor(perYear);
   const big =
     lifeYears >= 1
       ? lifeYears.toFixed(1).replace(/\.0$/, "")
@@ -228,6 +233,7 @@ export function LifeFigure({ data, accent }: Props) {
 
   // Habits with a set time (sleep) only make sense within a band around the
   // average; the rest can go from nothing to well past it.
+  const per = dayWordFor(spanOf(data).perYear);
   const timed = data.day.start !== undefined;
   const step = base < 1 ? 1 / 12 : 0.25;
   const min = timed ? Math.floor(base / 2) : 0;
@@ -241,11 +247,14 @@ export function LifeFigure({ data, accent }: Props) {
       <div className="border border-border bg-background px-5 py-4 sm:px-6">
         <label className="block">
           <span className="flex items-baseline justify-between gap-3">
-            <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">
+            <span className="shrink-0 whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">
               Make it yours
             </span>
-            <span className="font-mono text-lg font-light tracking-tight text-foreground">
-              {duration(hours)} a day
+            <span className="text-right leading-tight">
+              <span className="whitespace-nowrap font-mono text-lg font-light tracking-tight text-foreground">
+                {duration(hours)}
+              </span>{" "}
+              <span className="whitespace-nowrap font-mono text-xs text-muted-foreground">{per}</span>
             </span>
           </span>
           <input
@@ -255,14 +264,14 @@ export function LifeFigure({ data, accent }: Props) {
             step={step}
             value={hours}
             onChange={(e) => setHours(Number(e.target.value))}
-            aria-valuetext={`${duration(hours)} a day`}
+            aria-valuetext={`${duration(hours)} ${per}`}
             className="figure-range mt-3 w-full"
           />
         </label>
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
           {mine ? (
             <>
-              Average: {duration(base)} a day.{" "}
+              Average: {duration(base)} {per}.{" "}
               <button
                 type="button"
                 onClick={() => setHours(base)}
@@ -579,7 +588,7 @@ function Why({
 export function PeriodTable({ data }: { data: LifeFigureData }) {
   const { perYear, years } = spanOf(data);
   const h = data.day.hours;
-  const dayLabel = perYear === 365 ? "a day" : perYear === 180 ? "a school day" : "a working day";
+  const dayLabel = dayWordFor(perYear);
   const hoursOf = (x: number) => (x < 10 ? x.toFixed(1).replace(/\.0$/, "") : fmtInt(x));
   const rows: [string, number][] = [
     [`Per ${dayLabel.replace(/^a /, "")}`, h],

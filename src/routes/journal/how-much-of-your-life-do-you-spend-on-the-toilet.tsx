@@ -12,7 +12,7 @@ export const Route = createFileRoute("/journal/how-much-of-your-life-do-you-spen
 
 const TITLE = "How much of your life do you spend on the toilet?";
 const DESCRIPTION =
-  "At about ten minutes a day, a person spends roughly 285 waking days on the toilet over 75 years. The popular year and a half counts half an hour a day.";
+  "At about ten minutes a day, a person spends roughly 285 waking days on the toilet over 75 years. The popular year and a half assumes half an hour a day.";
 
 const FIGURE: LifeFigureData = {
   answer: {
@@ -51,7 +51,7 @@ const FIGURE: LifeFigureData = {
     marker: 10,
     ticks: [0, 3, 10, 30],
     unit: "m",
-    text: "Seven 21-second visits and one 12-second passage take under 3 min; with the visit around them, about 10. Surveys report 15–30.",
+    text: "Seven 21-second urinations and a 12-second bowel movement take under 3 min; with the rest of each visit, about 10. Surveys report 15–30.",
   },
 };
 
@@ -94,33 +94,34 @@ function Article() {
       <AnswerBlock>
         About ten minutes a day on the toilet, across six to eight short visits to urinate and one
         longer sitting, comes to roughly 61 hours a year and about 4,560 hours over 75 years, which
-        is around 285 waking days. The popular figure of a year and a half comes from a 2021 survey
-        that counted half an hour a day in full 24-hour days.
+        is around 285 waking days. The popular figure of a year and a half is best documented in a
+        2021 survey that found half an hour a day, with the lifetime total counted in full 24-hour
+        days.
       </AnswerBlock>
 
       <PeriodTable data={FIGURE} />
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The time the body actually needs is short. In a 2014 study in the Proceedings of the
-          National Academy of Sciences, Patricia Yang and David Hu of Georgia Tech found that
-          mammals heavier than about three kilograms empty a full bladder in about 21 seconds,
-          whatever their size, and the Cleveland Clinic considers six to eight visits in 24 hours
-          normal for an adult. The same group reported in Soft Matter in 2017 that defecation in
-          mammals takes about 12 seconds. Once a day is the most common pattern, reported by 54
-          percent of the 142,765 people in ZOE&apos;s 2023 Big Poo Review, and a 2018 analysis of
-          American national health survey data found 95.9 percent of adults who considered their
-          habits normal between three times a week and three times a day. Seven visits and one bowel movement come to under three minutes of the
-          act itself, about 1,200 hours across 75 years.
+          In a 2014 study in the Proceedings of the National Academy of Sciences, Patricia Yang and
+          David Hu of Georgia Tech found that mammals heavier than about three kilograms empty a
+          full bladder in about 21 seconds, whatever their size. Yang, Hu and colleagues reported in
+          Soft Matter in 2017 that defecation in mammals takes about 12 seconds. The Cleveland
+          Clinic puts the average adult at about seven visits to urinate a day, and once a day is
+          the most common pattern for bowel movements, reported by 54 percent of the 142,765 people
+          in ZOE&apos;s 2023 Big Poo Review. Seven urinations and one bowel movement take under
+          three minutes a day, which over 75 years is about 1,200 hours, or 75 waking days.
         </p>
 
         <p>
-          Time on the toilet runs longer, because each visit includes everything around the act.
-          Respondents to the ZOE survey reported about three and a half minutes on the toilet for
-          each bowel movement. Seven visits to urinate at under a minute each, door to door, and one
-          sitting of three and a half minutes come to about ten minutes a day, or 61 hours a year.
-          Counted over 75 years, from about age four to 79, the total is about 4,560 hours, roughly
-          285 waking days or a little over three quarters of one waking year.
+          Time on the toilet runs longer, because each visit includes everything around the act. ZOE
+          reports an average sitting of 3.53 minutes, but that is also its figure for women, while
+          men reported 5.26 minutes and every age group reported more, so three and a half minutes
+          is the low end of what its respondents said. Seven visits to urinate at
+          about a minute each, door to door, and one sitting of that length come to about ten
+          minutes a day, or 61 hours a year. Counted over 75 years, from about age four to 79, the
+          total is about 4,560 hours, roughly 285 waking days or a little over three quarters of one
+          waking year.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -128,51 +129,51 @@ function Article() {
         </h2>
 
         <p>
-          The figure of a year and a half comes from a 2021 survey of 1,000 Britons for the retailer
-          Topps Tiles, which found about five minutes a visit and four to seven visits a day, or 3.5
-          hours a week. That is half an hour a day, eight full days a year, and a year and a half of
-          24-hour days across a lifetime. Counted in waking time over 75 years, the same rate comes
-          to about 13,700 hours, or 2.3 waking years. A 2017 ComRes poll for the health body ukactive
-          put toilet time at three hours and nine minutes a week, more than twice the time the same
-          adults said they spent exercising.
+          A year and a half had already been the headline of an earlier Bathstore poll, for all the
+          time spent in the bathroom. For the toilet alone, the best-documented source is a 2021
+          survey of 1,000 Britons for the retailer Topps Tiles, which found about five minutes a
+          visit and four to seven visits a day, or 3.5 hours a week. That is half an hour a day,
+          eight full days a year, and a year and a half of 24-hour days across a lifetime. Counted
+          in waking time over 75 years, the same rate comes to about 13,700 hours, or 2.3 waking
+          years. A 2017 ComRes poll for the fitness body ukactive found much the same, three hours
+          and nine minutes a week.
         </p>
 
         <p>
-          The other popular figures hold up less well. A poll of about 2,500 people for the retailer
-          Bathstore put toilet time at an hour and 42 minutes a week, about 15 minutes a day and the
-          closest of the surveys to the estimate above, and described it as almost 92 days over a
-          lifetime, although at that rate 92 full days pass in about 25 years. The claim of three
-          years appears in lists of toilet facts without any survey behind it, and three years of
-          full days over 75 years would take close to an hour on the toilet every day.
+          That Bathstore poll, of about 2,500 people, put toilet time at an hour and 42 minutes a
+          week, about 15 minutes a day and the closest of the surveys to the estimate above.
+          Bathstore described that as almost 92 days over a lifetime, although at that rate 92 full
+          days pass in about 25 years. The claim of three years appears in lists of toilet facts
+          without any survey behind it, and three years of full days over 75 years would take close
+          to an hour on the toilet every day.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
-          Where the extra minutes go.
+          Why the surveys run longer.
         </h2>
 
         <p>
           Part of the gap between ten minutes and half an hour is the generosity of estimates made
-          from memory, and part is time spent sitting after the body has finished, which is where
-          phones come in. In a study published in PLOS One in 2025, Trisha Pasricha and colleagues
-          at Beth Israel Deaconess Medical Center surveyed 125 adults having screening colonoscopies
-          and found that 37.3 percent of those who used a phone on the toilet stayed more than five
+          from memory, and part is time spent sitting after the body has finished, often with a
+          phone. In a study published in PLOS One in 2025, Trisha Pasricha and colleagues at Beth
+          Israel Deaconess Medical Center surveyed 125 adults having screening colonoscopies and
+          found that 37.3 percent of those who used a phone on the toilet stayed more than five
           minutes a visit, against 7.1 percent of those who did not. Phone use was linked to a 46
           percent higher risk of haemorrhoids after adjusting for age, fibre, straining and other
-          factors, and
-          Pasricha&apos;s advice is to leave the phone outside and take no more than a few minutes.
+          factors.
         </p>
 
         <p>
           The phone users in that study were younger on average, and the ZOE survey shows the same
           tilt by age, with respondents aged 18 to 32 reporting 5.41 minutes a sitting and those
-          aged 58 and over reporting 3.68. Kept up for 75 years, the younger habit adds roughly 860 hours to
-          the total above.
+          aged 58 and over reporting 3.68. Kept up for 75 years, that difference of under two
+          minutes a day comes to roughly 790 hours, or about 49 waking days.
         </p>
 
         <p className="text-muted-foreground">
-          About ten minutes a day, 61 hours a year and 285 waking days over 75 years, of which the
-          act itself takes under three minutes a day, against survey figures of up to half an hour a
-          day and a popular claim of a year and a half.
+          About ten minutes a day, 61 hours a year and 285 waking days over 75 years, against survey
+          figures of up to half an hour a day and a popular claim of a year and a half, with under
+          three of those ten minutes spent on the act itself.
         </p>
       </div>
 
@@ -180,11 +181,11 @@ function Article() {
         faqs={[
           {
             q: "How much time does the average person spend on the toilet in a lifetime?",
-            a: "About ten minutes a day, based on six to eight short visits to urinate and one longer sitting for a bowel movement. That is around 61 hours a year and about 4,560 hours over 75 years, from about age four to 79, which comes to roughly 285 waking days. Surveys that ask people to estimate their own time produce figures up to three times higher.",
+            a: "About ten minutes a day, based on six to eight short visits to urinate and one longer sitting for a bowel movement. That is around 61 hours a year and 4,560 hours over 75 years, from age four to 79, which comes to roughly 285 waking days. Surveys that ask people to estimate their own time produce figures up to three times as high.",
           },
           {
             q: "Do people really spend a year and a half on the toilet?",
-            a: "That figure comes from a 2021 Topps Tiles survey in which Britons reported about half an hour a day, counted across a lifetime in full 24-hour days. The time the body needs is much shorter, about 21 seconds to empty the bladder and around 12 seconds for a bowel movement, and with the rest of each visit included a typical day comes to about ten minutes. Over 75 years that is about 285 waking days, a little over three quarters of a waking year.",
+            a: "Only on survey estimates. The figure's best-documented source is a 2021 Topps Tiles survey in which Britons reported about half an hour a day, counted across a lifetime in full 24-hour days. The body itself needs about 21 seconds to empty the bladder and around 12 seconds for a bowel movement, and with the rest of each visit a typical day comes to about ten minutes, or roughly 285 waking days over 75 years.",
           },
         ]}
       />

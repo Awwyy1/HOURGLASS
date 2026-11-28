@@ -12,7 +12,7 @@ export const Route = createFileRoute("/journal/how-much-time-do-you-spend-on-hom
 
 const TITLE = "How much time do you spend on homework in a lifetime?";
 const DESCRIPTION =
-  "About four hours of homework a week adds up to roughly 1,730 hours from first grade to graduation, or 108 waking days. The 10-minute rule would make it 2,340.";
+  "About four hours of homework a week comes to 1,730 hours, or 108 waking days, from first grade to graduation. Ten minutes a night per grade makes 2,340 hours.";
 
 const FIGURE: LifeFigureData = {
   answer: {
@@ -51,7 +51,7 @@ const FIGURE: LifeFigureData = {
     marker: 48,
     ticks: [0, 48, 84, 120],
     unit: "m",
-    text: "Diaries of children aged 6–17 found about 4 h of homework a week (U. Michigan). High schoolers now do about 7 h, 84 min a school day.",
+    text: "Diaries of children aged 6–17 found about 4 h of homework a week (U. Michigan). High schoolers do about 7 h a week, 84 min a school day.",
   },
 };
 
@@ -84,8 +84,8 @@ function Article() {
         </h1>
         <p className="mt-6 font-serif text-[17px] leading-relaxed text-muted-foreground">
           Homework is the part of school that comes home, so it is the part families see and argue
-          about. Measured across twelve years, the total is smaller than the guideline most schools
-          cite, and small next to the hours spent in the building.
+          about. Measured across twelve years, the total falls short of the most widely cited
+          guideline and is small next to the hours spent in the building.
         </p>
       </header>
 
@@ -94,8 +94,9 @@ function Article() {
       <AnswerBlock>
         Time diaries put American children aged 6 to 17 at just under four hours of homework a week,
         about 48 minutes a school day or 144 hours a year. Over twelve years, from first grade to
-        the end of high school, that comes to about 1,730 hours, or 108 waking days. Following the
-        10-minute rule exactly would add up to about 2,340 hours, or 146 waking days.
+        the end of high school, that comes to about 1,730 hours, or 108 waking days. The 10-minute
+        rule, ten minutes a night for each grade, would come to about 2,340 hours, or 146 waking
+        days.
       </AnswerBlock>
 
       <PeriodTable data={FIGURE} />
@@ -107,30 +108,30 @@ function Article() {
           covering one weekday and one weekend day. Homework came to just under four hours a week,
           up from 2 hours 38 minutes in 1981. Spread over the five days of a school week, four hours
           is about 48 minutes a school day, and across a school year of about 36 weeks it comes to
-          roughly 144 hours.
+          roughly 144 hours. Averaged over the whole calendar year, summer included, that is about
+          2.8 hours a week.
         </p>
 
         <p>
-          Twelve years of that, from first grade to the end of high school, comes to about 1,730
-          hours, or 108 waking days. Kindergarten is left out because the diary figure starts at
-          age six and because the National PTA and the National Education Association do not
-          endorse homework for kindergarten, although it is often set anyway: a 2015 survey of 1,173
-          Rhode Island parents, published in the American Journal of Family Therapy, found
-          kindergartners spending about 25 minutes a night on it. Set beside the roughly 15,200
-          hours this journal counts inside the school building, the homework total is about a ninth
-          as large.
+          Kept up from first grade through twelfth, that comes to about 1,730 hours, or 108 waking
+          days. Kindergarten is left out because the diary figure starts at age six, although a 2015
+          survey of 1,173 Rhode Island parents in the American Journal of Family Therapy found
+          kindergartners doing about 25 minutes a night. Set beside the roughly 15,200 hours this
+          journal counts inside the school building from kindergarten on, the homework total is
+          about a ninth as large.
         </p>
 
         <p>
-          The average conceals a steep climb with age. Pew Research Center&apos;s 2019 analysis of
-          the American Time Use Survey found that teenagers aged 15 to 17 spent an hour on homework
-          on an average day of the school year in diaries kept between 2014 and 2017, up from 44
-          minutes a decade earlier and 30 minutes in the mid-1990s. That is about seven hours a
-          week, the figure parents of high school students also gave the National Center for
-          Education Statistics in 2007, and roughly 250 hours a year, so the four high school years
-          alone account for about 1,000 hours. Taking that teenage rate for grades 9 to 12 and the
-          diary average for the eight years before them gives about 2,160 hours, around 135 waking
-          days, a generous upper bound since the diary average already includes teenagers.
+          The average hides a steep climb with age, and a rise that has run for decades. Pew
+          Research Center&apos;s 2019 analysis of the American Time Use Survey found that teenagers
+          aged 15 to 17 spent an hour on homework on an average day of the school year in diaries
+          kept between 2014 and 2017, up from 44 minutes a decade earlier. Older diaries in the
+          American Heritage Time Use Study put it at 30 minutes in 1992 to 1994. An hour a day is
+          about seven hours a week, the figure parents of high school students also gave the
+          National Center for Education Statistics in 2007, or roughly 250 hours across a 36-week
+          school year. The four high school years alone come to about 1,000 hours. Using that
+          teenage rate for grades 9 to 12 and the diary average for grades 1 to 8 gives about 2,160
+          hours, or 135 waking days.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -138,24 +139,22 @@ function Article() {
         </h2>
 
         <p>
-          The guideline most American schools cite is the 10-minute rule, ten minutes a night for
-          each grade, which the National PTA and the National Education Association endorse and
-          which is usually credited to the Duke University psychologist Harris Cooper. Summed over
-          grades 1 to 12 it comes to 780 minutes, an average of 65 minutes a night, and across 180
-          school nights a year for twelve years that is about 2,340 hours, or 146 waking days,
-          about a third more than measured homework. The Brookings Institution&apos;s Brown Center
-          Report found loads light for most students in 2014, using national assessment data from
-          2012 in which only 5 percent of nine-year-olds, 7 percent of thirteen-year-olds and 13
-          percent of seventeen-year-olds reported more than two hours of homework the night before.
+          The most widely cited guideline is the 10-minute rule, ten minutes a night for each grade,
+          usually credited to the Duke University psychologist Harris Cooper and endorsed by the
+          National PTA and the National Education Association. Averaged over grades 1 to 12, that is
+          65 minutes a night. Across 180 school nights a year for twelve years it comes to about
+          2,340 hours, or 146 waking days, roughly a third more than measured homework.
         </p>
 
         <p>
-          The heavy loads that dominate the argument are real but concentrated. A 2013 study by
-          Mollie Galloway, Jerusha Conner and Stanford&apos;s Denise Pope surveyed 4,317 students
-          at ten high-performing high schools in affluent California communities and found an
-          average of about 3.1 hours of homework a night. Counted on school nights alone, four years
-          at that pace comes to about 2,230 hours, more than the average American student does from
-          first grade to graduation.
+          The heavy loads that dominate the argument are real but concentrated. In national
+          assessment data from 2012, used in the Brookings Institution&apos;s 2014 Brown Center
+          Report, only 5 percent of nine-year-olds, 7 percent of thirteen-year-olds and 13 percent
+          of seventeen-year-olds reported more than two hours of homework the night before. A 2013
+          study by Mollie Galloway, Jerusha Conner and Stanford&apos;s Denise Pope surveyed 4,317
+          students at ten high-performing high schools in affluent California communities and found
+          an average of about 3.1 hours of homework a night. Over four years of school nights that
+          comes to about 2,230 hours, more than the average student does in twelve.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -176,7 +175,8 @@ function Article() {
         <p className="text-muted-foreground">
           About four hours a week, 48 minutes a school day and 144 hours a year, which over twelve
           school years is about 1,730 hours and 108 waking days, against 2,340 hours under the
-          10-minute rule and about 2,230 for four years at the most demanding high schools.
+          10-minute rule and about 2,230 for four years at some high-performing California high
+          schools.
         </p>
       </div>
 
