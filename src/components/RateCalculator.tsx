@@ -3,7 +3,7 @@ import { StageTitle } from "./LifeFigure";
 import { ShareCardButton } from "./ShareCardButton";
 
 /**
- * "How often, and how long each time": turns a count per month and minutes
+ * "How often, and how long each time": turns a count per month (or per year) and minutes
  * per occasion into hours a year and a lifetime in waking and full days.
  * Goes inside a FigurePanel, which supplies the accent colour.
  */
@@ -11,8 +11,10 @@ import { ShareCardButton } from "./ShareCardButton";
 interface Props {
   num: string;
   title: string;
-  /** e.g. "Calls a month". */
+  /** e.g. "Calls a month", or "Visits a year" with per="year". */
   countLabel: string;
+  /** Whether the count is per month (the default) or per year. */
+  per?: "month" | "year";
   countDefault: number;
   /** e.g. "Minutes on hold each". */
   minutesLabel: string;
@@ -55,6 +57,7 @@ export function RateCalculator({
   num,
   title,
   countLabel,
+  per = "month",
   countDefault,
   minutesLabel,
   minutesDefault,
@@ -68,7 +71,7 @@ export function RateCalculator({
   const m = Number(minutes) || 0;
   const changed = c !== countDefault || m !== minutesDefault;
 
-  const yearHours = (c * m * 12) / 60;
+  const yearHours = (c * m * (per === "year" ? 1 : 12)) / 60;
   const lifeHours = yearHours * years;
 
   return (
