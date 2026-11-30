@@ -375,9 +375,9 @@ const articles: Article[] = [
     topic: "People & culture",
     title: "How much time do you spend listening to music?",
     date: "2026-06-12",
-    readingTime: "3 min",
+    readingTime: "4 min",
     excerpt:
-      "Nielsen found Americans spend around 32 hours a month listening to music across all platforms. Over a 60-year listening life that adds up to nearly four waking years, more than most people accumulate on any single social media platform.",
+      "The IFPI's 2023 survey puts music listening at 20.7 hours a week, about 2 hours 57 minutes a day and 11.1 waking years across an adult life. Nielsen's 32 hours, often quoted as a month, was a weekly figure, and Spotify's average user streams about 49 minutes a day.",
   },
   {
     slug: "how-many-hours-are-in-a-lifetime",

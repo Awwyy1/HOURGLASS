@@ -121,7 +121,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking days"
   },
   "how-much-time-do-you-spend-listening-to-music": {
-    "value": "≈4",
+    "value": "≈11",
     "unit": "waking years"
   },
   "how-much-time-do-you-spend-listening-to-podcasts": {
