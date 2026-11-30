@@ -18,8 +18,10 @@ export const Route = createFileRoute("/journal/how-many-spotify-wrapped-minutes-
 });
 
 const TITLE = "How many Spotify Wrapped minutes is normal?";
+/** The search result title, led by the phrase people type. TITLE stays the visible question. */
+const SEO_TITLE = "Average Spotify Wrapped minutes: what is normal in 2026";
 const DESCRIPTION =
-  "Spotify's own figures put the average listener near 16,000 minutes in a Wrapped year. Totals up to about 57,000 fit what people hear across every format.";
+  "The average Spotify Wrapped total is about 15,800 minutes, or 49 a day, on Spotify's own 2025 figures. See where yours sits and what a top 1% badge measures.";
 
 /** January 1 to mid-November, the window Wrapped counts. */
 const WINDOW_DAYS = 320;
@@ -32,6 +34,9 @@ const BENCHMARKS = [
 /**
  * Spotify's 25 hours a month as a daily habit, for the period table (and the
  * journal's summary page). 25 h × 12 / 365 = 0.82 h, about 49 minutes a day.
+ * The 25 h is the 2018 prospectus figure (Q4 2017), and the 2025 20-F gives
+ * the same: 211 billion hours ÷ 12 ÷ about 700 to 710 million average MAU is
+ * 24.8 to 25.1 h a month.
  */
 const FIGURE: LifeFigureData = {
   answer: {
@@ -167,11 +172,12 @@ function ScaleTable() {
 function Article() {
   return (
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
-      <PageSEO title={TITLE} description={DESCRIPTION} ogType="article" />
+      <PageSEO title={SEO_TITLE} description={DESCRIPTION} ogType="article" />
       <ArticleSchema
         title={TITLE}
         description={DESCRIPTION}
         datePublished="2026-08-28"
+        dateModified="2026-11-30"
         slug="how-many-spotify-wrapped-minutes-is-normal"
       />
       <Breadcrumbs
@@ -183,10 +189,14 @@ function Article() {
       />
 
       <header className="mb-16">
-        <div className="mb-6 flex items-center gap-4 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
+        <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
           <time dateTime="2026-08-28">August 28, 2026</time>
           <span>·</span>
-          <span>3 min read</span>
+          <span>
+            Updated <time dateTime="2026-11-30">November 30, 2026</time>
+          </span>
+          <span>·</span>
+          <span>4 min read</span>
         </div>
         <h1 className="font-serif text-4xl italic tracking-tight text-foreground md:text-5xl leading-tight">
           {TITLE}
@@ -200,9 +210,10 @@ function Article() {
       <ArticleFigure />
 
       <AnswerBlock>
-        Spotify does not publish an average Wrapped total, but its own filings put the average user
-        at about 25 hours of listening a month. Over the Wrapped window, January 1 to mid-November,
-        that comes to roughly 15,800 minutes. Totals up to about 57,000 minutes sit within what the
+        Spotify does not publish an average Wrapped total, but the 211 billion hours its users
+        streamed in 2025 work out to about 25 hours a month each, the same figure the company gave
+        when it listed its shares in 2018. Over the Wrapped window, January 1 to mid-November, that
+        comes to roughly 15,800 minutes. Totals up to about 57,000 minutes sit within what the
         average person hears across radio, streaming and every other format combined.
       </AnswerBlock>
 
@@ -210,18 +221,24 @@ function Article() {
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The most solid figure comes from Spotify itself. In the prospectus it filed before listing
+          The most solid figures come from Spotify itself. In the prospectus it filed before listing
           its shares in 2018, the company reported that the average monthly active user streamed 25
-          hours of content a month at the end of 2017, counting music, podcasts and video together.
-          That is about 49 minutes a day. Spotify has not published a newer version of the same
-          measure, and the average mixes free users who open the app now and then with subscribers
-          who barely close it; the same filing noted that Premium subscribers streamed more than
-          three times as much as listeners on the free tier.
+          hours of content a month at the end of 2017, counting music, podcasts and video together,
+          and its annual report a year later gave 26 hours for the end of 2018. Its recent annual
+          reports give the total instead, and for 2025 that was 211 billion hours. Spread across the
+          700 million or so people who used Spotify in an average month that year, it comes to
+          about 25 hours a month each, or 49 minutes a day, so the figure has barely moved in eight
+          years. The average mixes free users who open the app now and then with subscribers who
+          barely close it, and Spotify&apos;s filings have noted that Premium subscribers stream
+          more than three times as much as listeners on the free tier.
         </p>
 
         <p>
           Wrapped does not cover a full year. Spotify counts listening from January 1 until around
-          mid-November, about 320 days, and builds the summary from that window. At 49 minutes a day
+          mid-November, about 320 days, and says it stops there to leave time to check the data
+          before release; from 2022 to 2025, Wrapped came out between November 29 and December 4.
+          The count takes in music, podcasts and audiobooks at the time actually spent, so an
+          episode played at double speed adds only the minutes that passed. At 49 minutes a day
           across 320 days, the average listener ends up near 15,800 minutes, or about 263 hours. A
           full calendar year at the same pace is 18,000 minutes, and 60 adult years of it comes to
           about 18,000 hours, roughly 3.1 waking years.
@@ -267,18 +284,51 @@ function Article() {
           laptop.
         </p>
 
+        <h2 className="pt-8 font-serif text-2xl italic text-foreground">
+          What top 1% means on Wrapped.
+        </h2>
+
+        <p>
+          Most of the percentiles in Wrapped rank you against one artist&apos;s audience rather
+          than against everyone. In 2025 Spotify showed a global fan percentile for your top artists
+          and podcasts, and a new Fan Leaderboard ranked an artist&apos;s heaviest listeners
+          worldwide by the minutes they gave that artist, so a top 0.5% badge says how much of one
+          artist you played and nothing about your total. Judging by the cards people shared, the
+          minutes card has carried a ranking of its own in some years, against listeners in your
+          own country in 2021 and against listeners worldwide in 2023 and 2024. Spotify has never
+          published the totals behind any of these percentiles, or said which accounts they are
+          measured against.
+        </p>
+
+        <p>
+          That leaves the screenshots people choose to post, which are not a fair sample of everyone
+          who gets a Wrapped. The top 1% results shared from 2023 and 2024, one of them in a
+          newspaper column, came with totals between roughly 95,000 and 115,000 minutes, five to six
+          hours a day and 31 to 37% of waking hours across the window. A card from 2021 shows how
+          far the typical listener sits below the average: a CNN reporter&apos;s 6,664 minutes,
+          under half the average, put her ahead of 51% of listeners in the United States.
+        </p>
+
         <p className="text-muted-foreground">
           The average Spotify listener lands near 15,800 minutes, the average person&apos;s music
-          from every source near 57,000, and a total of 100,000 works out to more than five hours a
-          day.
+          from every source near 57,000, and the totals behind shared top 1% cards near 100,000,
+          more than five hours of every day from January to November.
         </p>
       </div>
 
       <FAQSection
         faqs={[
           {
+            q: "What is the average number of Spotify Wrapped minutes?",
+            a: "About 15,800 minutes, or roughly 49 minutes a day across the Wrapped window. Spotify does not publish an average Wrapped total, but its users streamed 211 billion hours in 2025, which across the 700 million or so people using it in an average month comes to about 25 hours a month each, the same figure the company reported when it listed its shares in 2018. The typical listener logs less than that, because a minority of very heavy listeners pulls the average up.",
+          },
+          {
             q: "Is 30,000 minutes a lot on Spotify Wrapped?",
             a: "It is about twice the average Spotify listener's total of roughly 15,800 minutes, and works out to about 94 minutes a day across the Wrapped window. It is still well below the roughly 57,000 minutes the average person hears across every format in the same period, so it is high for one app without being unusual for someone who listens to most of their music there.",
+          },
+          {
+            q: "How many minutes do you need for the top 1% on Spotify Wrapped?",
+            a: "Spotify has never published the threshold. Most percentiles in Wrapped rank you among one artist's or podcast's listeners, so a top 1% badge for an artist can come from far fewer minutes than a top 1% for your whole total. In 2023 and 2024, people who shared a top 1% result on the minutes card had totals of roughly 95,000 to 115,000, about five to six hours a day, though those are screenshots people chose to post rather than a figure from Spotify.",
           },
           {
             q: "When does Spotify Wrapped stop counting?",
