@@ -150,22 +150,23 @@ function Calculator() {
       <PageSEO title={TITLE} description={DESCRIPTION} exactTitle />
       <CalculatorSchema />
 
-      <section className="mx-auto max-w-6xl px-6 pt-12 pb-10 md:pt-16">
-        <p className="mb-8 text-[10px] uppercase tracking-[0.36em] text-muted-foreground">
-          The calculator &nbsp;·&nbsp; Your time, on a card
-        </p>
-        <h1 className="max-w-3xl font-serif text-[clamp(38px,8vw,72px)] leading-[1.02] tracking-[-0.02em]">
-          How much of your life <span className="italic text-muted-foreground">does it take?</span>
-        </h1>
-        <p className="mt-6 max-w-xl font-serif text-[17px] leading-[1.8] text-foreground/75">
-          Pick a habit, set your own daily time and see what it adds up to over a lifetime. Then
-          take it with you as a card.
-        </p>
-      </section>
-
-      <section className="mx-auto grid max-w-6xl grid-cols-1 gap-x-16 gap-y-12 px-6 pb-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
-        {/* On phones the card follows the time slider; on wide screens it sits on the right. */}
+      <section className="mx-auto grid max-w-6xl grid-cols-1 gap-x-16 gap-y-12 px-6 pt-12 pb-24 md:pt-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
+        {/* The heading sits in the left column so the card on the right starts level with it.
+            On phones the card follows the time slider. */}
         <div className="min-w-0 lg:col-start-1 lg:row-start-1">
+          <p className="mb-8 text-[10px] uppercase tracking-[0.36em] text-muted-foreground">
+            The calculator &nbsp;·&nbsp; Your time, on a card
+          </p>
+          <h1 className="max-w-3xl font-serif text-[clamp(38px,8vw,72px)] leading-[1.02] tracking-[-0.02em] lg:text-[clamp(52px,4.6vw,64px)]">
+            How much of your life <span className="italic text-muted-foreground">does it take?</span>
+          </h1>
+          <p className="mt-6 max-w-xl font-serif text-[17px] leading-[1.8] text-foreground/75">
+            Pick a habit, set your own daily time and see what it adds up to over a lifetime. Then
+            take it with you as a card.
+          </p>
+        </div>
+
+        <div className="min-w-0 lg:col-start-1 lg:row-start-2">
           <Step num="01" title="Pick a habit" />
           <input
             type="search"
@@ -261,7 +262,7 @@ function Calculator() {
           )}
         </div>
 
-        <div className="min-w-0 lg:col-start-1 lg:row-start-2">
+        <div className="min-w-0 lg:col-start-1 lg:row-start-3">
           <div>
             <Step num="02" title="Your time a day" />
             <div className="flex items-center gap-4">
@@ -314,13 +315,13 @@ function Calculator() {
           </div>
         </div>
 
-        <div className="lg:col-start-2 lg:row-span-3 lg:row-start-1">
+        <div className="lg:col-start-2 lg:row-span-4 lg:row-start-1">
           <div className="lg:sticky lg:top-8">
             <Studio card={card} filename={`hourglass-${choice.id}`} />
           </div>
         </div>
 
-        <div className="min-w-0 lg:col-start-1 lg:row-start-3">
+        <div className="min-w-0 lg:col-start-1 lg:row-start-4">
           <div className="border-t border-border pt-8">
             <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">
               Over {choice.span} years
