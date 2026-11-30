@@ -258,6 +258,15 @@ export const LIFETIMES: Lifetime[] = [
     "share": 2.9
   },
   {
+    "slug": "how-much-time-do-you-spend-waiting",
+    "title": "How much time do you spend waiting in a lifetime?",
+    "hoursPerDay": 0.62,
+    "years": 2.3,
+    "span": 60,
+    "sleep": false,
+    "share": 2.9
+  },
+  {
     "slug": "how-much-time-do-you-spend-on-youtube",
     "title": "How much time do you spend on YouTube?",
     "hoursPerDay": 0.75,
@@ -292,15 +301,6 @@ export const LIFETIMES: Lifetime[] = [
     "span": 30,
     "sleep": false,
     "share": 1.6
-  },
-  {
-    "slug": "how-much-time-do-you-spend-waiting",
-    "title": "How much time do you spend waiting in a lifetime?",
-    "hoursPerDay": 0.3,
-    "years": 1.13,
-    "span": 60,
-    "sleep": false,
-    "share": 1.4
   },
   {
     "slug": "how-much-of-your-life-do-you-spend-exercising",

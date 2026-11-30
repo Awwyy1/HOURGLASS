@@ -65,7 +65,6 @@ function Article() {
         title={TITLE}
         description={DESCRIPTION}
         datePublished="2026-09-25"
-        dateModified="2026-11-29"
         slug="how-much-of-your-life-do-you-spend-waiting-in-line"
       />
       <Breadcrumbs
@@ -116,9 +115,10 @@ function Article() {
 
         <p>
           At 67 hours a year, about 11 minutes a day, the total over 60 adult years is around 4,020
-          hours, or 251 waking days. Those 11 minutes are the largest part of the roughly 18 a day
-          this journal counts as waiting for an adult who drives, ahead of the six minutes at red
-          lights, about half a minute on hold and about ten seconds in doctors&apos; waiting rooms.
+          hours, or 251 waking days. Those 11 minutes are a little under a third of the 37 a day
+          this journal counts as passive waiting. Add the six minutes a driver spends at red lights
+          and about half a minute on hold, and the three together still come to less than half of
+          it.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">

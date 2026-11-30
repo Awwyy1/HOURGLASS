@@ -268,7 +268,7 @@ const articles: Article[] = [
     date: "2026-06-27",
     readingTime: "3 min",
     excerpt:
-      "Americans average 17 minutes of intentional exercise per day. Over a lifetime that adds up to just over a year of waking time, about as much as goes to waiting and a small fraction of what goes to television.",
+      "Americans average 17 minutes of intentional exercise per day. Over a lifetime that adds up to just over a year of waking time, a small fraction of what goes to television.",
   },
   {
     slug: "how-much-time-do-you-spend-waiting",
@@ -276,7 +276,7 @@ const articles: Article[] = [
     date: "2026-06-26",
     readingTime: "3 min",
     excerpt:
-      "Added up part by part, waiting takes about 18 minutes a day for an adult who drives: queues, red lights, hold music and waiting rooms. Over 60 adult years that is about 6,600 hours, roughly 410 waking days.",
+      "Americans spend an estimated 37 minutes a day in passive waiting — checkout lines, hold music, waiting rooms, traffic lights. Over 60 years of adult life that adds up to more than two waking years spent doing nothing by requirement.",
   },
   {
     slug: "how-much-time-do-you-spend-watching-sports",
