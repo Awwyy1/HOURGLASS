@@ -15,6 +15,30 @@ type Article = {
 
 const articles: Article[] = [
   {
+    slug: "how-much-of-your-life-do-you-spend-on-public-transport",
+    title: "How much of your life do you spend on public transport?",
+    date: "2026-10-30",
+    readingTime: "3 min",
+    excerpt:
+      "Americans who commute by bus or train take close to 50 minutes each way, nearly twice the average. Over a 40-year career that is 16,000 hours, or 2.7 waking years, of which big-city waiting times put about 280 waking days at stops and on platforms.",
+  },
+  {
+    slug: "how-much-time-do-you-spend-at-airports",
+    title: "How much time do you spend at airports in a lifetime?",
+    date: "2026-10-23",
+    readingTime: "3 min",
+    excerpt:
+      "Gallup puts the average American adult at just under two round trips a year, and each one-way flight means about two and a half hours on the ground. Over 60 adult years that is 600 hours, or 38 waking days, and double for regular flyers.",
+  },
+  {
+    slug: "how-much-time-do-you-spend-waiting-at-the-doctor",
+    title: "How much time do you spend waiting at the doctor?",
+    date: "2026-10-16",
+    readingTime: "3 min",
+    excerpt:
+      "Practices and patients both put the wait to see a doctor at about 20 minutes. Over the 260 office visits of a 79-year life that is about 87 hours, or five waking days, inside two-hour trips that give the doctor 20 minutes each.",
+  },
+  {
     slug: "how-much-of-your-life-do-you-spend-on-the-toilet",
     title: "How much of your life do you spend on the toilet?",
     date: "2026-10-09",
@@ -244,7 +268,7 @@ const articles: Article[] = [
     date: "2026-06-27",
     readingTime: "3 min",
     excerpt:
-      "Americans average 17 minutes of intentional exercise per day. Over a lifetime that adds up to just over a year of waking time — less than the hours spent waiting in lines, and about a quarter of what goes to television.",
+      "Americans average 17 minutes of intentional exercise per day. Over a lifetime that adds up to just over a year of waking time, about as much as goes to waiting and about a quarter of what goes to television.",
   },
   {
     slug: "how-much-time-do-you-spend-waiting",
@@ -252,7 +276,7 @@ const articles: Article[] = [
     date: "2026-06-26",
     readingTime: "3 min",
     excerpt:
-      "Americans spend an estimated 37 minutes a day in passive waiting — checkout lines, hold music, waiting rooms, traffic lights. Over 60 years of adult life that adds up to more than two waking years spent doing nothing by requirement.",
+      "Counted from its measured parts, waiting takes about 18 minutes a day for an adult who drives: queues, red lights, hold music and waiting rooms. Over 60 adult years that is about 6,600 hours, roughly 410 waking days.",
   },
   {
     slug: "how-much-time-do-you-spend-watching-sports",

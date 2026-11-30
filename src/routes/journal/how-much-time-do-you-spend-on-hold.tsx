@@ -68,6 +68,7 @@ function Article() {
         title={TITLE}
         description={DESCRIPTION}
         datePublished="2026-09-18"
+        dateModified="2026-11-29"
         slug="how-much-time-do-you-spend-on-hold"
       />
       <Breadcrumbs
@@ -150,11 +151,11 @@ function Article() {
         </h2>
 
         <p>
-          This journal puts the total time Americans spend in passive waiting at about 37 minutes a
-          day, counting lines, waiting rooms, traffic lights and hold queues together, which comes
-          to just over two waking years across an adult life. Hold time is one of the smaller pieces
-          of that, well behind the roughly 137 waking days a driver spends at red lights, and it is
-          the only one that arrives with its own soundtrack.
+          Counting queues, red lights, hold queues and waiting rooms together, this journal puts
+          the waiting in an American driver&apos;s day at about 18 minutes, which comes to a little
+          over one waking year across an adult life. Hold time is one of the smaller pieces of that,
+          well behind the roughly 137 waking days a driver spends at red lights, and it is the only
+          one that arrives with its own soundtrack.
         </p>
 
         <p className="text-muted-foreground">

@@ -210,8 +210,8 @@ function Article() {
 
         <p>
           Further down the numbers shrink and stop overlapping. Household chores take about 7.5
-          waking years, eating 5.5, getting ready 3.7, driving 3.2 and waiting 2.3. These are the
-          running costs of being a person, and together they come to roughly 22 waking years, more
+          waking years, eating 5.5, getting ready 3.7, driving 3.2 and waiting 1.1. These are the
+          running costs of being a person, and together they come to roughly 21 waking years, more
           than a laptop, work or a phone on its own.
         </p>
 
