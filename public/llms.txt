@@ -33,7 +33,7 @@ the text rather than footnoted.
 - [How much time do you spend on hold in a lifetime?](https://www.justhourglass.me/journal/how-much-time-do-you-spend-on-hold): call data against the popular 43-day claim, with a calculator; published 2026-09-18.
 - [How much of your life do you spend at red lights?](https://www.justhourglass.me/journal/how-much-of-your-life-do-you-spend-at-red-lights): about six minutes a day, 137 waking days over 60 years of driving; published 2026-09-11.
 - [What percentage of your life do you spend on everything?](https://www.justhourglass.me/journal/what-percentage-of-your-life-do-you-spend-on-everything): every habit in the journal ranked by its share of a 79-year life; published 2026-09-04.
-- [How many Spotify Wrapped minutes is normal?](https://www.justhourglass.me/journal/how-many-spotify-wrapped-minutes-is-normal): the average Spotify listener's Wrapped total against Nielsen and IFPI benchmarks, with a calculator; published 2026-08-28.
+- [How many Spotify Wrapped minutes is normal?](https://www.justhourglass.me/journal/how-many-spotify-wrapped-minutes-is-normal): about 15,800 minutes for the average Spotify listener on Spotify's 2025 figures, against about 57,000 for all music (IFPI), what top 1% badges measure, with a calculator; updated 2026-11-30; published 2026-08-28.
 - [How much of your life do you spend on Instagram?](https://www.justhourglass.me/journal/how-much-of-your-life-do-you-spend-on-instagram): published 2026-03-06.
 - [How much time do you spend on YouTube?](https://www.justhourglass.me/journal/how-much-time-do-you-spend-on-youtube): published 2026-03-13.
 - [How much of your life do you spend sleeping?](https://www.justhourglass.me/journal/how-much-of-your-life-do-you-spend-sleeping): published 2026-03-20.

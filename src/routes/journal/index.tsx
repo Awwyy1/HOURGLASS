@@ -114,9 +114,9 @@ const articles: Article[] = [
     topic: "People & culture",
     title: "How many Spotify Wrapped minutes is normal?",
     date: "2026-08-28",
-    readingTime: "3 min",
+    readingTime: "4 min",
     excerpt:
-      "Spotify's own figures put the average listener near 15,800 minutes in a Wrapped year. The average person's music from every source comes to about 57,000, which gives any total a scale to sit on.",
+      "Spotify's 2025 figures work out to about 15,800 Wrapped minutes for the average listener, 49 a day, against about 57,000 for the average person's music from every source. Most top 1% badges rank one artist's fans, not your total.",
   },
   {
     slug: "how-much-time-do-you-spend-looking-for-lost-things",
