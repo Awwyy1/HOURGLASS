@@ -614,7 +614,7 @@
   padding-top: 11px;
   border-top: 1px solid var(--border);
   font: 400 10px/1.2 var(--font-mono);
-  letter-spacing: 0.15em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted-foreground);
   white-space: nowrap;
