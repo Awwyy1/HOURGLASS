@@ -69,6 +69,15 @@ export const LIFETIMES: Lifetime[] = [
     "share": 19.6
   },
   {
+    "slug": "how-much-time-do-you-spend-listening-to-music",
+    "title": "Average music listening time per day, month and year",
+    "hoursPerDay": 2.96,
+    "years": 11.1,
+    "span": 60,
+    "sleep": false,
+    "share": 14.1
+  },
+  {
     "slug": "how-much-time-do-you-spend-on-household-chores",
     "title": "How much time do you spend on household chores?",
     "hoursPerDay": 2,
@@ -121,15 +130,6 @@ export const LIFETIMES: Lifetime[] = [
     "span": 40,
     "sleep": false,
     "share": 6.2
-  },
-  {
-    "slug": "how-much-time-do-you-spend-listening-to-music",
-    "title": "Average music listening time per day, month and year",
-    "hoursPerDay": 1.05,
-    "years": 3.9,
-    "span": 60,
-    "sleep": false,
-    "share": 4.9
   },
   {
     "slug": "how-much-time-do-you-spend-getting-ready",

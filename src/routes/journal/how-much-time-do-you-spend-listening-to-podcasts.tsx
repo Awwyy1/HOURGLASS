@@ -55,6 +55,7 @@ function Article() {
         title="How much time do you spend listening to podcasts?"
         description="Weekly podcast listeners average around eight hours a week, which comes to nearly three waking years over an adult life. The medium is unusual because most of those hours were not taken from anything else."
         datePublished="2026-08-18"
+        dateModified="2026-11-30"
         slug="how-much-time-do-you-spend-listening-to-podcasts"
       />
       <Breadcrumbs
@@ -99,7 +100,7 @@ function Article() {
         <p>
           Eight hours a week is 416 hours a year. Across forty years of adult
           listening, the total comes to around 16,600 hours, or about 2.8 waking
-          years. That places podcasts close to the lifetime total for{" "}
+          years. That is about a quarter of the lifetime total for{" "}
           <Link
             to="/journal/how-much-time-do-you-spend-listening-to-music"
             className="underline underline-offset-2 hover:text-muted-foreground transition"

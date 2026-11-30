@@ -12,43 +12,60 @@ export const Route = createFileRoute(
   component: Article,
 });
 
+/**
+ * The visible question. The search result title stays as a literal on PageSEO
+ * below, where scripts/gen-lifetimes.mjs reads it for the summary page.
+ */
+const TITLE = "How much time do you spend listening to music?";
+const DESCRIPTION =
+  "The IFPI average is 20.7 hours of music a week: nearly 3 hours (177 minutes) a day, 90 hours (5,400 minutes) a month and 1,079 hours (64,800 minutes) a year.";
+
+/**
+ * IFPI Engaging with Music 2023: 20.7 hours a week, averaged across its 18
+ * core markets (26 countries surveyed), so 20.7 / 7 = 2.957 h,
+ * about 177 minutes a day. A year is 2.957 × 365 = 1,079 h (64,761 min),
+ * 45 full days. Over 60 years that is 64,761 h, and 64,761 / 5,840 waking
+ * hours a year = 11.1 waking years. The why scale marks the U.S. range:
+ * Luminate 13.4 h a week (115 min a day) to Nielsen 2019 26.9 h (231 min).
+ */
 const FIGURE: LifeFigureData = {
   answer: {
-    value: "≈4",
+    value: "≈11",
     unit: "waking years",
-    text: "of a 60-year adult listening life, at 32 hours a month.",
+    text: "over 60 adult years, at the IFPI average of 20.7 hours of music a week.",
   },
   day: {
-    hours: 1.05,
-    value: "4.4%",
-    text: "of every day: just over an hour of music, often in the background.",
+    hours: 2.957143,
+    value: "12%",
+    text: "of every day: about 2 hours 57 minutes of music, much of it alongside something else.",
   },
   toYear: {
     op: "× 365",
     text: "every day of the year",
   },
   year: {
-    days: 16,
-    value: "16 days",
-    text: "384 hours a year",
+    days: 45,
+    value: "45 days",
+    text: "about 1,079 hours a year",
   },
   toLife: {
     op: "× 60",
-    text: "60 adult listening years",
+    text: "60 adult years",
   },
   life: {
-    years: 3.9,
+    years: 11.1,
     total: 60,
-    value: "3.9 yrs",
-    text: "of your 60 waking years: 23,040 hours. Much of it stacks with other tasks.",
+    value: "11.1 yrs",
+    text: "of your 60 waking years: about 64,800 hours, many of them shared with other things.",
   },
   why: {
-    title: "Why 1 hour",
-    max: 90,
-    marker: 63,
-    ticks: [0, 30, 63, 90],
-    unit: "min",
-    text: "All sources: 32 h a month (Nielsen Music 360). Spotify subscribers about 30 min a day in the app.",
+    title: "Why 177 minutes",
+    max: 300,
+    band: [115, 231],
+    marker: 177,
+    ticks: [0, 115, 177, 231, 300],
+    unit: "m",
+    text: "IFPI 2023: 20.7 h a week across its 18 core markets. The last totals from the two U.S. series run from 13.4 h (Luminate, 2023) to 26.9 h (Nielsen, 2019), 115 to 231 min a day.",
   },
 };
 
@@ -57,115 +74,131 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="Average music listening time per day, month and year"
-        description="About 32 hours a month: just over an hour a day, roughly 1,900 minutes a month and 23,000 a year. Set your own daily time and see your lifetime total."
+        description={DESCRIPTION}
         ogType="article"
       />
       <ArticleSchema
-        title="How much time do you spend listening to music?"
-        description="About 32 hours a month: just over an hour a day, roughly 1,900 minutes a month and 23,000 a year. Set your own daily time and see your lifetime total."
+        title={TITLE}
+        description={DESCRIPTION}
         datePublished="2026-06-12"
+        dateModified="2026-11-30"
         slug="how-much-time-do-you-spend-listening-to-music"
       />
       <Breadcrumbs
         crumbs={[
           { label: "Hourglass", to: "/" },
           { label: "Journal", to: "/journal" },
-          { label: "How much time do you spend listening to music?" },
+          { label: TITLE },
         ]}
       />
 
       <header className="mb-16">
-        <div className="mb-6 flex items-center gap-4 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
+        <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
           <time dateTime="2026-06-12">June 12, 2026</time>
           <span>·</span>
-          <span>3 min read</span>
+          <span>
+            Updated <time dateTime="2026-11-30">November 30, 2026</time>
+          </span>
+          <span>·</span>
+          <span>4 min read</span>
         </div>
         <h1 className="font-serif text-4xl italic tracking-tight text-foreground md:text-5xl leading-tight">
-          How much time do you spend listening to music?
+          {TITLE}
         </h1>
         <p className="mt-6 font-serif text-[17px] leading-relaxed text-muted-foreground">
-          Music is the only major time category in this project where almost no one
-          feels guilty about the hours. That makes it worth looking at carefully.
+          Surveys of music listening put the average anywhere from under two hours a day to more
+          than four and a half, depending on who is asked, how the hours are counted and the year
+          the question was put.
         </p>
       </header>
 
       <LifeFigure data={FIGURE} />
 
       <AnswerBlock>
-        Americans spend about 32 hours a month listening to music across all platforms, which is a little over an hour a day. Across a 60-year listening life that comes to 23,040 hours, or just under four waking years, more than most people accumulate on any single social platform.
+        People listen to about 20.7 hours of music a week, according to the IFPI&apos;s 2023
+        Engaging with Music survey of more than 43,000 internet users aged 16 to 64 in 26
+        countries. That average, taken across the survey&apos;s 18 core markets, is about 2 hours
+        57 minutes a day, roughly 90 hours (5,400 minutes) a month and 1,079 hours a year. Over 60
+        adult years it comes to about 64,800 hours, or 11.1 waking years, much of it spent doing
+        something else at the same time.
       </AnswerBlock>
 
       <PeriodTable data={FIGURE} />
 
-
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          Nielsen's Music 360 report found that Americans spend an average of 32 hours
-          per month listening to music across all sources — streaming services, radio,
-          owned files, and video platforms. That works out to just over an hour a day.
-          Spotify, which had 602 million monthly active users in 2023, reports that
-          its subscribers average around 30 minutes of listening per day on the platform
-          alone, with total music listening running considerably higher once offline
-          and background listening are included. The IFPI's Global Music Report has
-          consistently found similar figures across multiple markets.
+          The IFPI, the recording industry&apos;s international body, found 20.7 hours a week in
+          fieldwork between August and October 2023, up from 17.8 hours in 2018 and 20.1 in 2022.
+          That figure counts every format people report, and audio and video streaming together
+          take 63% of it. Edison Research&apos;s Share of Ear diaries, which log everything
+          Americans aged 13 and over listen to in a day, found 3 hours 57 minutes of audio a day in
+          the second quarter of 2026. A 2024 Edison analysis put music at about three-quarters of
+          audio time. That works out to nearly three hours of music a day, within a few minutes of
+          the IFPI average, though the figure is this journal&apos;s calculation rather than one
+          Edison publishes.
         </p>
 
         <p>
-          At 32 hours per month across a 60-year adult listening life, the cumulative
-          total is 23,040 hours. In waking days, that is roughly 1,440 — just under
-          four waking years. That figure is larger than the lifetime total for Instagram,
-          larger than most estimates for TikTok, and comparable to the career total for
-          email. Music listening accumulates more quietly than screen time because it
-          is frequently a background activity. The hours are real even when the attention
-          is divided.
-        </p>
-
-        <h2 className="pt-8 font-serif text-2xl italic text-foreground">
-          How streaming changed the relationship between people and listening time.
-        </h2>
-
-        <p>
-          Before streaming, music required either a purchase decision or a radio. Both
-          imposed a degree of intentionality: you bought the album, or you accepted what
-          was playing. Streaming removed that friction entirely. The consequence has been
-          a large increase in total listening hours — Spotify reported a 25 percent
-          increase in listening time per user between 2017 and 2020 — but also a shift
-          in how people listen. The playlist and algorithm model encourages passive,
-          continuous listening rather than the more deliberate experience of sitting with
-          a specific record from beginning to end. More hours, but a different relationship
-          with what is filling them.
-        </p>
-
-        <p>
-          Podcast listening now competes directly for the same hours. Edison Research
-          found that weekly podcast listeners in the US spend an average of seven hours
-          per week on podcasts, a figure that has roughly doubled since 2017. For people
-          who listen to both music and podcasts during commutes, exercise, and household
-          tasks, the combined audio category represents the largest single slice of
-          discretionary time after screen use.
+          At 20.7 hours a week, about 2 hours 57 minutes a day, a year of listening comes to 1,079
+          hours, which is about 45 full days or 67 waking ones. Over 60 adult years the total is
+          around 64,800 hours, or roughly 11.1 waking years. The 64,800 is also the number of
+          minutes in a single year, since both multiply the yearly 1,079 hours by 60. The lifetime
+          total is more than the roughly 7.5 waking years this journal finds for social media over 50 years
+          and less than the 15.5 it finds for phones over 62. Music is one of the few large
+          categories that often stacks with other activities instead of displacing them, playing
+          through commutes, cooking, work and exercise that would take the same time without it.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
-          What makes music different from every other category on this list.
+          Why the surveys disagree.
         </h2>
 
         <p>
-          Almost every other large time category in a modern life competes with something
-          else. Time on your phone is time not spent in conversation. Time in meetings is
-          time not available for focused work. Time on social media is time not reading,
-          exercising, or sleeping. Music is one of the few categories that genuinely stacks
-          with other activities rather than displacing them. The 32 hours per month is
-          largely not 32 hours taken from something else. It accompanies commuting, cooking,
-          exercise, and household tasks that would be happening anyway. The hours are still
-          real, but their opportunity cost is structured differently.
+          American surveys spread much wider, because they sample different people and ask the
+          question in different ways. Nielsen&apos;s Music 360, a survey of more than 3,000
+          Americans aged 13 and over, put listening at 32.1 hours a week in 2017, more than four and
+          a half hours a day, up from 26.6 hours in 2016. Its 2019 edition found 26.9 hours, about 3
+          hours 51 minutes a day. That was the last edition published under Nielsen&apos;s name, so
+          the Nielsen run ends on a fall of five hours a week in two years.
+        </p>
+
+        <p>
+          Nielsen Music became MRC Data in 2020 and Luminate in 2022. Luminate&apos;s version of the
+          study reports about half the 2019 figure, 13.4 hours a week among American music
+          listeners in the third quarter of 2023, or 1 hour 55 minutes a day, with Gen Z at 16.8
+          hours. A drop that steep between Nielsen&apos;s last edition and Luminate&apos;s points to
+          a change in the question rather than a collapse in listening, so the two series cannot be
+          read as one line. All of these totals are self-reported and include music playing while
+          people do something else. The IFPI&apos;s 20.7 hours sits between the two American series
+          and close to what Edison&apos;s diaries imply, which is why this article uses it.
+        </p>
+
+        <h2 className="pt-8 font-serif text-2xl italic text-foreground">
+          Where Spotify fits inside the total.
+        </h2>
+
+        <p>
+          Spotify publishes its own listening figures, and they cover a much smaller part of the
+          day. Its users streamed 211 billion hours in 2025, which across the roughly 700 million
+          people active in an average month comes to about 25 hours a month each, the same as the
+          company reported for the end of 2017. That is about 49 minutes a day of music, podcasts
+          and video together, a little over a quarter of the IFPI&apos;s daily figure. The average
+          covers free and paying users alike, and Spotify said in its 2018 prospectus that Premium
+          subscribers had historically streamed more than three times as much as free listeners.
+          Over the January to mid-November window that Wrapped counts, 49 minutes a day becomes{" "}
+          <Link
+            to="/journal/how-many-spotify-wrapped-minutes-is-normal"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            a Wrapped total of about 15,800 minutes
+          </Link>{" "}
+          for the average listener.
         </p>
 
         <p className="text-muted-foreground">
-          Four waking years is the lifetime number for an average listener. For someone
-          who uses music as a constant companion through their working hours, the total
-          is considerably higher. Whether that time is well spent is harder to argue
-          against than most screen categories — which may be exactly why no one bothers
-          to argue against it at all.
+          About 2 hours 57 minutes a day, 1,079 hours a year and 11.1 waking years across an adult
+          life by the IFPI&apos;s count, against 49 minutes a day for the average Spotify user and 1
+          hour 55 minutes to 4 hours 35 minutes across the Luminate and Nielsen figures above.
         </p>
       </div>
 
@@ -173,11 +206,15 @@ function Article() {
         faqs={[
           {
             q: "How many hours a day does the average person spend listening to music?",
-            a: "Around one hour per day, based on Nielsen's Music 360 research putting average monthly listening at 32 hours across all platforms. Spotify's internal data suggests subscribers average about 30 minutes on the platform specifically, with additional listening happening elsewhere. The figure varies considerably by age group, with younger listeners generally spending more time, and by lifestyle — people with long commutes or physical jobs that permit background listening tend to run well above the average."
+            a: "About three hours. The IFPI's 2023 survey of internet users aged 16 to 64 found 20.7 hours a week across its 18 core markets, or 2 hours 57 minutes a day. Edison Research's diaries of American listening point to almost the same figure. The last totals from the two American survey series run from about 1 hour 55 minutes a day in Luminate's 2023 study to 3 hours 51 minutes in Nielsen's 2019 one. Younger people listen to more audio overall, and in early 2026 Edison found 4 hours 30 minutes a day among 13 to 34 year olds against 3 hours 17 minutes for those 55 and over.",
           },
           {
-            q: "How much time do people spend on Spotify per day?",
-            a: "Spotify's own data puts average daily listening time for subscribers at around 30 minutes on the platform. That figure is lower than total music listening time because it excludes radio, other streaming services, and any listening done outside the app. Regular Spotify users who use it as their primary music source tend to average higher — closer to 45 to 60 minutes per day — particularly when counting background listening during commutes or exercise that does not require active attention."
+            q: "How many minutes a year does the average person listen to music?",
+            a: "About 64,800 minutes, or 1,079 hours and roughly 45 full days, at the IFPI average of 20.7 hours a week. The average Spotify user's 49 minutes a day comes to about 18,000 minutes over a full year, a little over a quarter of that total. The Wrapped figure Spotify shows at the end of each year covers only January to mid-November, which brings the average listener's total down to about 15,800.",
+          },
+          {
+            q: "How many hours a month do people spend listening to music?",
+            a: "About 90 hours, or roughly 5,400 minutes, at 20.7 hours a week. Nielsen's widely reported 32 hours from 2017 was 32.1 hours a week, not a month, which comes to about 139 hours a month. Luminate's latest figure, 13.4 hours a week in 2023, is about 58 hours a month.",
           },
         ]}
       />
@@ -194,12 +231,6 @@ function Article() {
             How much time do you spend reading books in a lifetime? →
           </Link>
           <Link
-            to="/journal/how-many-spotify-wrapped-minutes-is-normal"
-            className="block font-serif text-lg italic text-foreground transition hover:text-muted-foreground"
-          >
-            How many Spotify Wrapped minutes is normal? →
-          </Link>
-          <Link
             to="/journal/how-much-time-do-you-spend-listening-to-podcasts"
             className="block font-serif text-lg italic text-foreground transition hover:text-muted-foreground"
           >
@@ -211,7 +242,10 @@ function Article() {
       <div className="mt-10 border-t border-border pt-8">
         <p className="font-serif text-[17px] italic text-foreground/75">
           Put your own numbers into the{" "}
-          <a href="/calculator" className="underline underline-offset-2 hover:text-foreground transition">
+          <a
+            href="/calculator"
+            className="underline underline-offset-2 hover:text-foreground transition"
+          >
             Hourglass calculator
           </a>{" "}
           and see where your years actually go.
