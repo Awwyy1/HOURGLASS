@@ -64,6 +64,7 @@ function Article() {
         title="How much of your life do you spend exercising?"
         description="The Bureau of Labor Statistics found Americans average 17 minutes of intentional exercise per day. Over a lifetime that is just over a year of waking time — and only 23 percent of adults meet the minimum health guidelines."
         datePublished="2026-06-27"
+        dateModified="2026-11-30"
         slug="how-much-of-your-life-do-you-spend-exercising"
       />
       <Breadcrumbs
@@ -114,8 +115,8 @@ function Article() {
           6,205 hours, or roughly 388 waking days. Just over a year of conscious time
           devoted to deliberate physical activity across an entire life. For context,
           that is less than the lifetime total for Netflix, less than the career total
-          for email, and roughly comparable to the time spent waiting in lines and
-          waiting rooms. The activity that has the clearest documented impact on
+          for email, and roughly comparable to the time spent waiting in queues, at red lights, on
+          hold and in waiting rooms. The activity that has the clearest documented impact on
           longevity and quality of life gets about as much lifetime attention as
           enforced inactivity.
         </p>

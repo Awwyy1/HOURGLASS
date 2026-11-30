@@ -42,7 +42,7 @@ const FIGURE: LifeFigureData = {
     years: 1.13,
     total: 60,
     value: "1.1 yrs",
-    text: "of your 60 waking years: about 6,600 hours, none of it chosen.",
+    text: "of your 60 waking years: about 6,600 hours of waiting.",
   },
   why: {
     title: "Why 18 minutes",
@@ -65,7 +65,7 @@ function Article() {
         title={TITLE}
         description={DESCRIPTION}
         datePublished="2026-06-26"
-        dateModified="2026-11-29"
+        dateModified="2026-11-30"
         slug="how-much-time-do-you-spend-waiting"
       />
       <Breadcrumbs
@@ -87,17 +87,18 @@ function Article() {
         </h1>
         <p className="mt-6 font-serif text-[17px] leading-relaxed text-muted-foreground">
           Waiting arrives in fragments too small to notice one at a time, a few minutes in a queue
-          and a few more at a red light, and the official time diaries barely record it. Counted
-          part by part, the fragments come to a little over one waking year of an adult life.
+          and a minute at a red light. The official time diaries barely record it, but counted part
+          by part the fragments come to a little over one waking year of an adult life for someone
+          who drives.
         </p>
       </header>
 
       <LifeFigure data={FIGURE} />
 
       <AnswerBlock>
-        Counted from its measured parts, waiting takes about 18 minutes a day for an adult who
-        drives: about 11 minutes in queues, six at red lights, half a minute on hold and around ten
-        seconds in doctors&apos; waiting rooms. That is about 110 hours a year and 6,600 hours over
+        Added up part by part, waiting takes about 18 minutes a day for an adult who drives: 11
+        minutes in queues, six at red lights, half a minute on hold and around ten seconds in
+        doctors&apos; waiting rooms. That is about 110 hours a year and 6,600 hours over
         60 adult years, roughly 410 waking days. An adult who does not drive waits about 12 minutes
         a day.
       </AnswerBlock>
@@ -106,27 +107,17 @@ function Article() {
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The most careful record of how Americans spend their days, the American Time Use Survey,
-          has dozens of codes for waiting but catches little of it, because people tend to record a
-          wait as whatever it was a wait for. A checkout line goes down as shopping, time before an
-          appointment as medical care and time at a red light as travel. Stephen Holt and Katie
-          Vinopal, who used its diaries in a 2023 paper in <em>Nature Human Behaviour</em>, still
-          found a clear pattern in the waiting it does record: lower-income Americans spend at least
-          six more hours a year waiting for services than higher-income ones.
-        </p>
-
-        <p>
-          This page builds the total instead from the parts the journal has measured one at a
-          time. British polls put the time spent{" "}
+          The total here is built from the parts this journal has estimated one at a time. A 2009
+          poll of 3,000 Britons, who were asked to recall their own time, put the hours spent{" "}
           <Link to="/journal/how-much-of-your-life-do-you-spend-waiting-in-line" className={link}>
             in queues
           </Link>{" "}
-          at about 67 hours a year, or 11 minutes a day. A driver spends about six minutes a day{" "}
+          at about 67 a year, or 11 minutes a day. A driver spends about six minutes a day{" "}
           <Link to="/journal/how-much-of-your-life-do-you-spend-at-red-lights" className={link}>
             stopped at red lights
           </Link>
-          , roughly a tenth of the hour behind the wheel that the AAA Foundation for Traffic Safety
-          measures. Call data put{" "}
+          , on the estimate that roughly a tenth of the hour a day behind the wheel in the AAA
+          Foundation for Traffic Safety&apos;s survey is spent at signals. Call data put{" "}
           <Link to="/journal/how-much-time-do-you-spend-on-hold" className={link}>
             time on hold
           </Link>{" "}
@@ -140,9 +131,19 @@ function Article() {
 
         <p>
           At 18 minutes a day the total is about 110 hours a year and 6,600 hours across 60 adult
-          years, roughly 410 waking days or a little over one waking year. That is close to the 17
-          minutes a day that Americans spend on exercise, and the queues alone account for more
-          than half of it.
+          years, roughly 410 waking days or a little over one waking year. The queues alone account
+          for more than half of those 18 minutes, which come close to the 17 minutes a day that
+          Americans spend on exercise.
+        </p>
+
+        <p>
+          The most careful record of how Americans spend their days, the American Time Use Survey,
+          catches little of this despite its dozens of codes for waiting, because people tend to
+          record a wait as whatever it was a wait for. A checkout line goes down as shopping, time
+          before an appointment as medical care and time at a red light as travel. Stephen Holt and
+          Katie Vinopal, who used its diaries in a 2023 paper in <em>Nature Human Behaviour</em>,
+          still found a clear pattern in the waiting it does record: lower-income Americans spend at
+          least six more hours a year waiting for services than higher-income ones.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -151,30 +152,34 @@ function Article() {
 
         <p>
           Some waiting belongs to only part of the population and stays outside the 18 minutes. A
-          driver in congested traffic loses about seven more minutes a day, on INRIX&apos;s figure
-          of 43 hours a year{" "}
+          driver in congested traffic loses about seven more minutes a day, on INRIX&apos;s 2024
+          figure of 43 hours a year{" "}
           <Link to="/journal/how-much-time-do-you-spend-stuck-in-traffic" className={link}>
             stuck in traffic
           </Link>
-          , which takes a driver&apos;s daily total to about 25 minutes. A commuter who rides{" "}
+          , which takes a driver&apos;s daily total to at most about 25 minutes, since some of that
+          delay is spent at red lights already counted. A commuter who rides{" "}
           <Link to="/journal/how-much-of-your-life-do-you-spend-on-public-transport" className={link}>
             public transport
           </Link>{" "}
-          spends about 28 minutes of each working day at stops and on platforms, which lifts the
-          daily figure for someone without a car from about 12 minutes to about 30. The average
+          in one of the biggest American systems spends about 28 minutes of each working day at
+          stops and on platforms. Spread across the whole year that is about 18 minutes a day, which
+          lifts the daily figure for someone without a car from about 12 minutes to about 30. The
+          average
           adult also spends about ten hours a year{" "}
           <Link to="/journal/how-much-time-do-you-spend-at-airports" className={link}>
             at airports
           </Link>
-          , part of it in security lines that the queue polls already count.
+          , most of it walking, checking in and sitting at the gate rather than queuing, and almost
+          all of it among the minority who fly in a given year, so it too stays outside the total.
         </p>
 
         <p>
           The largest estimates in circulation count far more than this. A 1988 study by the
-          Pittsburgh consultancy Priority Management put five years of a life in line alone, and a
-          2019 Opinium poll for Privilege Insurance, in which British adults estimated every kind of
-          waiting, including for food to cook, came to 6.7 waking years. Both rest on what people
-          remember rather than what anyone timed.
+          Pittsburgh consultancy Priority Management put five years of a life in line alone, from
+          stopwatch timings that were never published in detail. A 2019 Opinium poll for Privilege
+          Insurance asked British adults to estimate a long list of everyday waits, from food cooking
+          to slow technology, and their answers come to 6.7 waking years.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -182,25 +187,25 @@ function Article() {
         </h2>
 
         <p>
-          Smartphones changed what waiting feels like, whatever they did to its length. In 2015 the
+          Smartphones altered what waiting feels like, whatever they did to its length. In 2015 the
           Pew Research Center found that 93 percent of smartphone owners aged 18 to 29 had used their
-          phone to avoid being bored. Before the phone a queue meant time with nothing to do, the
-          condition that David Maister&apos;s 1985 essay on queues identified as the reason
-          unoccupied waits feel longer than occupied ones. Whether the total itself has shrunk is a
-          separate question, and nobody has measured it.
+          phone to avoid being bored. Before the phone a queue meant time with nothing to do, and
+          David Maister&apos;s 1985 essay on queues set out the principle that unoccupied time feels
+          longer than occupied time. Whether the total itself has shrunk is a separate question,
+          and nobody has measured it.
         </p>
 
         <p className="text-muted-foreground">
-          About 18 minutes a day for a driver and 12 for everyone else, 110 hours a year and about
-          6,600 hours across an adult life: a little over one waking year in queues, at red lights,
-          on hold and in waiting rooms.
+          About 18 minutes a day for a driver, 110 hours a year and about 6,600 hours across an
+          adult life, a little over one waking year, against about 12 minutes a day and some 270
+          waking days without a car.
         </p>
 
         <p className="border-t border-border pt-6 text-sm leading-relaxed text-muted-foreground">
           Correction, November 29, 2026. Earlier versions of this article said that Americans spend
-          about 37 minutes a day waiting and attributed the figure to time-use researchers. This
-          journal could not find any study behind it, and the total is now built from the measured
-          parts above.
+          about 37 minutes a day waiting, or just over two waking years of an adult life, and
+          attributed the figure to time-use researchers. This journal could not find any study
+          behind it, and the total is now built from the separate estimates above.
         </p>
       </div>
 
@@ -208,11 +213,11 @@ function Article() {
         faqs={[
           {
             q: "How much time does the average person spend waiting in their lifetime?",
-            a: "About 6,600 hours over 60 adult years, or roughly 410 waking days, for an American adult who drives. That is about 18 minutes a day: around 11 in queues, six at red lights, half a minute on hold and about ten seconds in doctors' waiting rooms. Someone who does not drive waits about 12 minutes a day, and a driver who also sits in heavy traffic closer to 25.",
+            a: "About 6,600 hours over 60 adult years, or roughly 410 waking days, for an adult who drives. That is about 18 minutes a day: around 11 in queues, six at red lights, half a minute on hold and about ten seconds in doctors' waiting rooms. Someone who does not drive waits about 12 minutes a day, and a driver who commutes in congested city traffic closer to 25.",
           },
           {
             q: "Is it true that people spend years of their lives waiting?",
-            a: "Only on the largest estimates, which rest on what people remember. A 1988 study by the consultancy Priority Management claimed five years in line alone, and a 2019 poll of British adults for Privilege Insurance, counting every kind of waiting including for food to cook, came to 6.7 waking years. Built from measured parts, the total for an American driver is a little over one waking year across an adult life.",
+            a: "Only on the largest estimates, which either cannot be checked or count far more kinds of waiting. A 1988 study by the consultancy Priority Management claimed five years in line alone but never published its timings in detail, and a 2019 poll for Privilege Insurance, in which British adults added up a long list of everyday waits including for food to cook, came to 6.7 waking years. Added up part by part, the total for an adult who drives is a little over one waking year across an adult life.",
           },
         ]}
       />
@@ -233,12 +238,6 @@ function Article() {
             className="block font-serif text-lg italic text-foreground transition hover:text-muted-foreground"
           >
             How much of your life do you spend at red lights? →
-          </Link>
-          <Link
-            to="/journal/how-much-time-do-you-spend-on-hold"
-            className="block font-serif text-lg italic text-foreground transition hover:text-muted-foreground"
-          >
-            How much time do you spend on hold in a lifetime? →
           </Link>
         </div>
       </div>

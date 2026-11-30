@@ -118,7 +118,7 @@ function Article() {
           At 67 hours a year, about 11 minutes a day, the total over 60 adult years is around 4,020
           hours, or 251 waking days. Those 11 minutes are the largest part of the roughly 18 a day
           this journal counts as waiting for an adult who drives, ahead of the six minutes at red
-          lights, about half a minute on hold and a few seconds in doctors&apos; waiting rooms.
+          lights, about half a minute on hold and about ten seconds in doctors&apos; waiting rooms.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">

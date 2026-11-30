@@ -152,7 +152,7 @@ function Article() {
 
         <p>
           Counting queues, red lights, hold queues and waiting rooms together, this journal puts
-          the waiting in an American driver&apos;s day at about 18 minutes, which comes to a little
+          the waiting in a driver&apos;s day at about 18 minutes, which comes to a little
           over one waking year across an adult life. Hold time is one of the smaller pieces of that,
           well behind the roughly 137 waking days a driver spends at red lights, and it is the only
           one that arrives with its own soundtrack.

@@ -260,7 +260,7 @@ const articles: Article[] = [
     date: "2026-06-30",
     readingTime: "3 min",
     excerpt:
-      "INRIX found the average US driver lost 43 hours to congestion in 2023, on top of the baseline commute itself. In the worst cities, the figure exceeds 100 hours a year. Over a 40-year driving career, that is more than two-thirds of a waking year spent purely on delay.",
+      "INRIX found the average US driver lost 43 hours to congestion in 2024, on top of the baseline commute itself. In the worst cities, the figure exceeds 100 hours a year. Over a 40-year driving career, that is more than two-thirds of a waking year spent purely on delay.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-exercising",
@@ -268,7 +268,7 @@ const articles: Article[] = [
     date: "2026-06-27",
     readingTime: "3 min",
     excerpt:
-      "Americans average 17 minutes of intentional exercise per day. Over a lifetime that adds up to just over a year of waking time, about as much as goes to waiting and about a quarter of what goes to television.",
+      "Americans average 17 minutes of intentional exercise per day. Over a lifetime that adds up to just over a year of waking time, about as much as goes to waiting and a small fraction of what goes to television.",
   },
   {
     slug: "how-much-time-do-you-spend-waiting",
@@ -276,7 +276,7 @@ const articles: Article[] = [
     date: "2026-06-26",
     readingTime: "3 min",
     excerpt:
-      "Counted from its measured parts, waiting takes about 18 minutes a day for an adult who drives: queues, red lights, hold music and waiting rooms. Over 60 adult years that is about 6,600 hours, roughly 410 waking days.",
+      "Added up part by part, waiting takes about 18 minutes a day for an adult who drives: queues, red lights, hold music and waiting rooms. Over 60 adult years that is about 6,600 hours, roughly 410 waking days.",
   },
   {
     slug: "how-much-time-do-you-spend-watching-sports",
