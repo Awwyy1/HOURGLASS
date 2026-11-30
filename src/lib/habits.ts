@@ -237,6 +237,12 @@ const META: Record<string, Meta> = {
     card: "driving",
     group: "On the move",
   },
+  "how-much-of-your-life-do-you-spend-on-public-transport": {
+    id: "transit",
+    label: "Public transport",
+    card: "transit time",
+    group: "On the move",
+  },
   "how-much-of-your-life-do-you-spend-commuting": {
     id: "commuting",
     label: "Commuting",

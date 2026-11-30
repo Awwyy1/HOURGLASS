@@ -129,7 +129,7 @@ export function RateCalculator({
           label: share.label,
           big: yearHours < 10 ? yearHours.toFixed(1) : fmt(yearHours),
           unit: "hours a year",
-          sentence: `${fmt(c)} ${c === 1 ? "time" : "times"} a month, ${fmt(m)} minutes each.`,
+          sentence: `${Number.isInteger(c) ? fmt(c) : c.toFixed(1)} ${c === 1 ? "time" : "times"} a ${per}, ${fmt(m)} minutes each.`,
           stats: [
             [`${fmt(lifeHours)} h`, `over ${years} years`],
             [fmt(lifeHours / 16), "waking days"],

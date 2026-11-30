@@ -45,9 +45,9 @@ const FIGURE: LifeFigureData = {
     title: "Why 43 hours",
     max: 120,
     marker: 43,
-    ticks: [0, 43, 101, 120],
+    ticks: [0, 43, 102, 120],
     unit: "h",
-    text: "US average 43 h a year lost to congestion (INRIX, 2023). New York 101 h, Chicago 96 h.",
+    text: "US average 43 h a year lost to congestion (INRIX, 2024). New York and Chicago 102 h each.",
   },
 };
 
@@ -56,14 +56,14 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend stuck in traffic?"
-        description="INRIX found the average US driver lost 43 hours to congestion in 2023. Over a 40-year driving career, that comes to about 108 waking days spent not moving."
+        description="INRIX found the average US driver lost 43 hours to congestion in 2024. Over a 40-year driving career, that comes to about 108 waking days spent not moving."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend stuck in traffic?"
-        description="INRIX found the average US driver lost 43 hours to congestion in 2023. Over a 40-year driving career, that comes to about 108 waking days spent not moving."
+        description="INRIX found the average US driver lost 43 hours to congestion in 2024. Over a 40-year driving career, that comes to about 108 waking days spent not moving."
         datePublished="2026-06-30"
-        dateModified="2026-11-20"
+        dateModified="2026-11-30"
         slug="how-much-time-do-you-spend-stuck-in-traffic"
       />
       <Breadcrumbs
@@ -99,7 +99,7 @@ function Article() {
         <p>
           INRIX, which tracks traffic congestion across major metro areas using GPS
           data from millions of vehicles, found that the average American driver lost
-          43 hours to congestion in 2023, up from 42 hours the year before as commuting
+          43 hours to congestion in 2024, up from 42 hours the year before as commuting
           patterns continued recovering after the pandemic. That figure specifically
           measures delay: the extra time a trip takes because of traffic, compared to
           how long it would take on an open road. It sits on top of, not inside, the
@@ -109,8 +109,8 @@ function Article() {
         <p>
           At 43 hours per year across a 40-year driving career, the total is 1,720
           hours, or roughly 108 waking days. In the worst American cities the number
-          is considerably higher. INRIX's 2023 report found drivers in New York City
-          losing 101 hours to congestion, and Chicago drivers losing 96. At 100 hours
+          is considerably higher. INRIX's 2024 report found drivers in New York City
+          and Chicago each losing 102 hours to congestion. At 100 hours
           per year across the same 40-year period, the lifetime total climbs to 4,000
           hours, or about 250 waking days. Just over two-thirds of a waking year spent
           specifically on delay, not on the trip itself, in a single major city.
@@ -171,11 +171,11 @@ function Article() {
         faqs={[
           {
             q: "How many hours a year does the average American driver lose to traffic?",
-            a: "INRIX found the average US driver lost 43 hours to congestion in 2023, a figure that measures delay specifically — the extra time added to a trip beyond what it would take on an open road. That number sits on top of the baseline commute time itself. In the most congested cities, including New York and Chicago, the figure runs well over 90 hours per year, more than double the national average."
+            a: "INRIX found the average US driver lost 43 hours to congestion in 2024, a figure that measures delay specifically: the extra time added to a trip beyond what it would take on an open road. That number sits on top of the baseline commute time itself. In the most congested cities, New York and Chicago, it reached 102 hours, more than double the national average."
           },
           {
             q: "Which US cities have the worst traffic congestion?",
-            a: "INRIX's 2023 Global Traffic Scorecard placed New York City at the top of major US metros, with drivers losing around 101 hours annually to congestion. Chicago followed closely at 96 hours. Boston, Philadelphia, and Miami have consistently ranked in the top tier of congested cities across recent years. Congestion levels dropped sharply in 2020 due to the pandemic but had largely returned to pre-pandemic levels in most metro areas by 2023, despite continued hybrid work arrangements."
+            a: "INRIX's 2024 Global Traffic Scorecard placed New York City and Chicago at the top of major US metros, with drivers in each losing about 102 hours to congestion, up from 101 and 96 the year before. Boston, Philadelphia, and Miami have consistently ranked in the top tier of congested cities across recent years. Congestion levels dropped sharply in 2020 due to the pandemic but had largely returned to pre-pandemic levels in most metro areas by 2023, despite continued hybrid work arrangements."
           },
         ]}
       />

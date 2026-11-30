@@ -32,6 +32,7 @@ import { Route as JournalHowMuchOfYourLifeDoYouSpendInSchoolRouteImport } from '
 import { Route as JournalHowMuchOfYourLifeDoYouSpendInTheShowerRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-in-the-shower'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendOnFacebookRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-on-facebook'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendOnInstagramRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-on-instagram'
+import { Route as JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-on-public-transport'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-on-the-toilet'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendOnTiktokRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-on-tiktok'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendOnYourLaptopRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-on-your-laptop'
@@ -44,6 +45,7 @@ import { Route as JournalHowMuchOfYourLifeDoYouSpendWorkingRouteImport } from '.
 import { Route as JournalHowMuchTimeDoParentsSpendWithTheirChildrenRouteImport } from './routes/journal/how-much-time-do-parents-spend-with-their-children'
 import { Route as JournalHowMuchTimeDoYouHaveLeftWithYourParentsRouteImport } from './routes/journal/how-much-time-do-you-have-left-with-your-parents'
 import { Route as JournalHowMuchTimeDoYouSpendAloneRouteImport } from './routes/journal/how-much-time-do-you-spend-alone'
+import { Route as JournalHowMuchTimeDoYouSpendAtAirportsRouteImport } from './routes/journal/how-much-time-do-you-spend-at-airports'
 import { Route as JournalHowMuchTimeDoYouSpendGettingReadyRouteImport } from './routes/journal/how-much-time-do-you-spend-getting-ready'
 import { Route as JournalHowMuchTimeDoYouSpendGroceryShoppingRouteImport } from './routes/journal/how-much-time-do-you-spend-grocery-shopping'
 import { Route as JournalHowMuchTimeDoYouSpendListeningToMusicRouteImport } from './routes/journal/how-much-time-do-you-spend-listening-to-music'
@@ -65,6 +67,7 @@ import { Route as JournalHowMuchTimeDoYouSpendStuckInTrafficRouteImport } from '
 import { Route as JournalHowMuchTimeDoYouSpendTextingRouteImport } from './routes/journal/how-much-time-do-you-spend-texting'
 import { Route as JournalHowMuchTimeDoYouSpendUsingAiRouteImport } from './routes/journal/how-much-time-do-you-spend-using-ai'
 import { Route as JournalHowMuchTimeDoYouSpendWaitingRouteImport } from './routes/journal/how-much-time-do-you-spend-waiting'
+import { Route as JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRouteImport } from './routes/journal/how-much-time-do-you-spend-waiting-at-the-doctor'
 import { Route as JournalHowMuchTimeDoYouSpendWatchingSportsRouteImport } from './routes/journal/how-much-time-do-you-spend-watching-sports'
 import { Route as JournalHowMuchTimeDoYouSpendWithYourFriendsRouteImport } from './routes/journal/how-much-time-do-you-spend-with-your-friends'
 import { Route as JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRouteImport } from './routes/journal/how-much-time-does-the-average-person-spend-on-email'
@@ -202,6 +205,12 @@ const JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute =
     path: '/how-much-of-your-life-do-you-spend-on-instagram',
     getParentRoute: () => JournalRoute,
   } as any)
+const JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute =
+  JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRouteImport.update({
+    id: '/how-much-of-your-life-do-you-spend-on-public-transport',
+    path: '/how-much-of-your-life-do-you-spend-on-public-transport',
+    getParentRoute: () => JournalRoute,
+  } as any)
 const JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute =
   JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRouteImport.update({
     id: '/how-much-of-your-life-do-you-spend-on-the-toilet',
@@ -272,6 +281,12 @@ const JournalHowMuchTimeDoYouSpendAloneRoute =
   JournalHowMuchTimeDoYouSpendAloneRouteImport.update({
     id: '/how-much-time-do-you-spend-alone',
     path: '/how-much-time-do-you-spend-alone',
+    getParentRoute: () => JournalRoute,
+  } as any)
+const JournalHowMuchTimeDoYouSpendAtAirportsRoute =
+  JournalHowMuchTimeDoYouSpendAtAirportsRouteImport.update({
+    id: '/how-much-time-do-you-spend-at-airports',
+    path: '/how-much-time-do-you-spend-at-airports',
     getParentRoute: () => JournalRoute,
   } as any)
 const JournalHowMuchTimeDoYouSpendGettingReadyRoute =
@@ -400,6 +415,12 @@ const JournalHowMuchTimeDoYouSpendWaitingRoute =
     path: '/how-much-time-do-you-spend-waiting',
     getParentRoute: () => JournalRoute,
   } as any)
+const JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute =
+  JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRouteImport.update({
+    id: '/how-much-time-do-you-spend-waiting-at-the-doctor',
+    path: '/how-much-time-do-you-spend-waiting-at-the-doctor',
+    getParentRoute: () => JournalRoute,
+  } as any)
 const JournalHowMuchTimeDoYouSpendWatchingSportsRoute =
   JournalHowMuchTimeDoYouSpendWatchingSportsRouteImport.update({
     id: '/how-much-time-do-you-spend-watching-sports',
@@ -466,6 +487,7 @@ export interface FileRoutesByFullPath {
   '/journal/how-much-of-your-life-do-you-spend-in-the-shower': typeof JournalHowMuchOfYourLifeDoYouSpendInTheShowerRoute
   '/journal/how-much-of-your-life-do-you-spend-on-facebook': typeof JournalHowMuchOfYourLifeDoYouSpendOnFacebookRoute
   '/journal/how-much-of-your-life-do-you-spend-on-instagram': typeof JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute
+  '/journal/how-much-of-your-life-do-you-spend-on-public-transport': typeof JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute
   '/journal/how-much-of-your-life-do-you-spend-on-the-toilet': typeof JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute
   '/journal/how-much-of-your-life-do-you-spend-on-tiktok': typeof JournalHowMuchOfYourLifeDoYouSpendOnTiktokRoute
   '/journal/how-much-of-your-life-do-you-spend-on-your-laptop': typeof JournalHowMuchOfYourLifeDoYouSpendOnYourLaptopRoute
@@ -478,6 +500,7 @@ export interface FileRoutesByFullPath {
   '/journal/how-much-time-do-parents-spend-with-their-children': typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   '/journal/how-much-time-do-you-have-left-with-your-parents': typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
   '/journal/how-much-time-do-you-spend-alone': typeof JournalHowMuchTimeDoYouSpendAloneRoute
+  '/journal/how-much-time-do-you-spend-at-airports': typeof JournalHowMuchTimeDoYouSpendAtAirportsRoute
   '/journal/how-much-time-do-you-spend-getting-ready': typeof JournalHowMuchTimeDoYouSpendGettingReadyRoute
   '/journal/how-much-time-do-you-spend-grocery-shopping': typeof JournalHowMuchTimeDoYouSpendGroceryShoppingRoute
   '/journal/how-much-time-do-you-spend-listening-to-music': typeof JournalHowMuchTimeDoYouSpendListeningToMusicRoute
@@ -499,6 +522,7 @@ export interface FileRoutesByFullPath {
   '/journal/how-much-time-do-you-spend-texting': typeof JournalHowMuchTimeDoYouSpendTextingRoute
   '/journal/how-much-time-do-you-spend-using-ai': typeof JournalHowMuchTimeDoYouSpendUsingAiRoute
   '/journal/how-much-time-do-you-spend-waiting': typeof JournalHowMuchTimeDoYouSpendWaitingRoute
+  '/journal/how-much-time-do-you-spend-waiting-at-the-doctor': typeof JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute
   '/journal/how-much-time-do-you-spend-watching-sports': typeof JournalHowMuchTimeDoYouSpendWatchingSportsRoute
   '/journal/how-much-time-do-you-spend-with-your-friends': typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   '/journal/how-much-time-does-the-average-person-spend-on-email': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
@@ -530,6 +554,7 @@ export interface FileRoutesByTo {
   '/journal/how-much-of-your-life-do-you-spend-in-the-shower': typeof JournalHowMuchOfYourLifeDoYouSpendInTheShowerRoute
   '/journal/how-much-of-your-life-do-you-spend-on-facebook': typeof JournalHowMuchOfYourLifeDoYouSpendOnFacebookRoute
   '/journal/how-much-of-your-life-do-you-spend-on-instagram': typeof JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute
+  '/journal/how-much-of-your-life-do-you-spend-on-public-transport': typeof JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute
   '/journal/how-much-of-your-life-do-you-spend-on-the-toilet': typeof JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute
   '/journal/how-much-of-your-life-do-you-spend-on-tiktok': typeof JournalHowMuchOfYourLifeDoYouSpendOnTiktokRoute
   '/journal/how-much-of-your-life-do-you-spend-on-your-laptop': typeof JournalHowMuchOfYourLifeDoYouSpendOnYourLaptopRoute
@@ -542,6 +567,7 @@ export interface FileRoutesByTo {
   '/journal/how-much-time-do-parents-spend-with-their-children': typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   '/journal/how-much-time-do-you-have-left-with-your-parents': typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
   '/journal/how-much-time-do-you-spend-alone': typeof JournalHowMuchTimeDoYouSpendAloneRoute
+  '/journal/how-much-time-do-you-spend-at-airports': typeof JournalHowMuchTimeDoYouSpendAtAirportsRoute
   '/journal/how-much-time-do-you-spend-getting-ready': typeof JournalHowMuchTimeDoYouSpendGettingReadyRoute
   '/journal/how-much-time-do-you-spend-grocery-shopping': typeof JournalHowMuchTimeDoYouSpendGroceryShoppingRoute
   '/journal/how-much-time-do-you-spend-listening-to-music': typeof JournalHowMuchTimeDoYouSpendListeningToMusicRoute
@@ -563,6 +589,7 @@ export interface FileRoutesByTo {
   '/journal/how-much-time-do-you-spend-texting': typeof JournalHowMuchTimeDoYouSpendTextingRoute
   '/journal/how-much-time-do-you-spend-using-ai': typeof JournalHowMuchTimeDoYouSpendUsingAiRoute
   '/journal/how-much-time-do-you-spend-waiting': typeof JournalHowMuchTimeDoYouSpendWaitingRoute
+  '/journal/how-much-time-do-you-spend-waiting-at-the-doctor': typeof JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute
   '/journal/how-much-time-do-you-spend-watching-sports': typeof JournalHowMuchTimeDoYouSpendWatchingSportsRoute
   '/journal/how-much-time-do-you-spend-with-your-friends': typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   '/journal/how-much-time-does-the-average-person-spend-on-email': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
@@ -596,6 +623,7 @@ export interface FileRoutesById {
   '/journal/how-much-of-your-life-do-you-spend-in-the-shower': typeof JournalHowMuchOfYourLifeDoYouSpendInTheShowerRoute
   '/journal/how-much-of-your-life-do-you-spend-on-facebook': typeof JournalHowMuchOfYourLifeDoYouSpendOnFacebookRoute
   '/journal/how-much-of-your-life-do-you-spend-on-instagram': typeof JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute
+  '/journal/how-much-of-your-life-do-you-spend-on-public-transport': typeof JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute
   '/journal/how-much-of-your-life-do-you-spend-on-the-toilet': typeof JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute
   '/journal/how-much-of-your-life-do-you-spend-on-tiktok': typeof JournalHowMuchOfYourLifeDoYouSpendOnTiktokRoute
   '/journal/how-much-of-your-life-do-you-spend-on-your-laptop': typeof JournalHowMuchOfYourLifeDoYouSpendOnYourLaptopRoute
@@ -608,6 +636,7 @@ export interface FileRoutesById {
   '/journal/how-much-time-do-parents-spend-with-their-children': typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   '/journal/how-much-time-do-you-have-left-with-your-parents': typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
   '/journal/how-much-time-do-you-spend-alone': typeof JournalHowMuchTimeDoYouSpendAloneRoute
+  '/journal/how-much-time-do-you-spend-at-airports': typeof JournalHowMuchTimeDoYouSpendAtAirportsRoute
   '/journal/how-much-time-do-you-spend-getting-ready': typeof JournalHowMuchTimeDoYouSpendGettingReadyRoute
   '/journal/how-much-time-do-you-spend-grocery-shopping': typeof JournalHowMuchTimeDoYouSpendGroceryShoppingRoute
   '/journal/how-much-time-do-you-spend-listening-to-music': typeof JournalHowMuchTimeDoYouSpendListeningToMusicRoute
@@ -629,6 +658,7 @@ export interface FileRoutesById {
   '/journal/how-much-time-do-you-spend-texting': typeof JournalHowMuchTimeDoYouSpendTextingRoute
   '/journal/how-much-time-do-you-spend-using-ai': typeof JournalHowMuchTimeDoYouSpendUsingAiRoute
   '/journal/how-much-time-do-you-spend-waiting': typeof JournalHowMuchTimeDoYouSpendWaitingRoute
+  '/journal/how-much-time-do-you-spend-waiting-at-the-doctor': typeof JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute
   '/journal/how-much-time-do-you-spend-watching-sports': typeof JournalHowMuchTimeDoYouSpendWatchingSportsRoute
   '/journal/how-much-time-do-you-spend-with-your-friends': typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   '/journal/how-much-time-does-the-average-person-spend-on-email': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
@@ -663,6 +693,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-in-the-shower'
     | '/journal/how-much-of-your-life-do-you-spend-on-facebook'
     | '/journal/how-much-of-your-life-do-you-spend-on-instagram'
+    | '/journal/how-much-of-your-life-do-you-spend-on-public-transport'
     | '/journal/how-much-of-your-life-do-you-spend-on-the-toilet'
     | '/journal/how-much-of-your-life-do-you-spend-on-tiktok'
     | '/journal/how-much-of-your-life-do-you-spend-on-your-laptop'
@@ -675,6 +706,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-parents-spend-with-their-children'
     | '/journal/how-much-time-do-you-have-left-with-your-parents'
     | '/journal/how-much-time-do-you-spend-alone'
+    | '/journal/how-much-time-do-you-spend-at-airports'
     | '/journal/how-much-time-do-you-spend-getting-ready'
     | '/journal/how-much-time-do-you-spend-grocery-shopping'
     | '/journal/how-much-time-do-you-spend-listening-to-music'
@@ -696,6 +728,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-you-spend-texting'
     | '/journal/how-much-time-do-you-spend-using-ai'
     | '/journal/how-much-time-do-you-spend-waiting'
+    | '/journal/how-much-time-do-you-spend-waiting-at-the-doctor'
     | '/journal/how-much-time-do-you-spend-watching-sports'
     | '/journal/how-much-time-do-you-spend-with-your-friends'
     | '/journal/how-much-time-does-the-average-person-spend-on-email'
@@ -727,6 +760,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-in-the-shower'
     | '/journal/how-much-of-your-life-do-you-spend-on-facebook'
     | '/journal/how-much-of-your-life-do-you-spend-on-instagram'
+    | '/journal/how-much-of-your-life-do-you-spend-on-public-transport'
     | '/journal/how-much-of-your-life-do-you-spend-on-the-toilet'
     | '/journal/how-much-of-your-life-do-you-spend-on-tiktok'
     | '/journal/how-much-of-your-life-do-you-spend-on-your-laptop'
@@ -739,6 +773,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-parents-spend-with-their-children'
     | '/journal/how-much-time-do-you-have-left-with-your-parents'
     | '/journal/how-much-time-do-you-spend-alone'
+    | '/journal/how-much-time-do-you-spend-at-airports'
     | '/journal/how-much-time-do-you-spend-getting-ready'
     | '/journal/how-much-time-do-you-spend-grocery-shopping'
     | '/journal/how-much-time-do-you-spend-listening-to-music'
@@ -760,6 +795,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-you-spend-texting'
     | '/journal/how-much-time-do-you-spend-using-ai'
     | '/journal/how-much-time-do-you-spend-waiting'
+    | '/journal/how-much-time-do-you-spend-waiting-at-the-doctor'
     | '/journal/how-much-time-do-you-spend-watching-sports'
     | '/journal/how-much-time-do-you-spend-with-your-friends'
     | '/journal/how-much-time-does-the-average-person-spend-on-email'
@@ -792,6 +828,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-in-the-shower'
     | '/journal/how-much-of-your-life-do-you-spend-on-facebook'
     | '/journal/how-much-of-your-life-do-you-spend-on-instagram'
+    | '/journal/how-much-of-your-life-do-you-spend-on-public-transport'
     | '/journal/how-much-of-your-life-do-you-spend-on-the-toilet'
     | '/journal/how-much-of-your-life-do-you-spend-on-tiktok'
     | '/journal/how-much-of-your-life-do-you-spend-on-your-laptop'
@@ -804,6 +841,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-parents-spend-with-their-children'
     | '/journal/how-much-time-do-you-have-left-with-your-parents'
     | '/journal/how-much-time-do-you-spend-alone'
+    | '/journal/how-much-time-do-you-spend-at-airports'
     | '/journal/how-much-time-do-you-spend-getting-ready'
     | '/journal/how-much-time-do-you-spend-grocery-shopping'
     | '/journal/how-much-time-do-you-spend-listening-to-music'
@@ -825,6 +863,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-you-spend-texting'
     | '/journal/how-much-time-do-you-spend-using-ai'
     | '/journal/how-much-time-do-you-spend-waiting'
+    | '/journal/how-much-time-do-you-spend-waiting-at-the-doctor'
     | '/journal/how-much-time-do-you-spend-watching-sports'
     | '/journal/how-much-time-do-you-spend-with-your-friends'
     | '/journal/how-much-time-does-the-average-person-spend-on-email'
@@ -1009,6 +1048,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnInstagramRouteImport
       parentRoute: typeof JournalRoute
     }
+    '/journal/how-much-of-your-life-do-you-spend-on-public-transport': {
+      id: '/journal/how-much-of-your-life-do-you-spend-on-public-transport'
+      path: '/how-much-of-your-life-do-you-spend-on-public-transport'
+      fullPath: '/journal/how-much-of-your-life-do-you-spend-on-public-transport'
+      preLoaderRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRouteImport
+      parentRoute: typeof JournalRoute
+    }
     '/journal/how-much-of-your-life-do-you-spend-on-the-toilet': {
       id: '/journal/how-much-of-your-life-do-you-spend-on-the-toilet'
       path: '/how-much-of-your-life-do-you-spend-on-the-toilet'
@@ -1091,6 +1137,13 @@ declare module '@tanstack/react-router' {
       path: '/how-much-time-do-you-spend-alone'
       fullPath: '/journal/how-much-time-do-you-spend-alone'
       preLoaderRoute: typeof JournalHowMuchTimeDoYouSpendAloneRouteImport
+      parentRoute: typeof JournalRoute
+    }
+    '/journal/how-much-time-do-you-spend-at-airports': {
+      id: '/journal/how-much-time-do-you-spend-at-airports'
+      path: '/how-much-time-do-you-spend-at-airports'
+      fullPath: '/journal/how-much-time-do-you-spend-at-airports'
+      preLoaderRoute: typeof JournalHowMuchTimeDoYouSpendAtAirportsRouteImport
       parentRoute: typeof JournalRoute
     }
     '/journal/how-much-time-do-you-spend-getting-ready': {
@@ -1240,6 +1293,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalHowMuchTimeDoYouSpendWaitingRouteImport
       parentRoute: typeof JournalRoute
     }
+    '/journal/how-much-time-do-you-spend-waiting-at-the-doctor': {
+      id: '/journal/how-much-time-do-you-spend-waiting-at-the-doctor'
+      path: '/how-much-time-do-you-spend-waiting-at-the-doctor'
+      fullPath: '/journal/how-much-time-do-you-spend-waiting-at-the-doctor'
+      preLoaderRoute: typeof JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRouteImport
+      parentRoute: typeof JournalRoute
+    }
     '/journal/how-much-time-do-you-spend-watching-sports': {
       id: '/journal/how-much-time-do-you-spend-watching-sports'
       path: '/how-much-time-do-you-spend-watching-sports'
@@ -1307,6 +1367,7 @@ interface JournalRouteChildren {
   JournalHowMuchOfYourLifeDoYouSpendInTheShowerRoute: typeof JournalHowMuchOfYourLifeDoYouSpendInTheShowerRoute
   JournalHowMuchOfYourLifeDoYouSpendOnFacebookRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnFacebookRoute
   JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute
+  JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute
   JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute
   JournalHowMuchOfYourLifeDoYouSpendOnTiktokRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnTiktokRoute
   JournalHowMuchOfYourLifeDoYouSpendOnYourLaptopRoute: typeof JournalHowMuchOfYourLifeDoYouSpendOnYourLaptopRoute
@@ -1319,6 +1380,7 @@ interface JournalRouteChildren {
   JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute: typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute: typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
   JournalHowMuchTimeDoYouSpendAloneRoute: typeof JournalHowMuchTimeDoYouSpendAloneRoute
+  JournalHowMuchTimeDoYouSpendAtAirportsRoute: typeof JournalHowMuchTimeDoYouSpendAtAirportsRoute
   JournalHowMuchTimeDoYouSpendGettingReadyRoute: typeof JournalHowMuchTimeDoYouSpendGettingReadyRoute
   JournalHowMuchTimeDoYouSpendGroceryShoppingRoute: typeof JournalHowMuchTimeDoYouSpendGroceryShoppingRoute
   JournalHowMuchTimeDoYouSpendListeningToMusicRoute: typeof JournalHowMuchTimeDoYouSpendListeningToMusicRoute
@@ -1340,6 +1402,7 @@ interface JournalRouteChildren {
   JournalHowMuchTimeDoYouSpendTextingRoute: typeof JournalHowMuchTimeDoYouSpendTextingRoute
   JournalHowMuchTimeDoYouSpendUsingAiRoute: typeof JournalHowMuchTimeDoYouSpendUsingAiRoute
   JournalHowMuchTimeDoYouSpendWaitingRoute: typeof JournalHowMuchTimeDoYouSpendWaitingRoute
+  JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute: typeof JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute
   JournalHowMuchTimeDoYouSpendWatchingSportsRoute: typeof JournalHowMuchTimeDoYouSpendWatchingSportsRoute
   JournalHowMuchTimeDoYouSpendWithYourFriendsRoute: typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute: typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
@@ -1378,6 +1441,8 @@ const JournalRouteChildren: JournalRouteChildren = {
     JournalHowMuchOfYourLifeDoYouSpendOnFacebookRoute,
   JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute:
     JournalHowMuchOfYourLifeDoYouSpendOnInstagramRoute,
+  JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute:
+    JournalHowMuchOfYourLifeDoYouSpendOnPublicTransportRoute,
   JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute:
     JournalHowMuchOfYourLifeDoYouSpendOnTheToiletRoute,
   JournalHowMuchOfYourLifeDoYouSpendOnTiktokRoute:
@@ -1402,6 +1467,8 @@ const JournalRouteChildren: JournalRouteChildren = {
     JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute,
   JournalHowMuchTimeDoYouSpendAloneRoute:
     JournalHowMuchTimeDoYouSpendAloneRoute,
+  JournalHowMuchTimeDoYouSpendAtAirportsRoute:
+    JournalHowMuchTimeDoYouSpendAtAirportsRoute,
   JournalHowMuchTimeDoYouSpendGettingReadyRoute:
     JournalHowMuchTimeDoYouSpendGettingReadyRoute,
   JournalHowMuchTimeDoYouSpendGroceryShoppingRoute:
@@ -1444,6 +1511,8 @@ const JournalRouteChildren: JournalRouteChildren = {
     JournalHowMuchTimeDoYouSpendUsingAiRoute,
   JournalHowMuchTimeDoYouSpendWaitingRoute:
     JournalHowMuchTimeDoYouSpendWaitingRoute,
+  JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute:
+    JournalHowMuchTimeDoYouSpendWaitingAtTheDoctorRoute,
   JournalHowMuchTimeDoYouSpendWatchingSportsRoute:
     JournalHowMuchTimeDoYouSpendWatchingSportsRoute,
   JournalHowMuchTimeDoYouSpendWithYourFriendsRoute:

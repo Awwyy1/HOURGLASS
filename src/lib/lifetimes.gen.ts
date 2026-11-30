@@ -186,6 +186,15 @@ export const LIFETIMES: Lifetime[] = [
     "share": 3.5
   },
   {
+    "slug": "how-much-of-your-life-do-you-spend-on-public-transport",
+    "title": "How much of your life do you spend on public transport?",
+    "hoursPerDay": 1.1,
+    "years": 2.74,
+    "span": 40,
+    "sleep": false,
+    "share": 3.5
+  },
+  {
     "slug": "how-much-of-your-life-do-you-spend-in-school",
     "title": "How many hours do you spend in school in a lifetime?",
     "hoursPerDay": 3.21,
