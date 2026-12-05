@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useId, useState } from "react";
 import { StageTitle } from "./LifeFigure";
 import { ShareCardButton } from "./ShareCardButton";
 
@@ -24,6 +24,11 @@ interface Props {
 }
 
 const WAKING_MINUTES = 16 * 60;
+/**
+ * Where the shared top 1% minutes cards start: the lowest the article traces
+ * is a 2024 card at 98,023 minutes (see "What top 1% means on Wrapped").
+ */
+const TOP_SHARED = 98_000;
 const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
 
 function perDayLabel(mins: number) {
@@ -35,9 +40,15 @@ function perDayLabel(mins: number) {
 
 export function WrappedCalculator({ windowDays, average, benchmarks, accent }: Props) {
   const [input, setInput] = useState("");
+  const noteId = useId();
+  // Every minute of the window, 24 hours a day: the most a Wrapped total can hold.
+  const windowMax = windowDays * 24 * 60;
+  // Only digits are left, so this is a whole number (Infinity for a pasted
+  // run of hundreds of digits, which the cap below handles like any other).
   const typed = Number(input.replace(/[^\d]/g, ""));
-  const own = input.trim() !== "" && Number.isFinite(typed) && typed > 0;
-  const total = own ? Math.min(typed, 525_600) : average;
+  const own = typed > 0;
+  const over = own && typed > windowMax;
+  const total = own ? Math.min(typed, windowMax) : average;
 
   const perDay = total / windowDays;
   const share = (perDay / WAKING_MINUTES) * 100;
@@ -52,7 +63,9 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
         ? "Close to normal for a Spotify listener."
         : total < allMusic
           ? "Well above the average Spotify listener, and still below what the average person hears across every format."
-          : "More music than the average person hears from every source combined, all of it in one app.";
+          : total < TOP_SHARED
+            ? "More music than the average person hears from every source combined, all of it in one app."
+            : `In the range of the top 1% cards people have shared, which start around ${fmt(TOP_SHARED)} minutes.`;
 
   const scaleMax = Math.max(100_000, total * 1.05);
   const pos = (m: number) => `${Math.min(100, (m / scaleMax) * 100)}%`;
@@ -61,7 +74,7 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
     <div>
       <StageTitle num="01" title="Your Wrapped number" />
       <label className="mt-3 block">
-        <span className="mb-2 block text-[13px] text-muted-foreground">Minutes listened</span>
+        <span className="mb-2 block text-[13px] text-muted-foreground">Your Wrapped minutes</span>
         <input
           type="text"
           inputMode="numeric"
@@ -69,13 +82,16 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
           placeholder={`e.g. ${fmt(24_500)}`}
           value={input}
           onChange={(e) => setInput(e.target.value)}
+          aria-describedby={noteId}
           className="w-full border-0 border-b border-foreground bg-transparent px-0 pt-1 pb-2 font-mono text-2xl font-light text-foreground outline-none placeholder:text-muted-foreground/60 focus:border-b-2"
         />
       </label>
-      <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-        {own
-          ? `${fmt(total)} minutes over the ${windowDays}-day Wrapped window.`
-          : `Showing the average listener, ${fmt(average)} minutes. Type your own total.`}
+      <p id={noteId} className="mt-2 text-xs leading-relaxed text-muted-foreground">
+        {over
+          ? `More than the Wrapped window holds: ${windowDays} days of 24 hours is ${fmt(windowMax)} minutes.`
+          : own
+            ? `${fmt(total)} minutes over the ${windowDays}-day Wrapped window.`
+            : `Showing the average listener, ${fmt(average)} minutes. Type your own total.`}
       </p>
 
       <p className="mt-5 font-mono text-[40px] font-light leading-none tracking-[-0.03em] text-[var(--fa)]">
@@ -106,16 +122,29 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
           className="absolute inset-y-0 left-0 bg-[color-mix(in_srgb,var(--fa)_35%,transparent)]"
           style={{ width: pos(total) }}
         />
-        {benchmarks.map((b, i) => (
-          <div key={b.label} className="absolute top-0" style={{ left: pos(b.minutes) }}>
-            <span className="absolute -top-1 h-4 w-px bg-foreground/50" />
-            <span
-              className={`absolute whitespace-nowrap font-mono text-[10px] text-muted-foreground ${i === benchmarks.length - 1 ? "-translate-x-1/2" : "-translate-x-1/2"} ${i % 2 ? "-top-6" : "top-4"}`}
-            >
-              {fmt(b.minutes / 1000)}k {b.label}
-            </span>
-          </div>
-        ))}
+        {benchmarks.map((b, i) => {
+          const text = `${fmt(b.minutes / 1000)}k ${b.label}`;
+          // Centred on its tick, but kept inside the bar when the tick nears
+          // an end, as it does for large totals. The label is set in mono, so
+          // its width is 0.6em a character.
+          const width = text.length * 0.6;
+          return (
+            <Fragment key={b.label}>
+              <span
+                className="absolute -top-1 h-4 w-px bg-foreground/50"
+                style={{ left: pos(b.minutes) }}
+              />
+              <span
+                className={`absolute whitespace-nowrap font-mono text-[10px] text-muted-foreground ${i % 2 ? "-top-6" : "top-4"}`}
+                style={{
+                  left: `clamp(0em, calc(${pos(b.minutes)} - ${width / 2}em), calc(100% - ${width}em))`,
+                }}
+              >
+                {text}
+              </span>
+            </Fragment>
+          );
+        })}
         <div className="absolute top-0" style={{ left: pos(total) }}>
           <span className="absolute -top-1.5 -left-1.5 h-5 w-3 rounded-sm bg-[var(--fa)]" />
         </div>

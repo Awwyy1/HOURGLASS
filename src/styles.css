@@ -194,6 +194,29 @@
   .article-figure-inner { position: sticky; top: 32px; }
 }
 
+/* Phones: the site header already leaves room above the article, so the
+   breadcrumbs, the header and the figure move up and the figure's short
+   answer reaches the first screen. From 768px up the py-24 of the article,
+   the mb-12 of the breadcrumbs and the mb-16 of the header apply as before. */
+@media (max-width: 767.98px) {
+  .article-with-figure { padding-top: 24px; }
+  .article-with-figure > nav { margin-bottom: 24px; }
+  /* Only the page title in the breadcrumbs shortens (it truncates); the
+     crumbs before it keep their width instead of running into the slashes. */
+  .article-with-figure > nav > span:not(:last-child) { flex-shrink: 0; }
+  .article-with-figure > header { margin-bottom: 40px; }
+}
+
+/* An article's date row: published, updated, read time. Each dot belongs to
+   the item after it and sits in the gap before that item, so when an item
+   wraps to the start of a line its dot falls outside the row and is clipped
+   instead of opening the line. 2.55rem is the gap, dot and gap (16px, 8.8px,
+   16px) of the gap-x-4 date rows in the other articles. */
+.article-meta { overflow: hidden; }
+.article-meta > p { display: flex; flex-wrap: wrap; row-gap: 0.5rem; margin: 0 0 0 -2.55rem; }
+.article-meta > p > * { position: relative; margin-left: 2.55rem; }
+.article-meta-dot { position: absolute; right: 100%; margin-right: 1rem; }
+
 /* Slider in the article figure ("Make it yours"). */
 .figure-range { -webkit-appearance: none; appearance: none; height: 2px; background: color-mix(in srgb, currentColor 18%, transparent); outline: none; cursor: pointer; }
 .figure-range::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; border-radius: 9999px; background: var(--fa); border: 2px solid var(--color-background); box-shadow: 0 0 0 1px var(--fa); transition: transform 150ms ease; }

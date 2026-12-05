@@ -93,14 +93,17 @@ function Article() {
       />
 
       <header className="mb-16">
-        <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
-          <time dateTime="2026-06-12">June 12, 2026</time>
-          <span>·</span>
-          <span>
-            Updated <time dateTime="2026-11-30">November 30, 2026</time>
-          </span>
-          <span>·</span>
-          <span>4 min read</span>
+        <div className="article-meta mb-6 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
+          <p>
+            <time dateTime="2026-06-12">Jun 12, 2026</time>
+            <span>
+              <span className="article-meta-dot">·</span>Updated{" "}
+              <time dateTime="2026-11-30">Nov 30, 2026</time>
+            </span>
+            <span>
+              <span className="article-meta-dot">·</span>4 min read
+            </span>
+          </p>
         </div>
         <h1 className="font-serif text-4xl italic tracking-tight text-foreground md:text-5xl leading-tight">
           {TITLE}
