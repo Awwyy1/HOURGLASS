@@ -207,6 +207,13 @@
   .article-with-figure > header { margin-bottom: 40px; }
 }
 
+/* From 768px the article starts close under the site header, so the figure
+   beside it (the calculator, on most articles) has room to show whole on a
+   laptop screen. The bottom padding stays as it was. */
+@media (min-width: 768px) {
+  .article-with-figure { padding-top: 40px; }
+}
+
 /* An article's date row: published, updated, read time. Each dot belongs to
    the item after it and sits in the gap before that item, so when an item
    wraps to the start of a line its dot falls outside the row and is clipped
