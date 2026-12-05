@@ -313,53 +313,122 @@ function Weeks() {
         description="See a whole life as a grid of weeks: the ones already lived, the ones your habits will take, and the ones left over. Free, private, and it runs in your browser."
       />
 
-      <section className="mx-auto max-w-5xl px-6 pt-16 pb-20 text-center md:pt-24">
-        <p className="mb-10 text-[10px] uppercase tracking-[0.36em] text-muted-foreground">
+      {/* A short title, so the tool itself starts on the first screen. */}
+      <section className="mx-auto max-w-5xl px-6 pt-4 pb-6 md:pt-10 md:pb-10">
+        <p className="mb-5 hidden text-[10px] uppercase tracking-[0.36em] text-muted-foreground md:block">
           Volume I &nbsp;·&nbsp; A Life in Weeks
         </p>
-        <h1 className="font-serif text-[12vw] leading-[0.95] tracking-[-0.02em] md:text-[104px]">
-          Your life,
-          <br />
-          <span className="italic text-muted-foreground">in weeks.</span>
+        <h1 className="font-serif text-[42px] leading-[1.05] tracking-[-0.02em] md:text-[72px]">
+          Your life, <span className="italic text-muted-foreground">in weeks.</span>
         </h1>
-        <p className="mx-auto mt-10 max-w-xl font-serif text-[17px] leading-relaxed text-muted-foreground">
-          Every box is one week. The filled ones are behind you. The rest are shaded by
-          the habits you already have, carried forward, and the empty ones are what is
-          left over.
+        <p className="mt-3 max-w-xl font-serif text-base leading-relaxed text-muted-foreground md:mt-5 md:text-[17px]">
+          Every box below is one week of your life. Put in your birth date and see what is left.
         </p>
       </section>
 
-      <section className="mx-auto max-w-5xl px-6 pb-16">
-        <div className="grid grid-cols-1 gap-16 border-t border-border pt-16 md:grid-cols-12">
-          {/* Inputs */}
-          <div className="md:col-span-6 md:border-r md:border-border md:pr-12">
-            <p className="mb-10 text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+      {/* One grid for the whole tool. On phones it reads top to bottom: the two
+          dates, the result, the weeks, then the habits to adjust. From 768px the
+          dates and habits share the left column, the result takes the right
+          one, and the weeks run across the full width below. */}
+      <section className="mx-auto max-w-5xl px-6 pb-24">
+        <div className="grid grid-cols-1 gap-y-8 border-t border-border pt-6 md:grid-cols-12 md:gap-x-16 md:gap-y-0 md:pt-14">
+          {/* Dates */}
+          <div className="md:col-span-6 md:col-start-1 md:row-start-1 md:border-r md:border-border md:pr-12">
+            <p className="mb-10 hidden text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:block">
               I.&nbsp; The particulars
             </p>
-            <div className="space-y-10">
-              <div className="grid grid-cols-2 gap-8">
-                <Field label="Born">
-                  <input
-                    type="date"
-                    value={birth}
-                    max={isoDate(new Date())}
-                    onChange={(e) => setBirth(e.target.value)}
-                    className="hairline font-mono text-base"
-                  />
-                </Field>
-                <Field label="Expected lifespan">
-                  <input
-                    type="number"
-                    inputMode="numeric"
-                    min={30}
-                    max={110}
-                    value={lifespanInput}
-                    onChange={(e) => setLifespanInput(e.target.value)}
-                    className="hairline font-mono text-base"
-                  />
-                </Field>
-              </div>
+            {/* items-end keeps the two inputs on one line when a label wraps. */}
+            <div className="grid grid-cols-2 items-end gap-6 sm:gap-8">
+              <Field label="Born">
+                <input
+                  type="date"
+                  value={birth}
+                  max={isoDate(new Date())}
+                  onChange={(e) => setBirth(e.target.value)}
+                  className="hairline font-mono text-base"
+                />
+              </Field>
+              <Field label="Expected lifespan">
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  min={30}
+                  max={110}
+                  value={lifespanInput}
+                  onChange={(e) => setLifespanInput(e.target.value)}
+                  className="hairline font-mono text-base"
+                />
+              </Field>
+            </div>
+          </div>
 
+          {/* Result */}
+          <div className="md:col-span-6 md:col-start-7 md:row-span-2 md:row-start-1 md:pl-4">
+            <p className="mb-10 hidden text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:block">
+              II.&nbsp; The reckoning
+            </p>
+            {model ? (
+              <>
+                <div className="flex items-baseline gap-4">
+                  <span className="font-mono text-[18vw] font-extralight leading-none tracking-[-0.04em] text-foreground md:text-[128px]">
+                    {fmt(model.free)}
+                  </span>
+                  <span className="font-serif text-2xl italic text-muted-foreground">weeks</span>
+                </div>
+                <p className="mt-6 max-w-md font-serif text-lg italic leading-relaxed text-muted-foreground">
+                  left over, once your habits have taken their share of what is ahead.
+                  That is about{" "}
+                  <span className="not-italic text-foreground">{years(model.free)} years</span>.
+                </p>
+                <dl className="mt-12 grid grid-cols-2 gap-px overflow-hidden border border-border bg-border">
+                  <Stat label="Weeks lived" value={fmt(model.lived)} />
+                  <Stat label="Weeks ahead" value={fmt(model.ahead)} />
+                  <Stat label="Spoken for" value={fmt(model.ahead - model.free)} />
+                  <Stat label="Left over" value={fmt(model.free)} />
+                </dl>
+              </>
+            ) : (
+              <p className="font-serif text-lg italic leading-relaxed text-muted-foreground">
+                Enter a birth date in the past and a lifespan longer than your age so far.
+              </p>
+            )}
+          </div>
+
+          {/* The weeks */}
+          {model && (
+            <div className="border-t border-border pt-8 md:col-span-12 md:col-start-1 md:row-start-3 md:mt-16 md:pt-16">
+              <p className="mb-6 text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:mb-10">
+                <span className="md:hidden">Your life, week by week</span>
+                <span className="hidden md:inline">III.&nbsp; The whole of it</span>
+              </p>
+              <div className="mx-auto max-w-[680px]">
+                <WeeksGrid model={model} />
+                <Legend model={model} habits={habits} />
+                <div className="mt-12 flex flex-col items-start gap-3 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
+                  <button
+                    type="button"
+                    onClick={download}
+                    disabled={posterState === "working"}
+                    className="border border-foreground bg-foreground px-6 py-3 text-[10px] uppercase tracking-[0.32em] text-background transition hover:bg-transparent hover:text-foreground disabled:opacity-40"
+                  >
+                    {posterState === "working" ? "Preparing the poster..." : "Download the poster"}
+                  </button>
+                  <span className="text-xs text-muted-foreground">
+                    {posterState === "error"
+                      ? "The poster could not be drawn. Please try again."
+                      : "Print-ready, 2400 × 3600 px. Free."}
+                  </span>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Habits: after the weeks on phones, under the dates from 768px */}
+          <div className="border-t border-border pt-8 md:col-span-6 md:col-start-1 md:row-start-2 md:border-t-0 md:border-r md:border-border md:pt-10 md:pr-12">
+            <p className="mb-6 text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:hidden">
+              Adjust the habits
+            </p>
+            <div className="space-y-10">
               <div>
                 <div className="mb-4 grid grid-cols-[1fr_4.25rem_4.25rem_1.25rem] items-end gap-3 text-[9px] uppercase tracking-[0.24em] text-muted-foreground">
                   <span>Habit</span>
@@ -466,69 +535,8 @@ function Weeks() {
               </p>
             </div>
           </div>
-
-          {/* Result */}
-          <div className="md:col-span-6 md:pl-4">
-            <p className="mb-10 text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
-              II.&nbsp; The reckoning
-            </p>
-            {model ? (
-              <>
-                <div className="flex items-baseline gap-4">
-                  <span className="font-mono text-[18vw] font-extralight leading-none tracking-[-0.04em] text-foreground md:text-[128px]">
-                    {fmt(model.free)}
-                  </span>
-                  <span className="font-serif text-2xl italic text-muted-foreground">weeks</span>
-                </div>
-                <p className="mt-6 max-w-md font-serif text-lg italic leading-relaxed text-muted-foreground">
-                  left over, once the habits on the left have taken their share of what is ahead.
-                  That is about{" "}
-                  <span className="not-italic text-foreground">{years(model.free)} years</span>.
-                </p>
-                <dl className="mt-12 grid grid-cols-2 gap-px overflow-hidden border border-border bg-border">
-                  <Stat label="Weeks lived" value={fmt(model.lived)} />
-                  <Stat label="Weeks ahead" value={fmt(model.ahead)} />
-                  <Stat label="Spoken for" value={fmt(model.ahead - model.free)} />
-                  <Stat label="Left over" value={fmt(model.free)} />
-                </dl>
-              </>
-            ) : (
-              <p className="font-serif text-lg italic leading-relaxed text-muted-foreground">
-                Enter a birth date in the past and a lifespan longer than your age so far.
-              </p>
-            )}
-          </div>
         </div>
       </section>
-
-      {model && (
-        <section className="mx-auto max-w-5xl px-6 pb-24">
-          <div className="border-t border-border pt-16">
-            <p className="mb-10 text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
-              III.&nbsp; The whole of it
-            </p>
-            <div className="mx-auto max-w-[680px]">
-              <WeeksGrid model={model} />
-              <Legend model={model} habits={habits} />
-              <div className="mt-12 flex flex-col items-start gap-3 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
-                <button
-                  type="button"
-                  onClick={download}
-                  disabled={posterState === "working"}
-                  className="border border-foreground bg-foreground px-6 py-3 text-[10px] uppercase tracking-[0.32em] text-background transition hover:bg-transparent hover:text-foreground disabled:opacity-40"
-                >
-                  {posterState === "working" ? "Preparing the poster..." : "Download the poster"}
-                </button>
-                <span className="text-xs text-muted-foreground">
-                  {posterState === "error"
-                    ? "The poster could not be drawn. Please try again."
-                    : "Print-ready, 2400 × 3600 px. Free."}
-                </span>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
 
       <section className="mx-auto max-w-3xl border-t border-border px-6 py-20 text-center">
         <p className="mx-auto max-w-lg font-serif text-[17px] leading-[1.85] text-foreground/75">
@@ -675,7 +683,9 @@ function Legend({ model, habits }: { model: LifeModel; habits: Habit[] }) {
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <label className="block">
-      <span className="mb-3 block text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+      {/* Slightly tighter on phones, so "Expected lifespan" stays on one line
+          beside "Born" from 360px. */}
+      <span className="mb-3 block text-[10px] uppercase tracking-[0.24em] text-muted-foreground sm:tracking-[0.32em]">
         {label}
       </span>
       {children}

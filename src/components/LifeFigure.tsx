@@ -102,18 +102,21 @@ export function FigurePanel({
       style={{ "--fa-light": accent[0], "--fa-dark": accent[1] } as React.CSSProperties}
       aria-label={`${answer.value} ${answer.unit}: ${answer.text}`}
     >
+      {/* From 1100px, where the figure stands beside the text, everything in
+          it is set a little tighter, so the tool below the short answer shows
+          whole on a 1366 × 768 laptop. */}
       <div ref={inner} className="article-figure-inner flex flex-col gap-3">
-        <div className="border border-border bg-background px-5 py-5 sm:px-6">
-          <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">
+        <div className="border border-border bg-background px-5 py-5 sm:px-6 min-[1100px]:py-4">
+          <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground min-[1100px]:mb-2">
             The short answer
           </p>
           <p className="flex flex-wrap items-baseline gap-x-3">
-            <span className="font-mono text-[64px] font-extralight leading-none tracking-[-0.04em] text-foreground">
+            <span className="font-mono text-[64px] font-extralight leading-none tracking-[-0.04em] text-foreground min-[1100px]:text-[52px]">
               {answer.value}
             </span>
             <span className="font-serif text-2xl italic text-muted-foreground">{answer.unit}</span>
           </p>
-          <p className="mt-3 font-serif text-[17px] italic leading-relaxed text-muted-foreground">
+          <p className="mt-3 font-serif text-[17px] italic leading-relaxed text-muted-foreground min-[1100px]:mt-2 min-[1100px]:text-base min-[1100px]:leading-normal">
             {answer.text}
           </p>
         </div>
@@ -125,7 +128,11 @@ export function FigurePanel({
 
 /** A plain card inside a FigurePanel. */
 export function FigureCard({ children }: { children: React.ReactNode }) {
-  return <div className="border border-border bg-background px-5 py-5 sm:px-6">{children}</div>;
+  return (
+    <div className="border border-border bg-background px-5 py-5 sm:px-6 min-[1100px]:py-4">
+      {children}
+    </div>
+  );
 }
 
 // ── Arithmetic shared by the figure, the slider and the period table ───────

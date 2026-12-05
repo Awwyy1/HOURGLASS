@@ -78,7 +78,7 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
   return (
     <div>
       <StageTitle num="01" title="Your Wrapped number" />
-      <label className="mt-3 block">
+      <label className="mt-3 block min-[1100px]:mt-2">
         <span className="mb-2 block text-[13px] text-muted-foreground">
           Minutes listened, from your Wrapped
         </span>
@@ -101,12 +101,12 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
             : `Showing the average listener, ${fmt(average)} minutes. Type your own total.`}
       </p>
 
-      <p className="mt-5 font-mono text-[40px] font-light leading-none tracking-[-0.03em] text-[var(--fa)]">
+      <p className="mt-5 font-mono text-[40px] font-light leading-none tracking-[-0.03em] text-[var(--fa)] min-[1100px]:mt-4">
         {perDayLabel(perDay)}
       </p>
       <p className="mt-2 text-[13px] text-muted-foreground">a day, from January to mid-November</p>
 
-      <dl className="mt-5 grid grid-cols-3 gap-px border border-border bg-border">
+      <dl className="mt-5 grid grid-cols-3 gap-px border border-border bg-border min-[1100px]:mt-4">
         {[
           ["Waking hours", `${share < 10 ? share.toFixed(1) : Math.round(share)}%`],
           ["Vs average", `${times < 10 ? times.toFixed(1) : Math.round(times)}×`],
@@ -127,7 +127,7 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
         ))}
       </dl>
 
-      <div className="relative mt-8 mb-14 h-2 bg-foreground/[0.06]" aria-hidden="true">
+      <div className="relative mt-8 mb-14 h-2 bg-foreground/[0.06] min-[1100px]:mb-10" aria-hidden="true">
         <div
           className="absolute inset-y-0 left-0 bg-[color-mix(in_srgb,var(--fa)_35%,transparent)]"
           style={{ width: pos(total) }}
@@ -166,7 +166,7 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
           typed, so there is no card to share. */}
       {!over && (
         <ShareCardButton
-          className="mt-5"
+          className="mt-5 min-[1100px]:mt-4 min-[1100px]:py-3"
           filename="hourglass-music-year"
           link="https://www.justhourglass.me/journal/how-many-spotify-wrapped-minutes-is-normal"
           card={{
