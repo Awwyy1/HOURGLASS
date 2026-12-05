@@ -313,27 +313,30 @@ function Weeks() {
         description="See a whole life as a grid of weeks: the ones already lived, the ones your habits will take, and the ones left over. Free, private, and it runs in your browser."
       />
 
-      {/* A short title, so the tool itself starts on the first screen. */}
-      <section className="mx-auto max-w-5xl px-6 pt-4 pb-6 md:pt-10 md:pb-10">
-        <p className="mb-5 hidden text-[10px] uppercase tracking-[0.36em] text-muted-foreground md:block">
-          Volume I &nbsp;·&nbsp; A Life in Weeks
-        </p>
-        <h1 className="font-serif text-[42px] leading-[1.05] tracking-[-0.02em] md:text-[72px]">
-          Your life, <span className="italic text-muted-foreground">in weeks.</span>
-        </h1>
-        <p className="mt-3 max-w-xl font-serif text-base leading-relaxed text-muted-foreground md:mt-5 md:text-[17px]">
-          Every box below is one week of your life. Put in your birth date and see what is left.
-        </p>
-      </section>
+      {/* One grid for the title and the tool. On phones it reads top to
+          bottom: the title, the two dates, the result, the weeks, then the
+          habits to adjust. From 768px the title runs across the top, the dates
+          and habits share the left column and the result takes the right one.
+          From 1024px the title joins the left column as well, so the result
+          stands level with it, as the calculator's card does, and stays in
+          view while the habits are changed. The weeks run full width below. */}
+      <section className="mx-auto max-w-5xl px-6 pb-24 lg:max-w-6xl">
+        <div className="grid grid-cols-1 md:grid-cols-12 md:gap-x-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-x-20">
+          {/* Title */}
+          <div className="border-b border-border pt-4 pb-6 md:col-span-12 md:row-start-1 md:pt-10 md:pb-10 lg:col-span-1 lg:col-start-1">
+            <p className="mb-5 hidden text-[10px] uppercase tracking-[0.36em] text-muted-foreground md:block lg:mb-8">
+              Volume I &nbsp;·&nbsp; A Life in Weeks
+            </p>
+            <h1 className="font-serif text-[42px] leading-[1.05] tracking-[-0.02em] md:text-[72px] lg:text-[clamp(52px,4.6vw,64px)]">
+              Your life, <span className="italic text-muted-foreground">in weeks.</span>
+            </h1>
+            <p className="mt-3 max-w-xl font-serif text-base leading-relaxed text-muted-foreground md:mt-5 md:text-[17px] md:text-pretty">
+              Every box below is one week of your life. Put in your birth date and see what is left.
+            </p>
+          </div>
 
-      {/* One grid for the whole tool. On phones it reads top to bottom: the two
-          dates, the result, the weeks, then the habits to adjust. From 768px the
-          dates and habits share the left column, the result takes the right
-          one, and the weeks run across the full width below. */}
-      <section className="mx-auto max-w-5xl px-6 pb-24">
-        <div className="grid grid-cols-1 gap-y-8 border-t border-border pt-6 md:grid-cols-12 md:gap-x-16 md:gap-y-0 md:pt-14">
           {/* Dates */}
-          <div className="md:col-span-6 md:col-start-1 md:row-start-1 md:border-r md:border-border md:pr-12">
+          <div className="mt-6 md:col-span-6 md:col-start-1 md:row-start-2 md:mt-14 md:border-r md:border-border md:pr-12 lg:col-span-1 lg:border-r-0 lg:pr-0">
             <p className="mb-10 hidden text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:block">
               I.&nbsp; The particulars
             </p>
@@ -363,40 +366,50 @@ function Weeks() {
           </div>
 
           {/* Result */}
-          <div className="md:col-span-6 md:col-start-7 md:row-span-2 md:row-start-1 md:pl-4">
-            <p className="mb-10 hidden text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:block">
-              II.&nbsp; The reckoning
-            </p>
-            {model ? (
-              <>
-                <div className="flex items-baseline gap-4">
-                  <span className="font-mono text-[18vw] font-extralight leading-none tracking-[-0.04em] text-foreground md:text-[128px]">
-                    {fmt(model.free)}
-                  </span>
-                  <span className="font-serif text-2xl italic text-muted-foreground">weeks</span>
-                </div>
-                <p className="mt-6 max-w-md font-serif text-lg italic leading-relaxed text-muted-foreground">
-                  left over, once your habits have taken their share of what is ahead.
-                  That is about{" "}
-                  <span className="not-italic text-foreground">{years(model.free)} years</span>.
-                </p>
-                <dl className="mt-12 grid grid-cols-2 gap-px overflow-hidden border border-border bg-border">
-                  <Stat label="Weeks lived" value={fmt(model.lived)} />
-                  <Stat label="Weeks ahead" value={fmt(model.ahead)} />
-                  <Stat label="Spoken for" value={fmt(model.ahead - model.free)} />
-                  <Stat label="Left over" value={fmt(model.free)} />
-                </dl>
-              </>
-            ) : (
-              <p className="font-serif text-lg italic leading-relaxed text-muted-foreground">
-                Enter a birth date in the past and a lifespan longer than your age so far.
+          <div className="mt-8 md:col-span-6 md:col-start-7 md:row-span-2 md:row-start-2 md:mt-14 md:pl-4 lg:col-span-1 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-10 lg:pl-0">
+            <div className="lg:sticky lg:top-8">
+              <p className="mb-10 hidden text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:block">
+                II.&nbsp; The reckoning
               </p>
-            )}
+              {model ? (
+                <>
+                  <div className="flex items-baseline gap-4">
+                    {/* From 768px a total of four digits and a comma is set
+                        smaller, so it stays inside its column. */}
+                    <span
+                      className={`font-mono text-[18vw] font-extralight leading-none tracking-[-0.04em] text-foreground ${
+                        fmt(model.free).length > 3
+                          ? "md:text-[clamp(64px,9vw,96px)]"
+                          : "md:text-[128px]"
+                      }`}
+                    >
+                      {fmt(model.free)}
+                    </span>
+                    <span className="font-serif text-2xl italic text-muted-foreground">weeks</span>
+                  </div>
+                  <p className="mt-6 max-w-md font-serif text-lg italic leading-relaxed text-muted-foreground">
+                    left over, once your habits have taken their share of what is ahead.
+                    That is about{" "}
+                    <span className="not-italic text-foreground">{years(model.free)} years</span>.
+                  </p>
+                  <dl className="mt-12 grid grid-cols-2 gap-px overflow-hidden border border-border bg-border">
+                    <Stat label="Weeks lived" value={fmt(model.lived)} />
+                    <Stat label="Weeks ahead" value={fmt(model.ahead)} />
+                    <Stat label="Spoken for" value={fmt(model.ahead - model.free)} />
+                    <Stat label="Left over" value={fmt(model.free)} />
+                  </dl>
+                </>
+              ) : (
+                <p className="font-serif text-lg italic leading-relaxed text-muted-foreground">
+                  Enter a birth date in the past and a lifespan longer than your age so far.
+                </p>
+              )}
+            </div>
           </div>
 
           {/* The weeks */}
           {model && (
-            <div className="border-t border-border pt-8 md:col-span-12 md:col-start-1 md:row-start-3 md:mt-16 md:pt-16">
+            <div className="mt-8 border-t border-border pt-8 md:col-span-12 md:col-start-1 md:row-start-4 md:mt-16 md:pt-16 lg:col-span-2">
               <p className="mb-6 text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:mb-10">
                 <span className="md:hidden">Your life, week by week</span>
                 <span className="hidden md:inline">III.&nbsp; The whole of it</span>
@@ -424,7 +437,7 @@ function Weeks() {
           )}
 
           {/* Habits: after the weeks on phones, under the dates from 768px */}
-          <div className="border-t border-border pt-8 md:col-span-6 md:col-start-1 md:row-start-2 md:border-t-0 md:border-r md:border-border md:pt-10 md:pr-12">
+          <div className="mt-8 border-t border-border pt-8 md:col-span-6 md:col-start-1 md:row-start-3 md:mt-0 md:border-t-0 md:border-r md:border-border md:pt-10 md:pr-12 lg:col-span-1 lg:border-r-0 lg:pr-0">
             <p className="mb-6 text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:hidden">
               Adjust the habits
             </p>
