@@ -18,7 +18,7 @@ export function Header() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-10 md:flex">
+        <nav className="hidden items-center gap-8 md:flex lg:gap-10">
           <Link to="/weeks" className="transition hover:text-foreground [&.active]:text-foreground">
             Weeks
           </Link>

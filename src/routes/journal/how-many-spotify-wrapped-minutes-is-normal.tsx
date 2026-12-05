@@ -1,3 +1,4 @@
+import type { MouseEvent } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
 import { PageSEO } from "../../components/PageSEO";
@@ -69,6 +70,37 @@ const FIGURE: LifeFigureData = {
   },
 };
 
+/** Anchor of the calculator card, the target of the jump link under the dek. */
+const CALC_ID = "your-wrapped";
+
+/**
+ * The jump link works as a plain anchor without JavaScript. With it, the
+ * calculator scrolls into view and its input takes focus, ready for a number.
+ * On touch screens the jump is instant: focus opens the keyboard there, and
+ * iOS scrolls for the keyboard itself, which can fight a smooth scroll still
+ * on its way. Clicks that open a new tab or window are left to the browser.
+ */
+function jumpToCalculator(e: MouseEvent<HTMLAnchorElement>) {
+  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const target = document.getElementById(CALC_ID);
+  const input = target?.querySelector("input");
+  if (!target || !input) return;
+  e.preventDefault();
+  const instant = window.matchMedia("(prefers-reduced-motion: reduce), (pointer: coarse)").matches;
+  target.scrollIntoView({ behavior: instant ? "auto" : "smooth", block: "start" });
+  input.focus({ preventScroll: true });
+}
+
+/** Where to go after the calculator, in the figure under its card. */
+const ONWARD = [
+  {
+    to: "/journal/how-much-time-do-you-spend-listening-to-music",
+    label: "How much music the average person hears, about 3 hours a day",
+  },
+  { to: "/weeks", label: "Your whole life in weeks" },
+  { to: "/calculator", label: "Try another habit in the calculator" },
+] as const;
+
 function ArticleFigure() {
   return (
     <FigurePanel
@@ -79,30 +111,60 @@ function ArticleFigure() {
         text: "for the average Spotify listener in a Wrapped year, from Spotify's own figures.",
       }}
     >
+      <div id={CALC_ID} className="scroll-mt-3">
+        <FigureCard>
+          <WrappedCalculator
+            windowDays={WINDOW_DAYS}
+            average={15_800}
+            benchmarks={BENCHMARKS}
+            accent={["#1d7a4a", "#5fd391"]}
+          />
+        </FigureCard>
+      </div>
       <FigureCard>
-        <WrappedCalculator
-          windowDays={WINDOW_DAYS}
-          average={15_800}
-          benchmarks={BENCHMARKS}
-          accent={["#1d7a4a", "#5fd391"]}
-        />
+        <nav aria-label="Elsewhere on Hourglass">
+          <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">
+            Elsewhere on Hourglass
+          </p>
+          <ul className="mt-1.5 -mb-2 divide-y divide-border">
+            {ONWARD.map((link) => (
+              <li key={link.to}>
+                <Link
+                  to={link.to}
+                  className="flex items-baseline justify-between gap-4 py-2.5 font-serif text-base italic leading-snug lining-nums text-foreground transition hover:text-muted-foreground"
+                >
+                  {link.label}
+                  <span aria-hidden="true" className="shrink-0 not-italic text-muted-foreground">
+                    →
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </FigureCard>
-      <FigureCard>
-        <Compare
-          num="02"
-          title="Minutes in a Wrapped window"
-          rows={[
-            {
-              label: "Average Spotify user (Spotify)",
-              value: 15_800,
-              display: "15,800",
-              accent: true,
-            },
-            { label: "All music, every format (IFPI)", value: 56_800, display: "56,800" },
-          ]}
-          text="Each figure converted to the 320 days from January 1 to mid-November that Wrapped counts."
-        />
-      </FigureCard>
+      {/* From 1100px the figure stays in view beside the text, and with this
+          card as well it grows so tall that the calculator's input scrolls off
+          the screen. Its two figures are already the two ticks on the
+          calculator's scale. */}
+      <div className="min-[1100px]:hidden">
+        <FigureCard>
+          <Compare
+            num="02"
+            title="Minutes in a Wrapped window"
+            rows={[
+              {
+                label: "Average Spotify user (Spotify)",
+                value: 15_800,
+                display: "15,800",
+                accent: true,
+              },
+              { label: "All music, every format (IFPI)", value: 56_800, display: "56,800" },
+            ]}
+            text="Each figure converted to the roughly 320 days from January 1 to mid-November that Wrapped counts."
+          />
+        </FigureCard>
+      </div>
     </FigurePanel>
   );
 }
@@ -175,7 +237,7 @@ function Article() {
         title={TITLE}
         description={DESCRIPTION}
         datePublished="2026-08-28"
-        dateModified="2026-11-30"
+        dateModified="2026-12-05"
         slug="how-many-spotify-wrapped-minutes-is-normal"
       />
       <Breadcrumbs
@@ -187,22 +249,39 @@ function Article() {
       />
 
       <header className="mb-16">
-        <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
-          <time dateTime="2026-08-28">August 28, 2026</time>
-          <span>·</span>
-          <span>
-            Updated <time dateTime="2026-11-30">November 30, 2026</time>
-          </span>
-          <span>·</span>
-          <span>4 min read</span>
+        <div className="article-meta mb-6 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
+          <p>
+            <time dateTime="2026-08-28">Aug 28, 2026</time>
+            <span>
+              <span className="article-meta-dot">·</span>Updated{" "}
+              <time dateTime="2026-12-05">Dec 5, 2026</time>
+            </span>
+            {/* Below 768px the read time is left out, so on most phones the
+                dates fit on one line and the short answer's number reaches the
+                first screen. */}
+            <span className="max-md:hidden">
+              <span className="article-meta-dot">·</span>6 min read
+            </span>
+          </p>
         </div>
         <h1 className="font-serif text-4xl italic tracking-tight text-foreground md:text-5xl leading-tight">
           {TITLE}
         </h1>
         <p className="mt-6 font-serif text-[17px] leading-relaxed text-muted-foreground">
           Wrapped gives everyone a single number and no way to tell whether it is large. The figures
-          that would answer the question exist, but Spotify does not put them in the same place.
+          that would answer the question exist, but Spotify does not put them in one place.
         </p>
+        {/* Beside the text from 1100px the calculator is already in view. */}
+        <a
+          href={`#${CALC_ID}`}
+          onClick={jumpToCalculator}
+          className="relative mt-4 block w-fit font-mono text-[10px] uppercase tracking-[0.24em] text-foreground underline decoration-foreground/35 underline-offset-[5px] transition hover:decoration-foreground after:absolute after:-inset-x-2 after:-inset-y-3 min-[1100px]:hidden"
+        >
+          Enter your Wrapped minutes
+          <span aria-hidden="true" className="ml-2 inline-block">
+            ↓
+          </span>
+        </a>
       </header>
 
       <ArticleFigure />
@@ -226,22 +305,23 @@ function Article() {
           together, and its annual report a year later gave 26 hours for the same quarter of 2018.
           More recent filings give only the total, and for 2025 that was 211 billion hours. Spread
           across the 700 million or so people active on Spotify in an average month that year, it
-          comes to about 25 hours a month each, or 49 minutes a day, so the figure has barely moved
-          in eight years. The average mixes free users who open the app now and then with
-          subscribers who barely close it, and those first two filings noted that Premium
+          comes to about 25 hours a month each, or roughly 346 minutes a week and 49 a day, so the
+          figure has barely moved in eight years. The average mixes free users who open the app now
+          and then with subscribers who barely close it, and the prospectus noted that Premium
           subscribers had historically streamed more than three times as much as listeners on the
           free tier.
         </p>
 
         <p>
           Wrapped does not cover a full year. In its 2025 explainer, Spotify said it counts
-          listening from January 1 until around mid-November, about 320 days, and stops there to
-          leave time to check the data before a release that, from 2022 to 2025, fell between
-          November 29 and December 4. The count takes in music, podcasts and audiobooks at the time
-          actually spent, so an episode played at double speed adds only the minutes that passed. At
-          49 minutes a day across 320 days, the average listener ends up near 15,800 minutes, or
-          about 263 hours. A full calendar year at the same pace is 18,000 minutes, and 60 adult
-          years of it comes to about 18,000 hours, roughly 3.1 waking years.
+          listening from January 1 until around mid-November and stops there to leave time to check
+          the data before a release that, from 2022 to 2025, fell between November 29 and December
+          4. For Wrapped 2026 it gave the cut-off as November 15, which keeps the window at about
+          320 days. The count takes in music, podcasts and audiobooks at the time actually spent, so
+          an episode played at double speed adds only the minutes that passed. At 49 minutes a day
+          across 320 days, the average listener ends up near 15,800 minutes, or about 263 hours. A
+          full calendar year at the same pace is 18,000 minutes, and 60 adult years of it comes to
+          about 18,000 hours, roughly 3.1 waking years.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -270,9 +350,9 @@ function Article() {
         </h2>
 
         <p>
-          Dividing by the 320 days of the Wrapped window turns the total into something easier to
-          picture, and multiplying the daily figure out over 60 adult years shows what the habit
-          adds up to if it holds.
+          Dividing by the roughly 320 days of the Wrapped window turns the total into something
+          easier to picture, and multiplying the daily figure out over 60 adult years shows what the
+          habit adds up to if it holds.
         </p>
 
         <ScaleTable />
@@ -294,10 +374,10 @@ function Article() {
           podcasts, and added a Fan Leaderboard that ranked each artist&apos;s heaviest listeners
           worldwide by the minutes they gave that artist. A top 1% or top 0.5% badge of that kind
           says how much of one artist you played and nothing about your total. Judging by the cards
-          people shared, the minutes card carried a ranking of its own in 2021, against listeners in
-          your own country, and in 2023 and 2024, against listeners worldwide. Spotify has not
-          published the minute totals behind any of these percentiles, or explained who counts as a
-          listener in the comparison.
+          people shared, the minutes card carried a ranking of its own in 2021 and 2022, against
+          listeners in your own country, and in 2023 and 2024, against listeners worldwide. Spotify
+          has not published the minute totals behind any of these percentiles, or explained who
+          counts as a listener in the comparison.
         </p>
 
         <p>
@@ -309,6 +389,14 @@ function Article() {
           minutes. One card from 2021 suggests the typical listener sits well below the average: a
           CNN reporter&apos;s 6,664 minutes, under half the average, put her ahead of 51% of other
           listeners in the United States.
+        </p>
+
+        <p>
+          At the other end, one stream playing day and night cannot log more than the window holds,
+          about 460,000 minutes across its roughly 320 days. The highest figures in news reports
+          come from listeners&apos; own screenshots, such as a 2025 card covered by TODAY.com that
+          showed about 449,000 minutes of Taylor Swift alone, played by a fan who kept the music on
+          while she slept, and ranked her first on Swift&apos;s Fan Leaderboard.
         </p>
 
         <p className="text-muted-foreground">
@@ -325,6 +413,10 @@ function Article() {
             a: "About 15,800 minutes, or roughly 49 minutes a day across the Wrapped window. Spotify does not publish an average Wrapped total, but its users streamed 211 billion hours in 2025, about 25 hours a month for each of the 700 million or so people using it in an average month. The typical listener probably logs less than that, since a minority of very heavy listeners pulls the average up.",
           },
           {
+            q: "How many minutes a week does the average Spotify user listen?",
+            a: "About 346 minutes, a little under six hours, which works out to 49 minutes a day of music, podcasts and video. Spotify's 2018 prospectus put the average at 25 hours a month for each monthly active user, and the 211 billion hours in its 2025 annual report come to about the same once spread over the roughly 700 million people using Spotify in an average month. That average counts free and paying listeners together, and the same prospectus noted that Premium subscribers had historically streamed more than three times as much as free users.",
+          },
+          {
             q: "Is 30,000 minutes a lot on Spotify Wrapped?",
             a: "It is about twice the average Spotify listener's total of roughly 15,800 minutes, and works out to about 94 minutes a day across the Wrapped window. It is still well below the roughly 57,000 minutes the average person hears across every format in the same period, so it is high for one app without being unusual for someone who listens to most of their music there.",
           },
@@ -333,8 +425,12 @@ function Article() {
             a: "Spotify has never published the threshold. Most percentiles in Wrapped rank you among one artist's or podcast's listeners, so a top 1% badge for an artist can come from far fewer minutes than a top 1% for your whole total. The top 1% minutes cards this journal could trace, from 2023 and 2024, showed 114,619 and 98,023 minutes, about five to six hours a day, though those are screenshots people chose to post rather than a figure from Spotify.",
           },
           {
+            q: "What is the highest number of Spotify Wrapped minutes?",
+            a: "Spotify does not publish one, so the highest numbers in circulation are screenshots listeners posted themselves, often run up by leaving Spotify playing overnight. One stream playing around the clock could log about 460,000 minutes in the window Wrapped counts, January 1 to mid-November. Within that limit, the largest figure this journal found in news reports is about 449,000 minutes of Taylor Swift alone in 2025, from a fan whose card ranked her first on Swift's Fan Leaderboard. Higher totals have been posted: in 2021 The Spinoff reported an Auckland listener with 468,377 minutes, more than one stream could have logged in that year's window, a total he put down to using two devices.",
+          },
+          {
             q: "When does Spotify Wrapped stop counting?",
-            a: "In its 2025 explainer, Spotify said it counts listening from January 1 until around mid-November, and it does not publish an exact cut-off date. Whatever you play in the last six weeks or so of the year does not appear in that year's Wrapped, which is why the total covers about 320 days rather than 365.",
+            a: "Spotify said Wrapped 2026 counts listening from January 1 through November 15, a firmer date than it gave for 2025, when it said only that the count ran until around mid-November. Whatever you play in the last six and a half weeks of the year does not appear in that year's Wrapped, which is why the total covers about 320 days rather than 365.",
           },
         ]}
       />
