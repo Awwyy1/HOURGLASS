@@ -168,6 +168,8 @@
     transition: border-color 200ms ease;
   }
   .hairline:focus { outline: none; border-bottom-color: var(--color-foreground); }
+  /* The browser's own calendar icon in a date field, light on the dark theme. */
+  .dark input[type="date"] { color-scheme: dark; }
 }
 
 /* Article with an infographic beside it (src/components/LifeFigure.tsx).
@@ -207,11 +209,15 @@
   .article-with-figure > header { margin-bottom: 40px; }
 }
 
-/* From 768px the article starts close under the site header, so the figure
-   beside it (the calculator, on most articles) has room to show whole on a
-   laptop screen. The bottom padding stays as it was. */
+/* From 768px the article starts close under the site header, and closer
+   still from 1100px, where the figure stands beside the text: that gives the
+   calculator (on most articles) room to show whole on a laptop screen. The
+   bottom padding stays as it was. */
 @media (min-width: 768px) {
   .article-with-figure { padding-top: 40px; }
+}
+@media (min-width: 1100px) {
+  .article-with-figure { padding-top: 24px; }
 }
 
 /* An article's date row: published, updated, read time. Each dot belongs to
