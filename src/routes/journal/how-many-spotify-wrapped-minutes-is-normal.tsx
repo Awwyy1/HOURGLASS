@@ -76,7 +76,9 @@ const CALC_ID = "your-wrapped";
 /**
  * The jump link works as a plain anchor without JavaScript. With it, the
  * calculator scrolls into view and its input takes focus, ready for a number.
- * Clicks that open a new tab or window are left to the browser.
+ * On touch screens the jump is instant: focus opens the keyboard there, and
+ * iOS scrolls for the keyboard itself, which can fight a smooth scroll still
+ * on its way. Clicks that open a new tab or window are left to the browser.
  */
 function jumpToCalculator(e: MouseEvent<HTMLAnchorElement>) {
   if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -84,8 +86,8 @@ function jumpToCalculator(e: MouseEvent<HTMLAnchorElement>) {
   const input = target?.querySelector("input");
   if (!target || !input) return;
   e.preventDefault();
-  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  target.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+  const instant = window.matchMedia("(prefers-reduced-motion: reduce), (pointer: coarse)").matches;
+  target.scrollIntoView({ behavior: instant ? "auto" : "smooth", block: "start" });
   input.focus({ preventScroll: true });
 }
 
@@ -109,7 +111,7 @@ function ArticleFigure() {
         text: "for the average Spotify listener in a Wrapped year, from Spotify's own figures.",
       }}
     >
-      <div id={CALC_ID} className="scroll-mt-4">
+      <div id={CALC_ID} className="scroll-mt-3">
         <FigureCard>
           <WrappedCalculator
             windowDays={WINDOW_DAYS}
@@ -141,22 +143,28 @@ function ArticleFigure() {
           </ul>
         </nav>
       </FigureCard>
-      <FigureCard>
-        <Compare
-          num="02"
-          title="Minutes in a Wrapped window"
-          rows={[
-            {
-              label: "Average Spotify user (Spotify)",
-              value: 15_800,
-              display: "15,800",
-              accent: true,
-            },
-            { label: "All music, every format (IFPI)", value: 56_800, display: "56,800" },
-          ]}
-          text="Each figure converted to the 320 days from January 1 to mid-November that Wrapped counts."
-        />
-      </FigureCard>
+      {/* From 1100px the figure stays in view beside the text, and with this
+          card as well it grows so tall that the calculator's input scrolls off
+          the screen. Its two figures are already the two ticks on the
+          calculator's scale. */}
+      <div className="min-[1100px]:hidden">
+        <FigureCard>
+          <Compare
+            num="02"
+            title="Minutes in a Wrapped window"
+            rows={[
+              {
+                label: "Average Spotify user (Spotify)",
+                value: 15_800,
+                display: "15,800",
+                accent: true,
+              },
+              { label: "All music, every format (IFPI)", value: 56_800, display: "56,800" },
+            ]}
+            text="Each figure converted to the roughly 320 days from January 1 to mid-November that Wrapped counts."
+          />
+        </FigureCard>
+      </div>
     </FigurePanel>
   );
 }
@@ -229,7 +237,7 @@ function Article() {
         title={TITLE}
         description={DESCRIPTION}
         datePublished="2026-08-28"
-        dateModified="2026-11-30"
+        dateModified="2026-12-05"
         slug="how-many-spotify-wrapped-minutes-is-normal"
       />
       <Breadcrumbs
@@ -246,10 +254,13 @@ function Article() {
             <time dateTime="2026-08-28">Aug 28, 2026</time>
             <span>
               <span className="article-meta-dot">·</span>Updated{" "}
-              <time dateTime="2026-11-30">Nov 30, 2026</time>
+              <time dateTime="2026-12-05">Dec 5, 2026</time>
             </span>
-            <span>
-              <span className="article-meta-dot">·</span>4 min read
+            {/* Below 768px the read time is left out, so on most phones the
+                dates fit on one line and the short answer's number reaches the
+                first screen. */}
+            <span className="max-md:hidden">
+              <span className="article-meta-dot">·</span>6 min read
             </span>
           </p>
         </div>
@@ -258,7 +269,7 @@ function Article() {
         </h1>
         <p className="mt-6 font-serif text-[17px] leading-relaxed text-muted-foreground">
           Wrapped gives everyone a single number and no way to tell whether it is large. The figures
-          that would answer the question exist, but Spotify does not put them in the same place.
+          that would answer the question exist, but Spotify does not put them in one place.
         </p>
         {/* Beside the text from 1100px the calculator is already in view. */}
         <a
@@ -296,20 +307,21 @@ function Article() {
           across the 700 million or so people active on Spotify in an average month that year, it
           comes to about 25 hours a month each, or roughly 346 minutes a week and 49 a day, so the
           figure has barely moved in eight years. The average mixes free users who open the app now
-          and then with subscribers who barely close it, and those first two filings noted that
-          Premium subscribers had historically streamed more than three times as much as listeners
-          on the free tier.
+          and then with subscribers who barely close it, and the prospectus noted that Premium
+          subscribers had historically streamed more than three times as much as listeners on the
+          free tier.
         </p>
 
         <p>
           Wrapped does not cover a full year. In its 2025 explainer, Spotify said it counts
-          listening from January 1 until around mid-November, about 320 days, and stops there to
-          leave time to check the data before a release that, from 2022 to 2025, fell between
-          November 29 and December 4. The count takes in music, podcasts and audiobooks at the time
-          actually spent, so an episode played at double speed adds only the minutes that passed. At
-          49 minutes a day across 320 days, the average listener ends up near 15,800 minutes, or
-          about 263 hours. A full calendar year at the same pace is 18,000 minutes, and 60 adult
-          years of it comes to about 18,000 hours, roughly 3.1 waking years.
+          listening from January 1 until around mid-November and stops there to leave time to check
+          the data before a release that, from 2022 to 2025, fell between November 29 and December
+          4. For Wrapped 2026 it gave the cut-off as November 15, which keeps the window at about
+          320 days. The count takes in music, podcasts and audiobooks at the time actually spent, so
+          an episode played at double speed adds only the minutes that passed. At 49 minutes a day
+          across 320 days, the average listener ends up near 15,800 minutes, or about 263 hours. A
+          full calendar year at the same pace is 18,000 minutes, and 60 adult years of it comes to
+          about 18,000 hours, roughly 3.1 waking years.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -338,9 +350,9 @@ function Article() {
         </h2>
 
         <p>
-          Dividing by the 320 days of the Wrapped window turns the total into something easier to
-          picture, and multiplying the daily figure out over 60 adult years shows what the habit
-          adds up to if it holds.
+          Dividing by the roughly 320 days of the Wrapped window turns the total into something
+          easier to picture, and multiplying the daily figure out over 60 adult years shows what the
+          habit adds up to if it holds.
         </p>
 
         <ScaleTable />
@@ -362,10 +374,10 @@ function Article() {
           podcasts, and added a Fan Leaderboard that ranked each artist&apos;s heaviest listeners
           worldwide by the minutes they gave that artist. A top 1% or top 0.5% badge of that kind
           says how much of one artist you played and nothing about your total. Judging by the cards
-          people shared, the minutes card carried a ranking of its own in 2021, against listeners in
-          your own country, and in 2023 and 2024, against listeners worldwide. Spotify has not
-          published the minute totals behind any of these percentiles, or explained who counts as a
-          listener in the comparison.
+          people shared, the minutes card carried a ranking of its own in 2021 and 2022, against
+          listeners in your own country, and in 2023 and 2024, against listeners worldwide. Spotify
+          has not published the minute totals behind any of these percentiles, or explained who
+          counts as a listener in the comparison.
         </p>
 
         <p>
@@ -383,8 +395,8 @@ function Article() {
           At the other end, one stream playing day and night cannot log more than the window holds,
           about 460,000 minutes across its roughly 320 days. The highest figures in news reports
           come from listeners&apos; own screenshots, such as a 2025 card covered by TODAY.com that
-          showed about 449,000 minutes of Taylor Swift alone and ranked its owner first on
-          Swift&apos;s Fan Leaderboard, a fan who kept the music playing even while she slept.
+          showed about 449,000 minutes of Taylor Swift alone, played by a fan who kept the music on
+          while she slept, and ranked her first on Swift&apos;s Fan Leaderboard.
         </p>
 
         <p className="text-muted-foreground">
@@ -402,7 +414,7 @@ function Article() {
           },
           {
             q: "How many minutes a week does the average Spotify user listen?",
-            a: "About 346 minutes, just under six hours, which works out to 49 minutes a day of music, podcasts and video. Spotify's 2018 prospectus put the average at 25 hours a month for each monthly active user, and the 211 billion hours in its 2025 annual report come to about the same once spread over the roughly 700 million people using Spotify in an average month. That average counts free and paying listeners together, and the same prospectus noted that Premium subscribers had historically streamed more than three times as much as free users.",
+            a: "About 346 minutes, a little under six hours, which works out to 49 minutes a day of music, podcasts and video. Spotify's 2018 prospectus put the average at 25 hours a month for each monthly active user, and the 211 billion hours in its 2025 annual report come to about the same once spread over the roughly 700 million people using Spotify in an average month. That average counts free and paying listeners together, and the same prospectus noted that Premium subscribers had historically streamed more than three times as much as free users.",
           },
           {
             q: "Is 30,000 minutes a lot on Spotify Wrapped?",
@@ -414,11 +426,11 @@ function Article() {
           },
           {
             q: "What is the highest number of Spotify Wrapped minutes?",
-            a: "Spotify does not publish one, so the highest numbers around are screenshots listeners posted themselves, often run up by leaving Spotify playing overnight. One stream playing around the clock could log about 460,000 minutes in the window Wrapped counts, January 1 to mid-November. Within that limit, the largest figure this journal found in news reports is about 449,000 minutes of Taylor Swift alone in 2025, from a fan whose card ranked her first on Swift's Fan Leaderboard. Higher totals have been posted: in 2021 The Spinoff reported an Auckland listener with 468,377 minutes, more than that year's window held, which he put down to using two devices.",
+            a: "Spotify does not publish one, so the highest numbers in circulation are screenshots listeners posted themselves, often run up by leaving Spotify playing overnight. One stream playing around the clock could log about 460,000 minutes in the window Wrapped counts, January 1 to mid-November. Within that limit, the largest figure this journal found in news reports is about 449,000 minutes of Taylor Swift alone in 2025, from a fan whose card ranked her first on Swift's Fan Leaderboard. Higher totals have been posted: in 2021 The Spinoff reported an Auckland listener with 468,377 minutes, more than one stream could have logged in that year's window, a total he put down to using two devices.",
           },
           {
             q: "When does Spotify Wrapped stop counting?",
-            a: "Spotify said Wrapped 2026 counts listening from January 1 through November 15, after describing the 2025 window only as running until around mid-November. Whatever you play in the last six weeks or so of the year does not appear in that year's Wrapped, which is why the total covers about 320 days rather than 365.",
+            a: "Spotify said Wrapped 2026 counts listening from January 1 through November 15, a firmer date than it gave for 2025, when it said only that the count ran until around mid-November. Whatever you play in the last six and a half weeks of the year does not appear in that year's Wrapped, which is why the total covers about 320 days rather than 365.",
           },
         ]}
       />

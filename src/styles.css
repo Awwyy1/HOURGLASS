@@ -65,7 +65,7 @@
 }
 
 :root {
-  /* Light — Sophisticated */
+  /* Light: Sophisticated */
   --radius: 0.25rem;
   --background: oklch(1 0 0);                         /* #FFFFFF */
   --foreground: oklch(0.18 0 0);                      /* #1A1A1A */
@@ -103,7 +103,7 @@
 }
 
 .dark {
-  /* Dark — Refined */
+  /* Dark: Refined */
   --background: oklch(0.135 0 0);                     /* #0A0A0A */
   --foreground: oklch(0.93 0 0);                      /* #EAEAEA */
   --card: oklch(0.135 0 0);

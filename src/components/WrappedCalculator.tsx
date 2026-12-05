@@ -41,7 +41,7 @@ function perDayLabel(mins: number) {
 export function WrappedCalculator({ windowDays, average, benchmarks, accent }: Props) {
   const [input, setInput] = useState("");
   const noteId = useId();
-  // Every minute of the window, 24 hours a day: the most a Wrapped total can hold.
+  // Every minute of the window, 24 hours a day: the most one stream can log.
   const windowMax = windowDays * 24 * 60;
   // Only digits are left, so this is a whole number (Infinity for a pasted
   // run of hundreds of digits, which the cap below handles like any other).
@@ -51,21 +51,26 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
   const total = own ? Math.min(typed, windowMax) : average;
 
   const perDay = total / windowDays;
-  const share = (perDay / WAKING_MINUTES) * 100;
+  // Past 16 hours a day the stats stop at every waking hour and all 60 waking
+  // years; the verdict covers what lies beyond.
+  const share = Math.min(100, (perDay / WAKING_MINUTES) * 100);
   const times = total / average;
-  const lifeYears = (perDay * 365 * 60) / 60 / 5840;
+  const lifeYears = Math.min(60, (perDay * 365 * 60) / 60 / 5840);
   const allMusic = Math.max(...benchmarks.map((b) => b.minutes));
 
-  const verdict =
-    total < average / 2
-      ? "Lighter than the average Spotify listener."
-      : total < 25_000
-        ? "Close to normal for a Spotify listener."
-        : total < allMusic
-          ? "Well above the average Spotify listener, and still below what the average person hears across every format."
-          : total < TOP_SHARED
-            ? "More music than the average person hears from every source combined, all of it in one app."
-            : `In the range of the top 1% cards people have shared, which start around ${fmt(TOP_SHARED)} minutes.`;
+  const verdict = over
+    ? "Totals above the one-stream limit have been posted, such as an Auckland listener's 468,377 minutes in 2021, a total he put down to using two devices."
+    : perDay > WAKING_MINUTES
+      ? "More than all your waking hours from January to mid-November, so some of it played while you slept."
+      : total < average / 2
+        ? "Lighter than the average Spotify listener."
+        : total < 25_000
+          ? "Close to normal for a Spotify listener."
+          : total < allMusic
+            ? "Well above the average Spotify listener, and still below what the average person hears across every format."
+            : total < TOP_SHARED
+              ? "More listening than the average person gives to music from every source combined, all of it in one app."
+              : `At or beyond the top 1% cards people have shared, which start around ${fmt(TOP_SHARED)} minutes.`;
 
   const scaleMax = Math.max(100_000, total * 1.05);
   const pos = (m: number) => `${Math.min(100, (m / scaleMax) * 100)}%`;
@@ -74,7 +79,9 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
     <div>
       <StageTitle num="01" title="Your Wrapped number" />
       <label className="mt-3 block">
-        <span className="mb-2 block text-[13px] text-muted-foreground">Your Wrapped minutes</span>
+        <span className="mb-2 block text-[13px] text-muted-foreground">
+          Minutes listened, from your Wrapped
+        </span>
         <input
           type="text"
           inputMode="numeric"
@@ -88,9 +95,9 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
       </label>
       <p id={noteId} className="mt-2 text-xs leading-relaxed text-muted-foreground">
         {over
-          ? `More than the Wrapped window holds: ${windowDays} days of 24 hours is ${fmt(windowMax)} minutes.`
+          ? `That is more than a single stream playing day and night could log in the Wrapped window, about ${fmt(Math.round(windowMax / 10_000) * 10_000)} minutes, so the figures below use that maximum.`
           : own
-            ? `${fmt(total)} minutes over the ${windowDays}-day Wrapped window.`
+            ? `${fmt(total)} minutes over the Wrapped window of about ${windowDays} days.`
             : `Showing the average listener, ${fmt(average)} minutes. Type your own total.`}
       </p>
 
@@ -108,11 +115,14 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
             lifeYears < 1 ? `${fmt(lifeYears * 365)} days` : `${lifeYears.toFixed(1)} yrs`,
           ],
         ].map(([k, v]) => (
-          <div key={k} className="bg-background px-3 py-3">
+          // Values sit at the foot of each cell, level with one another when a
+          // label wraps; the tighter phone setting keeps "23.4 yrs" on one line
+          // from 375px.
+          <div key={k} className="flex flex-col justify-between bg-background px-2.5 py-3 sm:px-3">
             <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
               {k}
             </dt>
-            <dd className="mt-1 font-mono text-base text-foreground">{v}</dd>
+            <dd className="mt-1 font-mono text-[15px] text-foreground sm:text-base">{v}</dd>
           </div>
         ))}
       </dl>
@@ -152,27 +162,31 @@ export function WrappedCalculator({ windowDays, average, benchmarks, accent }: P
 
       <p className="text-[13px] leading-normal text-foreground/85">{verdict}</p>
 
-      <ShareCardButton
-        className="mt-5"
-        filename="hourglass-music-year"
-        link="https://www.justhourglass.me/journal/how-many-spotify-wrapped-minutes-is-normal"
-        card={{
-          label: "music year",
-          big: fmt(total),
-          unit: "minutes listened",
-          sentence: `${perDayLabel(perDay)} a day, from January to mid-November.`,
-          stats: [
-            [perDayLabel(perDay), "a day"],
-            [`${share < 10 ? share.toFixed(1) : Math.round(share)}%`, "of waking hours"],
-            [
-              lifeYears < 1 ? `${fmt(lifeYears * 365)} days` : `${lifeYears.toFixed(1)} yrs`,
-              "over 60 years",
+      {/* Over the cap the figures describe the maximum rather than the number
+          typed, so there is no card to share. */}
+      {!over && (
+        <ShareCardButton
+          className="mt-5"
+          filename="hourglass-music-year"
+          link="https://www.justhourglass.me/journal/how-many-spotify-wrapped-minutes-is-normal"
+          card={{
+            label: "music year",
+            big: fmt(total),
+            unit: "minutes listened",
+            sentence: `${perDayLabel(perDay)} a day, from January to mid-November.`,
+            stats: [
+              [perDayLabel(perDay), "a day"],
+              [`${share < 10 ? share.toFixed(1) : Math.round(share)}%`, "of waking hours"],
+              [
+                lifeYears < 1 ? `${fmt(lifeYears * 365)} days` : `${lifeYears.toFixed(1)} yrs`,
+                "over 60 years",
+              ],
             ],
-          ],
-          dots: { filled: Math.min(lifeYears, 60), total: 60 },
-          accent,
-        }}
-      />
+            dots: { filled: lifeYears, total: 60 },
+            accent,
+          }}
+        />
+      )}
     </div>
   );
 }

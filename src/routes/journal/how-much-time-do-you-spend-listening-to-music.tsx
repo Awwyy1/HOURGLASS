@@ -100,7 +100,10 @@ function Article() {
               <span className="article-meta-dot">·</span>Updated{" "}
               <time dateTime="2026-11-30">Nov 30, 2026</time>
             </span>
-            <span>
+            {/* Below 768px the read time is left out, so on most phones the
+                dates fit on one line and the short answer's number reaches the
+                first screen. */}
+            <span className="max-md:hidden">
               <span className="article-meta-dot">·</span>4 min read
             </span>
           </p>
