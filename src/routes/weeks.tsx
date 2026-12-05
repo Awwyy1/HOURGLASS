@@ -323,22 +323,22 @@ function Weeks() {
       <section className="mx-auto max-w-5xl px-6 pb-24 lg:max-w-6xl">
         <div className="grid grid-cols-1 md:grid-cols-12 md:gap-x-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-x-20">
           {/* Title */}
-          <div className="border-b border-border pt-4 pb-6 md:col-span-12 md:row-start-1 md:pt-10 md:pb-10 lg:col-span-1 lg:col-start-1">
+          <div className="border-b border-border pt-4 pb-6 md:col-span-12 md:row-start-1 md:pt-10 md:pb-10 lg:col-span-1 lg:col-start-1 lg:border-b-0 lg:pb-0">
             <p className="mb-5 hidden text-[10px] uppercase tracking-[0.36em] text-muted-foreground md:block lg:mb-8">
               Volume I &nbsp;·&nbsp; A Life in Weeks
             </p>
             <h1 className="font-serif text-[42px] leading-[1.05] tracking-[-0.02em] md:text-[72px] lg:text-[clamp(52px,4.6vw,64px)]">
               Your life, <span className="italic text-muted-foreground">in weeks.</span>
             </h1>
-            <p className="mt-3 max-w-xl font-serif text-base leading-relaxed text-muted-foreground md:mt-5 md:text-[17px] md:text-pretty">
+            <p className="mt-3 max-w-xl font-serif text-base leading-relaxed text-muted-foreground md:mt-5 md:text-[17px] md:text-balance">
               Every box below is one week of your life. Put in your birth date and see what is left.
             </p>
           </div>
 
           {/* Dates */}
-          <div className="mt-6 md:col-span-6 md:col-start-1 md:row-start-2 md:mt-14 md:border-r md:border-border md:pr-12 lg:col-span-1 lg:border-r-0 lg:pr-0">
+          <div className="mt-6 md:col-span-6 md:col-start-1 md:row-start-2 md:mt-14 md:border-r md:border-border md:pr-12 lg:col-span-1 lg:mt-12 lg:border-r-0 lg:pr-0">
             <p className="mb-10 hidden text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:block">
-              I.&nbsp; The particulars
+              <span className="lg:hidden">I.&nbsp; </span>The particulars
             </p>
             {/* items-end keeps the two inputs on one line when a label wraps. */}
             <div className="grid grid-cols-2 items-end gap-6 sm:gap-8">
@@ -367,9 +367,9 @@ function Weeks() {
 
           {/* Result */}
           <div className="mt-8 md:col-span-6 md:col-start-7 md:row-span-2 md:row-start-2 md:mt-14 md:pl-4 lg:col-span-1 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-10 lg:pl-0">
-            <div className="lg:sticky lg:top-8">
+            <div className="lg:top-8 lg:[@media(min-height:560px)]:sticky">
               <p className="mb-10 hidden text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:block">
-                II.&nbsp; The reckoning
+                <span className="lg:hidden">II.&nbsp; </span>The reckoning
               </p>
               {model ? (
                 <>
@@ -379,7 +379,7 @@ function Weeks() {
                     <span
                       className={`font-mono text-[18vw] font-extralight leading-none tracking-[-0.04em] text-foreground ${
                         fmt(model.free).length > 3
-                          ? "md:text-[clamp(64px,9vw,96px)]"
+                          ? "md:text-[clamp(64px,9vw,96px)] lg:text-[112px]"
                           : "md:text-[128px]"
                       }`}
                     >
@@ -410,11 +410,13 @@ function Weeks() {
           {/* The weeks */}
           {model && (
             <div className="mt-8 border-t border-border pt-8 md:col-span-12 md:col-start-1 md:row-start-4 md:mt-16 md:pt-16 lg:col-span-2">
-              <p className="mb-6 text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:mb-10">
-                <span className="md:hidden">Your life, week by week</span>
-                <span className="hidden md:inline">III.&nbsp; The whole of it</span>
-              </p>
               <div className="mx-auto max-w-[680px]">
+                <p className="mb-6 text-[10px] uppercase tracking-[0.32em] text-muted-foreground md:mb-10">
+                  <span className="md:hidden">Your life, week by week</span>
+                  <span className="hidden md:inline">
+                    <span className="lg:hidden">III.&nbsp; </span>The whole of it
+                  </span>
+                </p>
                 <WeeksGrid model={model} />
                 <Legend model={model} habits={habits} />
                 <div className="mt-12 flex flex-col items-start gap-3 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
@@ -443,7 +445,7 @@ function Weeks() {
             </p>
             <div className="space-y-10">
               <div>
-                <div className="mb-4 grid grid-cols-[1fr_4.25rem_4.25rem_1.25rem] items-end gap-3 text-[9px] uppercase tracking-[0.24em] text-muted-foreground">
+                <div className="mb-4 grid grid-cols-[1fr_4.25rem_4.25rem_1.25rem] items-end gap-3 lg:grid-cols-[1fr_5.5rem_5.5rem_1.25rem] text-[9px] uppercase tracking-[0.24em] text-muted-foreground">
                   <span>Habit</span>
                   <span>Hours / day</span>
                   <span>Until age</span>
@@ -453,7 +455,7 @@ function Weeks() {
                   {habits.map((h, i) => (
                     <div
                       key={i}
-                      className="grid grid-cols-[1fr_4.25rem_4.25rem_1.25rem] items-center gap-3"
+                      className="grid grid-cols-[1fr_4.25rem_4.25rem_1.25rem] items-center gap-3 lg:grid-cols-[1fr_5.5rem_5.5rem_1.25rem]"
                     >
                       <div className="flex items-center gap-3">
                         <span
@@ -678,13 +680,15 @@ function Legend({ model, habits }: { model: LifeModel; habits: Habit[] }) {
   ];
   return (
     <dl className="mt-10 grid grid-cols-1 gap-x-10 gap-y-3 sm:grid-cols-2">
-      {rows.map((r) => (
-        <div key={r.label} className="flex items-baseline justify-between gap-4 border-b border-border pb-2">
-          <dt className="flex items-center gap-3 text-sm text-foreground">
-            {r.swatch}
-            {r.label}
+      {/* Keyed by position: two habits can share a name, such as two new
+          "Untitled" ones. A long name wraps rather than push its figures. */}
+      {rows.map((r, i) => (
+        <div key={i} className="flex items-baseline justify-between gap-4 border-b border-border pb-2">
+          <dt className="flex min-w-0 items-center gap-3 text-sm text-foreground">
+            <span className="flex shrink-0">{r.swatch}</span>
+            <span className="min-w-0 wrap-anywhere">{r.label}</span>
           </dt>
-          <dd className="font-mono text-xs tabular-nums text-muted-foreground">
+          <dd className="shrink-0 whitespace-nowrap font-mono text-xs tabular-nums text-muted-foreground">
             {fmt(r.weeks)} wk · {years(r.weeks)} yr
           </dd>
         </div>

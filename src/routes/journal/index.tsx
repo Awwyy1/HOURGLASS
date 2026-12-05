@@ -820,7 +820,7 @@ function Journal() {
   const emptyQuery = q.trim();
 
   return (
-    <div className="jx mx-auto max-w-6xl px-6 pb-4 pt-2">
+    <div className="jx mx-auto max-w-6xl px-6 pb-4 pt-6">
       <PageSEO
         title="Journal — how much time habits actually cost"
         description="A running series that takes one habit at a time — phone use, sleep, work, commuting, social media — and runs the lifetime math. Real sources, waking-year totals, and what the numbers actually mean."

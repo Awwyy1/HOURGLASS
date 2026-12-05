@@ -103,7 +103,7 @@ export function Header() {
 
       {/* Mobile menu */}
       {open && (
-        <nav className="border-t border-border md:hidden">
+        <nav className="border-t-[0.5px] border-border md:hidden">
           <div className="mx-auto max-w-6xl px-6 py-8 flex flex-col gap-7">
             <Link
               to="/weeks"
