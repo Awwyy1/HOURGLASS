@@ -7,7 +7,10 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <>
+    // A hairline across the full width under the header (and under the menu
+    // when it is open on a phone), so the header reads apart from the page.
+    // Half a pixel draws a single device pixel on high-density screens.
+    <div className="border-b-[0.5px] border-border">
       <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6 text-[11px] uppercase tracking-[0.28em] text-muted-foreground md:py-5">
         <Link
           to="/"
@@ -17,8 +20,9 @@ export function Header() {
           HOURGLASS<span className="text-muted-foreground">.</span>
         </Link>
 
-        {/* Desktop nav */}
-        <nav className="hidden items-center gap-8 md:flex lg:gap-10">
+        {/* Desktop nav. Set a little tighter below 1024px, so on a 768px tablet
+            it keeps clear of the logo and the theme switch. */}
+        <nav className="hidden items-center gap-6 tracking-[0.22em] md:flex lg:gap-10 lg:tracking-[0.28em]">
           <Link to="/weeks" className="transition hover:text-foreground [&.active]:text-foreground">
             Weeks
           </Link>
@@ -99,7 +103,7 @@ export function Header() {
 
       {/* Mobile menu */}
       {open && (
-        <nav className="border-t border-border md:hidden">
+        <nav className="border-t-[0.5px] border-border md:hidden">
           <div className="mx-auto max-w-6xl px-6 py-8 flex flex-col gap-7">
             <Link
               to="/weeks"
@@ -139,6 +143,6 @@ export function Header() {
           </div>
         </nav>
       )}
-    </>
+    </div>
   );
 }
