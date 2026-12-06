@@ -48,12 +48,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend driving in a lifetime?"
-        description="The average driver spends about 51 minutes a day behind the wheel: 310 hours a year and more than three waking years over a driving life. Work out yours."
+        description="The average US driver spends about 51 minutes a day behind the wheel: 310 hours a year and more than three waking years over a driving life. Work out yours."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend driving?"
-        description="The average driver spends about 51 minutes a day behind the wheel: 310 hours a year and more than three waking years over a driving life. Work out yours."
+        description="The average US driver spends about 51 minutes a day behind the wheel: 310 hours a year and more than three waking years over a driving life. Work out yours."
         datePublished="2026-08-02"
         slug="how-much-of-your-life-do-you-spend-driving"
       />

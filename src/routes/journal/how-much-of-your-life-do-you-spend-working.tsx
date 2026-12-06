@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="What percentage of your life do you spend working?"
-        description="About 100,000 hours over a 43-year career, commuting included: 40% of your waking hours in those years and about 20% of all of them. Work out your own."
+        description="About a fifth of your waking life: 100,000 hours over a 43-year career, commuting included, or 40% of your waking hours during it. Work out your own total."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend working?"
-        description="About 100,000 hours over a 43-year career, commuting included: 40% of your waking hours in those years and about 20% of all of them. Work out your own."
+        description="About a fifth of your waking life: 100,000 hours over a 43-year career, commuting included, or 40% of your waking hours during it. Work out your own total."
         datePublished="2026-04-16"
         dateModified="2026-11-20"
         slug="how-much-of-your-life-do-you-spend-working"

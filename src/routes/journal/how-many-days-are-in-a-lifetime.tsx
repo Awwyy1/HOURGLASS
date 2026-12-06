@@ -67,12 +67,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How many days are in a lifetime, and how many are yours?"
-        description="About 28,900 days in a 79-year life. Sleep takes around 9,600, and childhood, school, work and chores most of the rest, leaving 9,000 to 10,000 for you."
+        description="A 79-year life holds about 28,900 days. Around 9,600 of them go to sleep, the halfway mark comes at 39 and a half, and about 4,100 are Saturdays."
         ogType="article"
       />
       <ArticleSchema
         title="How many days are in a lifetime?"
-        description="About 28,900 days in a 79-year life. Sleep takes around 9,600, and childhood, school, work and chores most of the rest, leaving 9,000 to 10,000 for you."
+        description="A 79-year life holds about 28,900 days. Around 9,600 of them go to sleep, the halfway mark comes at 39 and a half, and about 4,100 are Saturdays."
         datePublished="2026-07-10"
         slug="how-many-days-are-in-a-lifetime"
       />

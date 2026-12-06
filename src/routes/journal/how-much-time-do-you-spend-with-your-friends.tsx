@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend with friends in a lifetime?"
-        description="About 40 minutes a day across adult life, most of it before 30: 243 hours a year and 2.5 waking years. A close friendship takes about 200 hours. See yours."
+        description="About 40 minutes a day averaged over adult life, or 2.5 waking years, and one close friendship takes about 200 of those hours. Work out your own total."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend with your friends?"
-        description="About 40 minutes a day across adult life, most of it before 30: 243 hours a year and 2.5 waking years. A close friendship takes about 200 hours. See yours."
+        description="About 40 minutes a day averaged over adult life, or 2.5 waking years, and one close friendship takes about 200 of those hours. Work out your own total."
         datePublished="2026-08-08"
         slug="how-much-time-do-you-spend-with-your-friends"
       />
