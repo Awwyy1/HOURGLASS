@@ -56,13 +56,13 @@ function Article() {
   return (
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
-        title="How much time do you spend with your friends?"
-        description="Time with friends peaks in the late teens and falls steeply through the thirties. Research puts the cost of a new close friendship at around 200 hours, which is why adult friendship is less about willingness than arithmetic."
+        title="How much time do you spend with friends in a lifetime?"
+        description="About 40 minutes a day across adult life, most of it before 30: 243 hours a year and 2.5 waking years. A close friendship takes about 200 hours. See yours."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend with your friends?"
-        description="Time with friends peaks in the late teens and falls steeply through the thirties. Research puts the cost of a new close friendship at around 200 hours, which is why adult friendship is less about willingness than arithmetic."
+        description="About 40 minutes a day across adult life, most of it before 30: 243 hours a year and 2.5 waking years. A close friendship takes about 200 hours. See yours."
         datePublished="2026-08-08"
         slug="how-much-time-do-you-spend-with-your-friends"
       />

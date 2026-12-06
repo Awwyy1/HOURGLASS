@@ -66,13 +66,13 @@ function Article() {
   return (
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
-        title="How many days are in a lifetime?"
-        description="An average human life contains about 28,900 days. Around 6,600 of them belong to childhood, a third of the rest goes to sleep, and the discretionary remainder is smaller than almost anyone expects."
+        title="How many days are in a lifetime, and how many are yours?"
+        description="About 28,900 days in a 79-year life. Sleep takes around 9,600, and childhood, school, work and chores most of the rest, leaving 9,000 to 10,000 for you."
         ogType="article"
       />
       <ArticleSchema
         title="How many days are in a lifetime?"
-        description="An average human life contains about 28,900 days. Around 6,600 of them belong to childhood, a third of the rest goes to sleep, and the discretionary remainder is smaller than almost anyone expects."
+        description="About 28,900 days in a 79-year life. Sleep takes around 9,600, and childhood, school, work and chores most of the rest, leaving 9,000 to 10,000 for you."
         datePublished="2026-07-10"
         slug="how-many-days-are-in-a-lifetime"
       />

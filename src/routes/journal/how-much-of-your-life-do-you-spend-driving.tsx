@@ -47,13 +47,13 @@ function Article() {
   return (
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
-        title="How much of your life do you spend driving?"
-        description="The AAA Foundation found the average American driver spends about 51 minutes a day behind the wheel. Over a driving life that comes to more than three waking years, and it is the one large category a technology shift could plausibly erase."
+        title="How much time do you spend driving in a lifetime?"
+        description="The average driver spends about 51 minutes a day behind the wheel: 310 hours a year and more than three waking years over a driving life. Work out yours."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend driving?"
-        description="The AAA Foundation found the average American driver spends about 51 minutes a day behind the wheel. Over a driving life that comes to more than three waking years, and it is the one large category a technology shift could plausibly erase."
+        description="The average driver spends about 51 minutes a day behind the wheel: 310 hours a year and more than three waking years over a driving life. Work out yours."
         datePublished="2026-08-02"
         slug="how-much-of-your-life-do-you-spend-driving"
       />
