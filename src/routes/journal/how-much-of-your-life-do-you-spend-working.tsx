@@ -56,13 +56,13 @@ function Article() {
   return (
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
-        title="How much of your life do you spend working?"
-        description="The standard answer is 40 hours a week. Counting commuting, a full career comes to about 100,000 hours, a little over 17 waking years of your life."
+        title="What percentage of your life do you spend working?"
+        description="About a fifth of your waking life: 100,000 hours over a 43-year career, commuting included, or 40% of your waking hours during it. Work out your own total."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend working?"
-        description="The standard answer is 40 hours a week. Counting commuting, a full career comes to about 100,000 hours, a little over 17 waking years of your life."
+        description="About a fifth of your waking life: 100,000 hours over a 43-year career, commuting included, or 40% of your waking hours during it. Work out your own total."
         datePublished="2026-04-16"
         dateModified="2026-11-20"
         slug="how-much-of-your-life-do-you-spend-working"

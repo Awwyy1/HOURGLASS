@@ -56,13 +56,13 @@ function Article() {
   return (
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
-        title="How much time do you spend texting?"
-        description="Americans send and receive around 94 texts a day. At 20 to 30 seconds each, that is about 40 minutes daily and two and a half waking years across adult life."
+        title="How much time do people spend texting each day?"
+        description="An estimated 40 minutes a day reading and answering texts: 243 hours a year and 2.5 waking years of adult life. Work out yours."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend texting?"
-        description="Americans send and receive around 94 texts a day. At 20 to 30 seconds each, that is about 40 minutes daily and two and a half waking years across adult life."
+        description="An estimated 40 minutes a day reading and answering texts: 243 hours a year and 2.5 waking years of adult life. Work out yours."
         datePublished="2026-07-08"
         dateModified="2026-11-20"
         slug="how-much-time-do-you-spend-texting"

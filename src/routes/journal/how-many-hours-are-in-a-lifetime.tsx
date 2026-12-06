@@ -79,13 +79,13 @@ function Article() {
   return (
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
-        title="How many hours are in a lifetime?"
-        description="A 79-year life holds 692,040 hours, about 461,000 of them awake and 150,000 to 175,000 genuinely free. Enter your birth year to see how many of yours are left."
+        title="How many hours are in a lifetime, and how many are left?"
+        description="A 79-year life holds 692,040 hours: about 461,000 awake and 150,000 to 175,000 genuinely free. Enter your birth year to see how many you have left."
         ogType="article"
       />
       <ArticleSchema
         title="How many hours are in a lifetime?"
-        description="A 79-year life holds 692,040 hours, about 461,000 of them awake and 150,000 to 175,000 genuinely free. Enter your birth year to see how many of yours are left."
+        description="A 79-year life holds 692,040 hours: about 461,000 awake and 150,000 to 175,000 genuinely free. Enter your birth year to see how many you have left."
         datePublished="2026-06-10"
         dateModified="2026-11-27"
         slug="how-many-hours-are-in-a-lifetime"

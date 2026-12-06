@@ -52,7 +52,7 @@ export const LIFETIMES: Lifetime[] = [
   },
   {
     "slug": "how-much-of-your-life-do-you-spend-working",
-    "title": "How much of your life do you spend working?",
+    "title": "What percentage of your life do you spend working?",
     "hoursPerDay": 6.37,
     "years": 17.1,
     "span": 43,
@@ -142,7 +142,7 @@ export const LIFETIMES: Lifetime[] = [
   },
   {
     "slug": "how-much-of-your-life-do-you-spend-driving",
-    "title": "How much of your life do you spend driving?",
+    "title": "How much time do you spend driving in a lifetime?",
     "hoursPerDay": 0.85,
     "years": 3.2,
     "span": 60,
@@ -232,7 +232,7 @@ export const LIFETIMES: Lifetime[] = [
   },
   {
     "slug": "how-much-time-do-you-spend-texting",
-    "title": "How much time do you spend texting?",
+    "title": "How much time do people spend texting each day?",
     "hoursPerDay": 0.67,
     "years": 2.5,
     "span": 60,
@@ -241,7 +241,7 @@ export const LIFETIMES: Lifetime[] = [
   },
   {
     "slug": "how-much-time-do-you-spend-with-your-friends",
-    "title": "How much time do you spend with your friends?",
+    "title": "How much time do you spend with friends in a lifetime?",
     "hoursPerDay": 0.67,
     "years": 2.5,
     "span": 60,
