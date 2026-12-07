@@ -65,6 +65,7 @@ function Article() {
         title="How much time do you spend on your phone per day?"
         description="The average is close to four hours a day — most people guess two. Over a lifetime of smartphone use, the total comes to roughly 15 waking years spent looking at a screen."
         datePublished="2026-03-27"
+        dateModified="2026-12-06"
         slug="how-much-time-do-you-spend-on-your-phone"
       />
       <Breadcrumbs
@@ -141,6 +142,40 @@ function Article() {
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
+          How much phone time is too much?
+        </h2>
+
+        <p>
+          Canada&apos;s 2020 movement guidelines and the Danish Health Authority give adults the
+          same number: no more than three hours a day of screens in leisure time. Both count the
+          television and computer as well as the phone but leave out work, and Denmark adds that
+          less is better.
+        </p>
+
+        <p>
+          The World Health Organization&apos;s 2020 guidelines tell adults to limit time spent
+          being sedentary but give no number, and no US health agency sets one. The two hours a day
+          often quoted online for adults has no health body behind it, and it matches the cap
+          Canada and Australia set for children aged 5 to 17.
+        </p>
+
+        <p>
+          The research stops short of a limit as well. A survey of 120,115 English 15-year-olds
+          found wellbeing peaked at about 1 hour 57 minutes of smartphone use on weekdays, the top
+          of a fitted curve rather than a recommended amount. Trials with adults test cutting back
+          instead: in one German experiment, using the phone an hour less a day for a week was
+          followed by fewer symptoms of depression and anxiety, an improvement that held four
+          months later.
+        </p>
+
+        <p>
+          This article&apos;s four hours is phone time alone, so it goes past the Canadian and
+          Danish ceiling before any television is added, unless an hour or more of it is work or
+          other use the limits leave out. Over the same 62 years, three hours a day comes to 67,890
+          hours, or about 11.6 waking years, with the television, computer and phone all inside it.
+        </p>
+
+        <h2 className="pt-8 font-serif text-2xl italic text-foreground">
           Where the time actually goes.
         </h2>
 
@@ -199,6 +234,8 @@ function Article() {
       <FAQSection
         faqs={[
           { q: "What is the average daily screen time on a phone?", a: "Close to four hours for adults in most Western countries. Teenagers are higher — often five to seven hours. When people estimate their own usage before looking at the data, they usually say around two hours. The gap between estimate and reality is consistent across studies. The discrepancy happens because phone use is spread across many short sessions that are easy to forget individually." },
+          { q: "How many hours a day should you use your phone?", a: "Canada's movement guidelines and the Danish Health Authority both give adults a limit of three hours a day of screens in leisure time, and it covers the television and computer as well as the phone. The World Health Organization and US health agencies give adults no number, and the two hours a day often quoted online matches the cap Canada and Australia set for children aged 5 to 17. The average in this article, about four hours a day, is phone time alone." },
+          { q: "How much screen time is healthy for adults?", a: "Health bodies differ on whether to give a number at all. The World Health Organization's 2020 guidelines tell adults to limit time spent being sedentary without setting a figure, while Canada and Denmark put the ceiling at three hours a day of screens in leisure time, with Denmark adding that less is better. In the Canadian Health Measures Survey for 2022 to 2024, 57% of adults stayed within that ceiling, and the average they reported was 3.6 hours a day on electronic devices in leisure time." },
           { q: "How do you actually reduce phone screen time?", a: "Structural changes work better than willpower-based ones. Moving specific apps off the home screen, disabling most notifications, and switching the display to greyscale all reduce usage without requiring ongoing decisions. The greyscale change works because a lot of the pull is colour-based — the red notification badge, the bright feed. A grey screen is functionally identical but noticeably less compelling." }
         ]}
       />
