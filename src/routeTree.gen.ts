@@ -24,6 +24,7 @@ import { Route as JournalHowManySpotifyWrappedMinutesIsNormalRouteImport } from 
 import { Route as JournalHowMuchOfYourLifeDoYouSpendAtRedLightsRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-at-red-lights'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendCommutingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-commuting'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendCookingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-cooking'
+import { Route as JournalHowMuchOfYourLifeDoYouSpendDreamingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-dreaming'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendDrivingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-driving'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendEatingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-eating'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendExercisingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-exercising'
@@ -41,6 +42,7 @@ import { Route as JournalHowMuchOfYourLifeDoYouSpendReadingNewsRouteImport } fro
 import { Route as JournalHowMuchOfYourLifeDoYouSpendSittingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-sitting'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendSleepingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-sleeping'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-waiting-in-line'
+import { Route as JournalHowMuchOfYourLifeDoYouSpendWatchingTvRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-watching-tv'
 import { Route as JournalHowMuchOfYourLifeDoYouSpendWorkingRouteImport } from './routes/journal/how-much-of-your-life-do-you-spend-working'
 import { Route as JournalHowMuchTimeDoParentsSpendWithTheirChildrenRouteImport } from './routes/journal/how-much-time-do-parents-spend-with-their-children'
 import { Route as JournalHowMuchTimeDoYouHaveLeftWithYourParentsRouteImport } from './routes/journal/how-much-time-do-you-have-left-with-your-parents'
@@ -157,6 +159,12 @@ const JournalHowMuchOfYourLifeDoYouSpendCookingRoute =
     path: '/how-much-of-your-life-do-you-spend-cooking',
     getParentRoute: () => JournalRoute,
   } as any)
+const JournalHowMuchOfYourLifeDoYouSpendDreamingRoute =
+  JournalHowMuchOfYourLifeDoYouSpendDreamingRouteImport.update({
+    id: '/how-much-of-your-life-do-you-spend-dreaming',
+    path: '/how-much-of-your-life-do-you-spend-dreaming',
+    getParentRoute: () => JournalRoute,
+  } as any)
 const JournalHowMuchOfYourLifeDoYouSpendDrivingRoute =
   JournalHowMuchOfYourLifeDoYouSpendDrivingRouteImport.update({
     id: '/how-much-of-your-life-do-you-spend-driving',
@@ -257,6 +265,12 @@ const JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute =
   JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRouteImport.update({
     id: '/how-much-of-your-life-do-you-spend-waiting-in-line',
     path: '/how-much-of-your-life-do-you-spend-waiting-in-line',
+    getParentRoute: () => JournalRoute,
+  } as any)
+const JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute =
+  JournalHowMuchOfYourLifeDoYouSpendWatchingTvRouteImport.update({
+    id: '/how-much-of-your-life-do-you-spend-watching-tv',
+    path: '/how-much-of-your-life-do-you-spend-watching-tv',
     getParentRoute: () => JournalRoute,
   } as any)
 const JournalHowMuchOfYourLifeDoYouSpendWorkingRoute =
@@ -479,6 +493,7 @@ export interface FileRoutesByFullPath {
   '/journal/how-much-of-your-life-do-you-spend-at-red-lights': typeof JournalHowMuchOfYourLifeDoYouSpendAtRedLightsRoute
   '/journal/how-much-of-your-life-do-you-spend-commuting': typeof JournalHowMuchOfYourLifeDoYouSpendCommutingRoute
   '/journal/how-much-of-your-life-do-you-spend-cooking': typeof JournalHowMuchOfYourLifeDoYouSpendCookingRoute
+  '/journal/how-much-of-your-life-do-you-spend-dreaming': typeof JournalHowMuchOfYourLifeDoYouSpendDreamingRoute
   '/journal/how-much-of-your-life-do-you-spend-driving': typeof JournalHowMuchOfYourLifeDoYouSpendDrivingRoute
   '/journal/how-much-of-your-life-do-you-spend-eating': typeof JournalHowMuchOfYourLifeDoYouSpendEatingRoute
   '/journal/how-much-of-your-life-do-you-spend-exercising': typeof JournalHowMuchOfYourLifeDoYouSpendExercisingRoute
@@ -496,6 +511,7 @@ export interface FileRoutesByFullPath {
   '/journal/how-much-of-your-life-do-you-spend-sitting': typeof JournalHowMuchOfYourLifeDoYouSpendSittingRoute
   '/journal/how-much-of-your-life-do-you-spend-sleeping': typeof JournalHowMuchOfYourLifeDoYouSpendSleepingRoute
   '/journal/how-much-of-your-life-do-you-spend-waiting-in-line': typeof JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute
+  '/journal/how-much-of-your-life-do-you-spend-watching-tv': typeof JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute
   '/journal/how-much-of-your-life-do-you-spend-working': typeof JournalHowMuchOfYourLifeDoYouSpendWorkingRoute
   '/journal/how-much-time-do-parents-spend-with-their-children': typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   '/journal/how-much-time-do-you-have-left-with-your-parents': typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
@@ -546,6 +562,7 @@ export interface FileRoutesByTo {
   '/journal/how-much-of-your-life-do-you-spend-at-red-lights': typeof JournalHowMuchOfYourLifeDoYouSpendAtRedLightsRoute
   '/journal/how-much-of-your-life-do-you-spend-commuting': typeof JournalHowMuchOfYourLifeDoYouSpendCommutingRoute
   '/journal/how-much-of-your-life-do-you-spend-cooking': typeof JournalHowMuchOfYourLifeDoYouSpendCookingRoute
+  '/journal/how-much-of-your-life-do-you-spend-dreaming': typeof JournalHowMuchOfYourLifeDoYouSpendDreamingRoute
   '/journal/how-much-of-your-life-do-you-spend-driving': typeof JournalHowMuchOfYourLifeDoYouSpendDrivingRoute
   '/journal/how-much-of-your-life-do-you-spend-eating': typeof JournalHowMuchOfYourLifeDoYouSpendEatingRoute
   '/journal/how-much-of-your-life-do-you-spend-exercising': typeof JournalHowMuchOfYourLifeDoYouSpendExercisingRoute
@@ -563,6 +580,7 @@ export interface FileRoutesByTo {
   '/journal/how-much-of-your-life-do-you-spend-sitting': typeof JournalHowMuchOfYourLifeDoYouSpendSittingRoute
   '/journal/how-much-of-your-life-do-you-spend-sleeping': typeof JournalHowMuchOfYourLifeDoYouSpendSleepingRoute
   '/journal/how-much-of-your-life-do-you-spend-waiting-in-line': typeof JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute
+  '/journal/how-much-of-your-life-do-you-spend-watching-tv': typeof JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute
   '/journal/how-much-of-your-life-do-you-spend-working': typeof JournalHowMuchOfYourLifeDoYouSpendWorkingRoute
   '/journal/how-much-time-do-parents-spend-with-their-children': typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   '/journal/how-much-time-do-you-have-left-with-your-parents': typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
@@ -615,6 +633,7 @@ export interface FileRoutesById {
   '/journal/how-much-of-your-life-do-you-spend-at-red-lights': typeof JournalHowMuchOfYourLifeDoYouSpendAtRedLightsRoute
   '/journal/how-much-of-your-life-do-you-spend-commuting': typeof JournalHowMuchOfYourLifeDoYouSpendCommutingRoute
   '/journal/how-much-of-your-life-do-you-spend-cooking': typeof JournalHowMuchOfYourLifeDoYouSpendCookingRoute
+  '/journal/how-much-of-your-life-do-you-spend-dreaming': typeof JournalHowMuchOfYourLifeDoYouSpendDreamingRoute
   '/journal/how-much-of-your-life-do-you-spend-driving': typeof JournalHowMuchOfYourLifeDoYouSpendDrivingRoute
   '/journal/how-much-of-your-life-do-you-spend-eating': typeof JournalHowMuchOfYourLifeDoYouSpendEatingRoute
   '/journal/how-much-of-your-life-do-you-spend-exercising': typeof JournalHowMuchOfYourLifeDoYouSpendExercisingRoute
@@ -632,6 +651,7 @@ export interface FileRoutesById {
   '/journal/how-much-of-your-life-do-you-spend-sitting': typeof JournalHowMuchOfYourLifeDoYouSpendSittingRoute
   '/journal/how-much-of-your-life-do-you-spend-sleeping': typeof JournalHowMuchOfYourLifeDoYouSpendSleepingRoute
   '/journal/how-much-of-your-life-do-you-spend-waiting-in-line': typeof JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute
+  '/journal/how-much-of-your-life-do-you-spend-watching-tv': typeof JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute
   '/journal/how-much-of-your-life-do-you-spend-working': typeof JournalHowMuchOfYourLifeDoYouSpendWorkingRoute
   '/journal/how-much-time-do-parents-spend-with-their-children': typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   '/journal/how-much-time-do-you-have-left-with-your-parents': typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
@@ -685,6 +705,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-at-red-lights'
     | '/journal/how-much-of-your-life-do-you-spend-commuting'
     | '/journal/how-much-of-your-life-do-you-spend-cooking'
+    | '/journal/how-much-of-your-life-do-you-spend-dreaming'
     | '/journal/how-much-of-your-life-do-you-spend-driving'
     | '/journal/how-much-of-your-life-do-you-spend-eating'
     | '/journal/how-much-of-your-life-do-you-spend-exercising'
@@ -702,6 +723,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-sitting'
     | '/journal/how-much-of-your-life-do-you-spend-sleeping'
     | '/journal/how-much-of-your-life-do-you-spend-waiting-in-line'
+    | '/journal/how-much-of-your-life-do-you-spend-watching-tv'
     | '/journal/how-much-of-your-life-do-you-spend-working'
     | '/journal/how-much-time-do-parents-spend-with-their-children'
     | '/journal/how-much-time-do-you-have-left-with-your-parents'
@@ -752,6 +774,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-at-red-lights'
     | '/journal/how-much-of-your-life-do-you-spend-commuting'
     | '/journal/how-much-of-your-life-do-you-spend-cooking'
+    | '/journal/how-much-of-your-life-do-you-spend-dreaming'
     | '/journal/how-much-of-your-life-do-you-spend-driving'
     | '/journal/how-much-of-your-life-do-you-spend-eating'
     | '/journal/how-much-of-your-life-do-you-spend-exercising'
@@ -769,6 +792,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-sitting'
     | '/journal/how-much-of-your-life-do-you-spend-sleeping'
     | '/journal/how-much-of-your-life-do-you-spend-waiting-in-line'
+    | '/journal/how-much-of-your-life-do-you-spend-watching-tv'
     | '/journal/how-much-of-your-life-do-you-spend-working'
     | '/journal/how-much-time-do-parents-spend-with-their-children'
     | '/journal/how-much-time-do-you-have-left-with-your-parents'
@@ -820,6 +844,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-at-red-lights'
     | '/journal/how-much-of-your-life-do-you-spend-commuting'
     | '/journal/how-much-of-your-life-do-you-spend-cooking'
+    | '/journal/how-much-of-your-life-do-you-spend-dreaming'
     | '/journal/how-much-of-your-life-do-you-spend-driving'
     | '/journal/how-much-of-your-life-do-you-spend-eating'
     | '/journal/how-much-of-your-life-do-you-spend-exercising'
@@ -837,6 +862,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-of-your-life-do-you-spend-sitting'
     | '/journal/how-much-of-your-life-do-you-spend-sleeping'
     | '/journal/how-much-of-your-life-do-you-spend-waiting-in-line'
+    | '/journal/how-much-of-your-life-do-you-spend-watching-tv'
     | '/journal/how-much-of-your-life-do-you-spend-working'
     | '/journal/how-much-time-do-parents-spend-with-their-children'
     | '/journal/how-much-time-do-you-have-left-with-your-parents'
@@ -992,6 +1018,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalHowMuchOfYourLifeDoYouSpendCookingRouteImport
       parentRoute: typeof JournalRoute
     }
+    '/journal/how-much-of-your-life-do-you-spend-dreaming': {
+      id: '/journal/how-much-of-your-life-do-you-spend-dreaming'
+      path: '/how-much-of-your-life-do-you-spend-dreaming'
+      fullPath: '/journal/how-much-of-your-life-do-you-spend-dreaming'
+      preLoaderRoute: typeof JournalHowMuchOfYourLifeDoYouSpendDreamingRouteImport
+      parentRoute: typeof JournalRoute
+    }
     '/journal/how-much-of-your-life-do-you-spend-driving': {
       id: '/journal/how-much-of-your-life-do-you-spend-driving'
       path: '/how-much-of-your-life-do-you-spend-driving'
@@ -1109,6 +1142,13 @@ declare module '@tanstack/react-router' {
       path: '/how-much-of-your-life-do-you-spend-waiting-in-line'
       fullPath: '/journal/how-much-of-your-life-do-you-spend-waiting-in-line'
       preLoaderRoute: typeof JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRouteImport
+      parentRoute: typeof JournalRoute
+    }
+    '/journal/how-much-of-your-life-do-you-spend-watching-tv': {
+      id: '/journal/how-much-of-your-life-do-you-spend-watching-tv'
+      path: '/how-much-of-your-life-do-you-spend-watching-tv'
+      fullPath: '/journal/how-much-of-your-life-do-you-spend-watching-tv'
+      preLoaderRoute: typeof JournalHowMuchOfYourLifeDoYouSpendWatchingTvRouteImport
       parentRoute: typeof JournalRoute
     }
     '/journal/how-much-of-your-life-do-you-spend-working': {
@@ -1359,6 +1399,7 @@ interface JournalRouteChildren {
   JournalHowMuchOfYourLifeDoYouSpendAtRedLightsRoute: typeof JournalHowMuchOfYourLifeDoYouSpendAtRedLightsRoute
   JournalHowMuchOfYourLifeDoYouSpendCommutingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendCommutingRoute
   JournalHowMuchOfYourLifeDoYouSpendCookingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendCookingRoute
+  JournalHowMuchOfYourLifeDoYouSpendDreamingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendDreamingRoute
   JournalHowMuchOfYourLifeDoYouSpendDrivingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendDrivingRoute
   JournalHowMuchOfYourLifeDoYouSpendEatingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendEatingRoute
   JournalHowMuchOfYourLifeDoYouSpendExercisingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendExercisingRoute
@@ -1376,6 +1417,7 @@ interface JournalRouteChildren {
   JournalHowMuchOfYourLifeDoYouSpendSittingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendSittingRoute
   JournalHowMuchOfYourLifeDoYouSpendSleepingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendSleepingRoute
   JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute: typeof JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute
+  JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute: typeof JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute
   JournalHowMuchOfYourLifeDoYouSpendWorkingRoute: typeof JournalHowMuchOfYourLifeDoYouSpendWorkingRoute
   JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute: typeof JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute
   JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute: typeof JournalHowMuchTimeDoYouHaveLeftWithYourParentsRoute
@@ -1425,6 +1467,8 @@ const JournalRouteChildren: JournalRouteChildren = {
     JournalHowMuchOfYourLifeDoYouSpendCommutingRoute,
   JournalHowMuchOfYourLifeDoYouSpendCookingRoute:
     JournalHowMuchOfYourLifeDoYouSpendCookingRoute,
+  JournalHowMuchOfYourLifeDoYouSpendDreamingRoute:
+    JournalHowMuchOfYourLifeDoYouSpendDreamingRoute,
   JournalHowMuchOfYourLifeDoYouSpendDrivingRoute:
     JournalHowMuchOfYourLifeDoYouSpendDrivingRoute,
   JournalHowMuchOfYourLifeDoYouSpendEatingRoute:
@@ -1459,6 +1503,8 @@ const JournalRouteChildren: JournalRouteChildren = {
     JournalHowMuchOfYourLifeDoYouSpendSleepingRoute,
   JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute:
     JournalHowMuchOfYourLifeDoYouSpendWaitingInLineRoute,
+  JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute:
+    JournalHowMuchOfYourLifeDoYouSpendWatchingTvRoute,
   JournalHowMuchOfYourLifeDoYouSpendWorkingRoute:
     JournalHowMuchOfYourLifeDoYouSpendWorkingRoute,
   JournalHowMuchTimeDoParentsSpendWithTheirChildrenRoute:

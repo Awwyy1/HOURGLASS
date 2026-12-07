@@ -185,21 +185,21 @@ function Index() {
         </div>
         <div className="divide-y divide-border">
           <div className="pb-8">
-            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">October 30, 2026</p>
-            <Link to="/journal/how-much-of-your-life-do-you-spend-on-public-transport" className="font-serif text-lg italic text-foreground transition hover:text-muted-foreground">
-              How much of your life do you spend on public transport? →
+            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">November 13, 2026</p>
+            <Link to="/journal/how-much-of-your-life-do-you-spend-dreaming" className="font-serif text-lg italic text-foreground transition hover:text-muted-foreground">
+              How much of your life do you spend dreaming? →
             </Link>
           </div>
           <div className="py-8">
-            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">October 23, 2026</p>
-            <Link to="/journal/how-much-time-do-you-spend-at-airports" className="font-serif text-lg italic text-foreground transition hover:text-muted-foreground">
-              How much time do you spend at airports in a lifetime? →
+            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">November 6, 2026</p>
+            <Link to="/journal/how-much-of-your-life-do-you-spend-watching-tv" className="font-serif text-lg italic text-foreground transition hover:text-muted-foreground">
+              How much of your life do you spend watching TV? →
             </Link>
           </div>
           <div className="pt-8">
-            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">October 16, 2026</p>
-            <Link to="/journal/how-much-time-do-you-spend-waiting-at-the-doctor" className="font-serif text-lg italic text-foreground transition hover:text-muted-foreground">
-              How much time do you spend waiting at the doctor? →
+            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">October 30, 2026</p>
+            <Link to="/journal/how-much-of-your-life-do-you-spend-on-public-transport" className="font-serif text-lg italic text-foreground transition hover:text-muted-foreground">
+              How much of your life do you spend on public transport? →
             </Link>
           </div>
         </div>

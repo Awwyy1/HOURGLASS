@@ -21,7 +21,7 @@ const FIGURE: LifeFigureData = {
   day: {
     hours: 4,
     value: "17%",
-    text: "of every day: four hours on the phone, across about 96 unlocks.",
+    text: "of every day: four hours on the phone, across about 96 checks.",
   },
   toYear: {
     op: "× 365",
@@ -45,11 +45,11 @@ const FIGURE: LifeFigureData = {
   why: {
     title: "Why 4 hours",
     max: 8,
-    band: [3.5, 5],
+    band: [3.25, 5],
     marker: 4,
-    ticks: [0, 3.5, 5, 8],
+    ticks: [0, 3.25, 5, 8],
     unit: "h",
-    text: "RescueTime measures ≈3.5 h a day, App Annie ≈5 h. Most people guess about 2 h.",
+    text: "RescueTime measures ≈3.25 h a day, App Annie ≈5 h.",
   },
 };
 
@@ -58,14 +58,14 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on your phone per day?"
-        description="The average is close to four hours a day — most people guess two. Over a lifetime of smartphone use, the total comes to roughly 15 waking years spent looking at a screen."
+        description="The average is close to four hours a day. Over a lifetime of smartphone use, the total comes to roughly 15 waking years spent looking at a screen."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on your phone per day?"
-        description="The average is close to four hours a day — most people guess two. Over a lifetime of smartphone use, the total comes to roughly 15 waking years spent looking at a screen."
+        description="The average is close to four hours a day. Over a lifetime of smartphone use, the total comes to roughly 15 waking years spent looking at a screen."
         datePublished="2026-03-27"
-        dateModified="2026-12-06"
+        dateModified="2026-12-07"
         slug="how-much-time-do-you-spend-on-your-phone"
       />
       <Breadcrumbs
@@ -80,7 +80,7 @@ function Article() {
         <div className="mb-6 flex items-center gap-4 font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
           <time dateTime="2026-03-27">March 27, 2026</time>
           <span>·</span>
-          <span>3 min read</span>
+          <span>5 min read</span>
         </div>
         <h1 className="font-serif text-4xl italic tracking-tight text-foreground md:text-5xl leading-tight">
           How much time do you spend on your phone per day?
@@ -95,7 +95,7 @@ function Article() {
       <LifeFigure data={FIGURE} />
 
       <AnswerBlock>
-        The average person spends close to four hours a day on their phone, while most people guess around two. Across a lifetime of smartphone use the total comes to roughly 15 waking years, which makes it one of the largest single categories of conscious time in a modern life.
+        The average person spends close to four hours a day on their phone. Across a lifetime of smartphone use the total comes to roughly 15 waking years, which makes it one of the largest single categories of conscious time in a modern life.
       </AnswerBlock>
 
       <PeriodTable data={FIGURE} />
@@ -106,20 +106,16 @@ function Article() {
           Research firm App Annie tracked global smartphone usage across millions of devices and
           found that by 2022 the average user was spending close to five hours a day on their
           phone. RescueTime, which pulls data directly from devices with user consent, puts the
-          figure slightly lower at around three and a half hours for its user base, which skews
+          figure lower at around three and a quarter hours for its user base, which skews
           toward people already interested in managing their time. The real population average
           probably sits somewhere between those two numbers, closer to four hours for adults in
           most developed countries.
         </p>
 
         <p>
-          Four hours a day is 1,460 hours a year. That is 60 full days, or about 91 waking days
-          if you subtract sleep. One quarter of every waking year spent holding a rectangle and
-          looking at it. Most people, if asked to estimate their usage before seeing the data,
-          guess somewhere around two hours. The gap between the estimate and the reality is
-          consistent enough across studies that researchers have a name for it: screen time
-          underestimation bias. We are systematically wrong about this particular number,
-          always in the same direction.
+          Four hours a day is 1,460 hours a year, which is 60 full days, or about 91 waking days
+          once sleep is taken out: a quarter of every waking year spent holding a rectangle and
+          looking at it.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -154,18 +150,18 @@ function Article() {
 
         <p>
           The World Health Organization&apos;s 2020 guidelines tell adults to limit time spent
-          being sedentary but give no number, and no US health agency sets one. The two hours a day
-          often quoted online for adults has no health body behind it, and it matches the cap
-          Canada and Australia set for children aged 5 to 17.
+          being sedentary but give no number, and no US federal health agency sets one. None of
+          these guidelines gives adults the two hours a day often quoted online, which matches the
+          cap Canada and Australia set for children aged 5 to 17.
         </p>
 
         <p>
-          The research stops short of a limit as well. A survey of 120,115 English 15-year-olds
-          found wellbeing peaked at about 1 hour 57 minutes of smartphone use on weekdays, the top
-          of a fitted curve rather than a recommended amount. Trials with adults test cutting back
-          instead: in one German experiment, using the phone an hour less a day for a week was
-          followed by fewer symptoms of depression and anxiety, an improvement that held four
-          months later.
+          The research stops short of a limit as well. A 2017 Psychological Science study of
+          120,115 English 15-year-olds found wellbeing peaked at about 1 hour 57 minutes of
+          smartphone use on weekdays, the top of a fitted curve rather than a recommended amount.
+          Trials with adults test cutting back instead: in a German experiment from Ruhr
+          University Bochum, using the phone an hour less a day for a week was followed by fewer
+          symptoms of depression and anxiety, an improvement that held four months later.
         </p>
 
         <p>
@@ -182,9 +178,9 @@ function Article() {
         <p>
           The four hours are not distributed evenly across a single type of activity. They are
           composed of dozens of micro-sessions spread across the day, each one short enough to
-          feel incidental. A 2023 analysis of anonymised usage data found that the average
-          smartphone user unlocks their device 96 times per day, which works out to roughly
-          once every ten minutes during waking hours. Many of those sessions last under a minute.
+          feel incidental. In a 2019 Asurion survey, 1,998 American smartphone users said they
+          checked their phones 96 times a day on average, which works out to roughly once every
+          ten minutes during waking hours. Many of those sessions last under a minute.
           Enough of them extend further that the daily total reaches four hours without any
           single session feeling particularly long.
         </p>
@@ -226,17 +222,17 @@ function Article() {
         </p>
 
         <p className="text-muted-foreground">
-          Fifteen years is a long time to spend on anything. It is worth deciding what it
-          should contain.
+          Four hours a day over 62 years comes to 90,520 hours, or 15.5 waking years, against
+          11.6 for the three hours a day that Canada and Denmark allow every screen combined.
         </p>
       </div>
 
       <FAQSection
         faqs={[
-          { q: "What is the average daily screen time on a phone?", a: "Close to four hours for adults in most Western countries. Teenagers are higher — often five to seven hours. When people estimate their own usage before looking at the data, they usually say around two hours. The gap between estimate and reality is consistent across studies. The discrepancy happens because phone use is spread across many short sessions that are easy to forget individually." },
-          { q: "How many hours a day should you use your phone?", a: "Canada's movement guidelines and the Danish Health Authority both give adults a limit of three hours a day of screens in leisure time, and it covers the television and computer as well as the phone. The World Health Organization and US health agencies give adults no number, and the two hours a day often quoted online matches the cap Canada and Australia set for children aged 5 to 17. The average in this article, about four hours a day, is phone time alone." },
+          { q: "What is the average daily screen time on a phone?", a: "Close to four hours for adults in most Western countries, between the three and a quarter hours RescueTime logs for its users and the close to five that App Annie reported. Phone use is spread across many short sessions that are easy to forget, which is why people's own estimates of it are often far from what their phones record." },
+          { q: "How many hours a day should you use your phone?", a: "Canada's movement guidelines and the Danish Health Authority both give adults a limit of three hours a day of screens in leisure time, and it covers the television and computer as well as the phone. The World Health Organization and US federal health agencies give adults no number, and the two hours a day often quoted online matches the cap Canada and Australia set for children aged 5 to 17. The average in this article, about four hours a day, is phone time alone." },
           { q: "How much screen time is healthy for adults?", a: "Health bodies differ on whether to give a number at all. The World Health Organization's 2020 guidelines tell adults to limit time spent being sedentary without setting a figure, while Canada and Denmark put the ceiling at three hours a day of screens in leisure time, with Denmark adding that less is better. In the Canadian Health Measures Survey for 2022 to 2024, 57% of adults stayed within that ceiling, and the average they reported was 3.6 hours a day on electronic devices in leisure time." },
-          { q: "How do you actually reduce phone screen time?", a: "Structural changes work better than willpower-based ones. Moving specific apps off the home screen, disabling most notifications, and switching the display to greyscale all reduce usage without requiring ongoing decisions. The greyscale change works because a lot of the pull is colour-based — the red notification badge, the bright feed. A grey screen is functionally identical but noticeably less compelling." }
+          { q: "How do you actually reduce phone screen time?", a: "Structural changes work better than willpower-based ones. Moving specific apps off the home screen, disabling most notifications, and switching the display to greyscale all reduce usage without requiring ongoing decisions. The greyscale change works because a lot of the pull is colour-based: the red notification badge, the bright feed. A grey screen is functionally identical but noticeably less compelling." }
         ]}
       />
 

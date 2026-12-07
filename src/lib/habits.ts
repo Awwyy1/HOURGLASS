@@ -69,6 +69,12 @@ const META: Record<string, Meta> = {
     card: "Netflix",
     group: "Screens",
   },
+  "how-much-of-your-life-do-you-spend-watching-tv": {
+    id: "tv",
+    label: "Watching TV",
+    card: "TV time",
+    group: "Screens",
+  },
   "how-much-of-your-life-do-you-spend-on-facebook": {
     id: "facebook",
     label: "Facebook",

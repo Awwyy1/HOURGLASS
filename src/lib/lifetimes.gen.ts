@@ -78,6 +78,15 @@ export const LIFETIMES: Lifetime[] = [
     "share": 14.1
   },
   {
+    "slug": "how-much-of-your-life-do-you-spend-watching-tv",
+    "title": "How many years of your life do you spend watching TV?",
+    "hoursPerDay": 2.6,
+    "years": 10.4,
+    "span": 64,
+    "sleep": false,
+    "share": 13.2
+  },
+  {
     "slug": "how-much-time-do-you-spend-on-household-chores",
     "title": "How much time do you spend on household chores?",
     "hoursPerDay": 2,
