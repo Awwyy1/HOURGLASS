@@ -29,6 +29,24 @@ type Article = {
 
 const articles: Article[] = [
   {
+    slug: "how-much-of-your-life-do-you-spend-dreaming",
+    topic: "Home & body",
+    title: "How much of your life do you spend dreaming?",
+    date: "2026-11-13",
+    readingTime: "5 min",
+    excerpt:
+      "REM sleep, where most dreams happen, takes 20 to 25 percent of sleep: about an hour and 40 minutes a night, or 5.6 years of a 79-year life. The popular six years is two hours a night over 73 years, and the REM total leaves out the dreaming that laboratory studies also find outside REM.",
+  },
+  {
+    slug: "how-much-of-your-life-do-you-spend-watching-tv",
+    topic: "Screens",
+    title: "How much of your life do you spend watching TV?",
+    date: "2026-11-06",
+    readingTime: "5 min",
+    excerpt:
+      "The Bureau of Labor Statistics puts television at 2.6 hours a day for Americans 15 and over in 2025, half of all their leisure time, with streaming already inside the count. From 15 to 79 that is 60,736 hours, or 10.4 waking years, about seven years if counted around the clock.",
+  },
+  {
     slug: "how-much-of-your-life-do-you-spend-on-public-transport",
     topic: "Getting around",
     title: "How much of your life do you spend on public transport?",
@@ -393,9 +411,9 @@ const articles: Article[] = [
     topic: "Screens",
     title: "How much of your life do you spend playing video games?",
     date: "2026-06-03",
-    readingTime: "3 min",
+    readingTime: "5 min",
     excerpt:
-      "Newzoo counts over three billion active gamers and puts the average player at 7 to 8 hours a week. At seven hours a week over a 40-year gaming life that is 14,560 hours, or two and a half waking years, while the top tenth of players reach nearly nine.",
+      "Newzoo counts over three billion active gamers, and Limelight Networks' 2021 survey put adult players at 8 hours 27 minutes a week, 7.7 in the US. At seven hours a week over a 40-year gaming life that is 14,600 hours, or two and a half waking years, and at 25 hours a week nearly nine.",
   },
   {
     slug: "how-much-time-do-you-spend-on-linkedin",
@@ -510,9 +528,9 @@ const articles: Article[] = [
     topic: "Screens",
     title: "How much time do you spend on your phone per day?",
     date: "2026-03-27",
-    readingTime: "3 min",
+    readingTime: "5 min",
     excerpt:
-      "RescueTime measures about three and a half hours a day on a phone and App Annie close to five, while most people guess around two. At four hours a day over 62 years of smartphone use, that comes to roughly 15 waking years spent looking at a screen.",
+      "RescueTime logs about three and a quarter hours a day on a phone and App Annie close to five. At four hours a day over 62 years of smartphone use that comes to roughly 15 waking years, while Canada and Denmark set adults a ceiling of three hours for every screen combined.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-sleeping",

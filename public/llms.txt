@@ -18,12 +18,14 @@ the text rather than footnoted.
 - [Home](https://www.justhourglass.me/): a life in weeks from a birth year, followed by the single-habit calculator.
 - [Habit calculator](https://www.justhourglass.me/calculator): pick one of the journal's habits, set your own daily time and get the lifetime total in waking years, as a card to share.
 - [Life in weeks](https://www.justhourglass.me/weeks): a whole life as a grid of 52-week rows, shaded by the habits that will take the weeks ahead.
-- [Journal](https://www.justhourglass.me/journal): all 57 articles.
+- [Journal](https://www.justhourglass.me/journal): all 59 articles.
 - [Philosophy](https://www.justhourglass.me/philosophy): on the arithmetic of attention.
 - [About](https://www.justhourglass.me/about): what the site is and why it exists.
 
 ## Journal
 
+- [How much of your life do you spend dreaming?](https://www.justhourglass.me/journal/how-much-of-your-life-do-you-spend-dreaming): about 1 hour 40 minutes of REM sleep a night, 616 hours a year and 5.6 years of a 79-year life (4.6 to 6.6), against the popular six years; published 2026-11-13.
+- [How much of your life do you spend watching TV?](https://www.justhourglass.me/journal/how-much-of-your-life-do-you-spend-watching-tv): the 2025 US average of 2.6 hours of TV a day for ages 15 and over (BLS), streaming included, 949 hours a year and 10.4 waking years from 15 to 79; published 2026-11-06.
 - [How much of your life do you spend on public transport?](https://www.justhourglass.me/journal/how-much-of-your-life-do-you-spend-on-public-transport): a US transit commuter's close to 50 minutes each way, 16,000 hours and 2.7 waking years over a 40-year career, about a quarter of it waiting; published 2026-10-30.
 - [How much time do you spend at airports in a lifetime?](https://www.justhourglass.me/journal/how-much-time-do-you-spend-at-airports): about 10 hours a year for the average American adult, 600 hours or 38 waking days over 60 adult years, with a calculator; published 2026-10-23.
 - [How much time do you spend waiting at the doctor?](https://www.justhourglass.me/journal/how-much-time-do-you-spend-waiting-at-the-doctor): about 20 minutes a visit, 87 hours or five waking days over a 79-year life, inside two-hour visits; with a calculator; published 2026-10-16.

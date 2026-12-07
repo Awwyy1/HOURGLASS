@@ -24,6 +24,10 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "value": "≈2.5",
     "unit": "waking years"
   },
+  "how-much-of-your-life-do-you-spend-dreaming": {
+    "value": "≈5.6",
+    "unit": "years in REM sleep"
+  },
   "how-much-of-your-life-do-you-spend-driving": {
     "value": "≈3",
     "unit": "waking years"
@@ -91,6 +95,10 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
   "how-much-of-your-life-do-you-spend-waiting-in-line": {
     "value": "251",
     "unit": "waking days"
+  },
+  "how-much-of-your-life-do-you-spend-watching-tv": {
+    "value": "10.4",
+    "unit": "waking years"
   },
   "how-much-of-your-life-do-you-spend-working": {
     "value": "≈17",
