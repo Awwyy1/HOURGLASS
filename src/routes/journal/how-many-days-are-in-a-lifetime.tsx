@@ -74,6 +74,7 @@ function Article() {
         title="How many days are in a lifetime?"
         description="A 79-year life holds about 28,900 days. Around 9,600 of them go to sleep, the halfway mark comes at 39 and a half, and about 4,100 are Saturdays."
         datePublished="2026-07-10"
+        dateModified="2026-12-29"
         slug="how-many-days-are-in-a-lifetime"
       />
       <Breadcrumbs
@@ -130,7 +131,13 @@ function Article() {
 
         <p>
           A third of every day belongs to sleep, which removes the equivalent
-          of about 9,600 full days from the total. What remains is roughly
+          of about 9,600 full days from the total, some 2,000 of them in{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-dreaming"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            the stage where most dreams happen
+          </Link>. What remains is roughly
           19,300 days of waking time, and that figure still includes childhood,
           school, work, chores, and everything else this journal has been
           adding up one habit at a time. A full-time career consumes the

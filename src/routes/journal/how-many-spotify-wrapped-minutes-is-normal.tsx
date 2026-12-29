@@ -32,8 +32,9 @@ const BENCHMARKS = [
 ];
 
 /**
- * Spotify's 25 hours a month as a daily habit, for the period table (and the
- * journal's summary page). 25 h × 12 / 365 = 0.82 h, about 49 minutes a day.
+ * Spotify's 25 hours a month as a daily habit, for the period table. The
+ * ranking and the calculator read the same habit from the year-round Spotify
+ * article instead. 25 h × 12 / 365 = 0.82 h, about 49 minutes a day.
  * The 25 h is the 2018 prospectus figure (Q4 2017), and dividing the 2025
  * 20-F total gives the same: 211 billion hours ÷ 12 ÷ about 700 to 710 million
  * average MAU is 24.8 to 25.1 h a month.
@@ -319,9 +320,15 @@ function Article() {
           4. For Wrapped 2026 it gave the cut-off as November 15, which keeps the window at about
           320 days. The count takes in music, podcasts and audiobooks at the time actually spent, so
           an episode played at double speed adds only the minutes that passed. At 49 minutes a day
-          across 320 days, the average listener ends up near 15,800 minutes, or about 263 hours. A
-          full calendar year at the same pace is 18,000 minutes, and 60 adult years of it comes to
-          about 18,000 hours, roughly 3.1 waking years.
+          across 320 days, the average listener ends up near 15,800 minutes, or about 263 hours.{" "}
+          <Link
+            to="/journal/how-much-time-does-the-average-person-spend-on-spotify"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            A full calendar year at the same pace
+          </Link>{" "}
+          is 18,000 minutes, and 60 adult years of it comes to about 18,000 hours, roughly 3.1
+          waking years.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">

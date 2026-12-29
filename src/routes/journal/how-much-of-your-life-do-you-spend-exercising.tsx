@@ -57,13 +57,14 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend exercising?"
-        description="The Bureau of Labor Statistics found Americans average 17 minutes of intentional exercise per day. Over a lifetime that is just over a year of waking time — and only 23 percent of adults meet the minimum health guidelines."
+        description="Americans average 17 minutes of exercise a day: 103 hours a year and just over one waking year in 60. Only 23 percent meet the health guidelines. See yours."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend exercising?"
-        description="The Bureau of Labor Statistics found Americans average 17 minutes of intentional exercise per day. Over a lifetime that is just over a year of waking time — and only 23 percent of adults meet the minimum health guidelines."
+        description="Americans average 17 minutes of exercise a day: 103 hours a year and just over one waking year in 60. Only 23 percent meet the health guidelines. See yours."
         datePublished="2026-06-27"
+        dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-exercising"
       />
       <Breadcrumbs
@@ -85,7 +86,7 @@ function Article() {
         </h1>
         <p className="mt-6 font-serif text-[17px] leading-relaxed text-muted-foreground">
           Exercise is the category where the gap between what people do and what they
-          intend to do is largest — and where the lifetime total, when you actually run it,
+          intend to do is largest, and where the lifetime total, when you actually run it,
           tends to produce the most uncomfortable reaction.
         </p>
       </header>
@@ -99,8 +100,8 @@ function Article() {
         <p>
           The Bureau of Labor Statistics American Time Use Survey found that Americans
           spend an average of 17 minutes per day on sports, exercise, and recreational
-          physical activity. That figure includes everyone — people who work out six days
-          a week and people who have not deliberately exercised in years — which means the
+          physical activity. That figure includes everyone, from people who work out six days
+          a week to people who have not deliberately exercised in years, which means the
           average is being pulled upward by a minority of consistent exercisers while
           reflecting something closer to zero for a large share of the adult population.
           The CDC's physical activity data confirms the distribution: only about 23 percent
@@ -114,8 +115,13 @@ function Article() {
           6,205 hours, or roughly 388 waking days. Just over a year of conscious time
           devoted to deliberate physical activity across an entire life. For context,
           that is less than the lifetime total for Netflix, less than the career total
-          for email, and roughly comparable to the time spent waiting in lines and
-          waiting rooms. The activity that has the clearest documented impact on
+          for email, and roughly comparable to the time spent waiting in lines and{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-waiting-at-the-doctor"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            waiting rooms
+          </Link>. The activity that has the clearest documented impact on
           longevity and quality of life gets about as much lifetime attention as
           enforced inactivity.
         </p>
@@ -127,7 +133,7 @@ function Article() {
         <p>
           The WHO recommends 150 to 300 minutes of moderate aerobic activity per week
           for adults, plus muscle-strengthening activity on two or more days. At the
-          lower end — 150 minutes per week, roughly 21 minutes per day — the annual
+          lower end, 150 minutes per week or roughly 21 minutes per day, the annual
           total is about 130 hours. Over 40 years of adult life that comes to 5,200
           hours, or about 325 waking days. Meeting the minimum health guidelines
           produces a lifetime exercise total of less than a year. At 300 minutes per
@@ -137,8 +143,8 @@ function Article() {
 
         <p>
           For people who exercise at the level that appears in longitudinal health
-          studies as producing the strongest outcomes — roughly 45 minutes a day,
-          five days a week — the annual total is around 195 hours. Over 40 years that
+          studies as producing the strongest outcomes, roughly 45 minutes a day,
+          five days a week, the annual total is around 195 hours. Over 40 years that
           is 7,800 hours, or just under 488 waking days. One and a third waking years.
           That is the amount of time associated with significantly reduced risk of
           cardiovascular disease, type 2 diabetes, depression, and all-cause mortality.
@@ -153,22 +159,26 @@ function Article() {
 
         <p>
           The standard explanation for not exercising is time: there is not enough of it.
-          The time-use data complicates that explanation. The same surveys that find 17
-          minutes of daily exercise also find Americans averaging close to four hours of
-          daily television and around four hours of daily smartphone use. The hours exist.
-          They are already allocated to something else. The honest version of the constraint
-          is not that there is no time, but that the time required for exercise sits in
-          direct competition with the most effective leisure delivery mechanisms ever
-          built — devices and platforms specifically designed to win that competition.
+          The time-use data complicates that explanation. The same survey that finds 17
+          minutes of daily exercise also finds Americans averaging{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-watching-tv"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            2.6 hours of television a day
+          </Link>
+          , and phone use is put at around four hours. The hours exist, and they are already
+          allocated to something else. The honest version of the constraint is not that there is
+          no time, but that the time required for exercise sits in direct competition with the
+          most effective leisure delivery mechanisms ever built, devices and platforms
+          specifically designed to win that competition.
         </p>
 
         <p className="text-muted-foreground">
-          A year of waking time is what the average adds up to. One and a third years is
-          what you get if you meet the recommended guidelines consistently. The difference
-          between those two numbers — a few months of additional effort spread across a
-          lifetime — is the gap between what most people intend to do and what most people
-          actually do. It is also, by most available evidence, one of the more consequential
-          gaps in how a life gets spent.
+          A year of waking time is what the average adds up to over 60 years, and one and a
+          third is what 45 minutes a day, five days a week, adds up to over 40. The few months
+          between those two numbers separate what most people do from what the studies
+          associate with the strongest outcomes.
         </p>
       </div>
 
@@ -176,11 +186,11 @@ function Article() {
         faqs={[
           {
             q: "How much time does the average person spend exercising per day?",
-            a: "About 17 minutes per day according to the Bureau of Labor Statistics American Time Use Survey. That average includes everyone, and is pulled up by a minority of regular exercisers — the CDC finds that only 23 percent of American adults meet the federal guidelines for aerobic and muscle-strengthening activity. For people who exercise consistently at a level that appears in health research as producing meaningful outcomes, the typical figure is closer to 30 to 45 minutes per day on four to five days per week."
+            a: "About 17 minutes per day according to the Bureau of Labor Statistics American Time Use Survey. That average includes everyone, and is pulled up by a minority of regular exercisers; the CDC finds that only 23 percent of American adults meet the federal guidelines for aerobic and muscle-strengthening activity. For people who exercise consistently at a level that appears in health research as producing meaningful outcomes, the typical figure is closer to 30 to 45 minutes per day on four to five days per week."
           },
           {
             q: "How many hours of exercise does the average person get in a lifetime?",
-            a: "Based on the 17-minute daily average across a 60-year adult life, the total is around 6,200 hours, or just over a year of waking time. For someone who meets the WHO's minimum recommendation of 150 minutes per week consistently across 40 adult years, the lifetime total comes to about 5,200 hours — slightly less, because the recommendations are calibrated to five days per week rather than daily. For someone exercising at the level associated with the strongest health outcomes in longitudinal studies, roughly 45 minutes five days a week, the 40-year total reaches about 7,800 hours."
+            a: "Based on the 17-minute daily average across a 60-year adult life, the total is around 6,200 hours, or just over a year of waking time. For someone who meets the WHO's minimum recommendation of 150 minutes per week consistently across 40 adult years, the lifetime total comes to about 5,200 hours, slightly less because the recommendations are calibrated to five days per week rather than daily. For someone exercising at the level associated with the strongest health outcomes in longitudinal studies, roughly 45 minutes five days a week, the 40-year total reaches about 7,800 hours."
           },
         ]}
       />

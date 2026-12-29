@@ -64,6 +64,7 @@ function Article() {
         title="How much time do you spend on your phone in bed?"
         description="Most adults spend between thirty and sixty minutes on a phone after getting into bed. Over a lifetime that is nearly three waking years, and it is the only category in this journal that charges you twice for the same hour."
         datePublished="2026-08-20"
+        dateModified="2026-12-29"
         slug="how-much-time-do-you-spend-on-your-phone-in-bed"
       />
       <Breadcrumbs
@@ -141,7 +142,15 @@ function Article() {
             the one category
           </Link>{" "}
           that cannot be made up elsewhere. You can cook less, drive less, or
-          skip a chore. Sleep debt compounds instead of clearing.
+          skip a chore. Sleep debt compounds instead of clearing. With the alarm
+          already set, the part that goes missing is the end of the night, where{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-dreaming"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            REM sleep, the stage of most dreams
+          </Link>,
+          comes in its longest stretches.
         </p>
 
         <p>

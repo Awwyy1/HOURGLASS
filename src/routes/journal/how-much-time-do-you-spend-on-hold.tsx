@@ -151,10 +151,17 @@ function Article() {
 
         <p>
           This journal puts the total time Americans spend in passive waiting at about 37 minutes a
-          day, counting lines, waiting rooms, traffic lights and hold queues together, which comes
-          to just over two waking years across an adult life. Hold time is one of the smaller pieces
-          of that, well behind the roughly 137 waking days a driver spends at red lights, and it is
-          the only one that arrives with its own soundtrack.
+          day, counting lines,{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-waiting-at-the-doctor"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            waiting rooms
+          </Link>
+          , traffic lights and hold queues together, which comes to just over two waking years
+          across an adult life. Hold time is one of the smaller pieces of that, well behind the
+          roughly 137 waking days a driver spends at red lights, and it is the only one that arrives
+          with its own soundtrack.
         </p>
 
         <p className="text-muted-foreground">

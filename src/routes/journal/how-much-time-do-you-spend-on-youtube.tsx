@@ -64,6 +64,7 @@ function Article() {
         title="How much time do you spend on YouTube?"
         description="Regular users spend around 45 minutes a day on YouTube. Over 40 years that becomes two waking years. The recommendation algorithm drives 70 percent of total watch time."
         datePublished="2026-03-13"
+        dateModified="2026-12-29"
         slug="how-much-time-do-you-spend-on-youtube"
       />
       <Breadcrumbs
@@ -112,7 +113,15 @@ function Article() {
           hours. In waking years, roughly two years of conscious life spent watching videos.
           That figure puts YouTube ahead of TikTok in lifetime totals for most users, despite
           TikTok's higher daily average, because YouTube has been in most people's lives for
-          considerably longer.
+          considerably longer. Part of it now happens on the living-room set, where Nielsen gave
+          YouTube 15.8 percent of all viewing in August 2026, about twice the share of Netflix,
+          inside the 2.6 hours a day Americans spend{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-watching-tv"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            watching TV
+          </Link>.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">

@@ -64,7 +64,7 @@ function Article() {
         title="How much of your life do you spend working?"
         description="About a fifth of your waking life: 100,000 hours over a 43-year career, commuting included, or 40% of your waking hours during it. Work out your own total."
         datePublished="2026-04-16"
-        dateModified="2026-11-20"
+        dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-working"
       />
       <Breadcrumbs
@@ -133,11 +133,18 @@ function Article() {
 
         <p>
           What makes the number feel different when you actually look at it is the comparison. Most
-          people spend more time at work than they spend sleeping, more than they spend with their
-          children during the years their children are at home, and more than they will ever spend
-          on the hobbies and relationships they describe as the important parts of their life. Work
-          is not a part of life that runs alongside the real thing. For most people, it is the
-          largest single category of how their life was actually spent.
+          people spend more time at work than they spend with their children during the years their
+          children are at home, and more than they will ever spend on the hobbies and relationships
+          they describe as the important parts of their life. Work is not a part of life that runs
+          alongside the real thing. In this journal&apos;s{" "}
+          <Link
+            to="/journal/what-percentage-of-your-life-do-you-spend-on-everything"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            ranking of everything a life is spent on
+          </Link>, it
+          takes more than a fifth of all waking time, and only the hours at a computer, many of
+          them work themselves, take more.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">

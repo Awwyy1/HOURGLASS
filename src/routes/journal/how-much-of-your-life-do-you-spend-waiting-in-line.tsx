@@ -168,7 +168,13 @@ function Article() {
           three, so two times in three some other line will move faster. Larson&apos;s 1987 paper
           on social justice in queues argued that people care about the order in which they are
           served as well as how long they wait. A single serpentine line feeding several counters,
-          as at banks and airport security, guarantees that order.
+          as at banks and{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-at-airports"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            airport security
+          </Link>, guarantees that order.
         </p>
 
         <p className="text-muted-foreground">

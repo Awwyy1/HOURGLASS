@@ -303,10 +303,10 @@ const META: Record<string, Meta> = {
     card: "music",
     group: "People and culture",
   },
-  "how-many-spotify-wrapped-minutes-is-normal": {
+  "how-much-time-does-the-average-person-spend-on-spotify": {
     id: "spotify",
     label: "Spotify",
-    card: "streaming",
+    card: "Spotify",
     group: "People and culture",
   },
   "how-much-time-do-you-spend-listening-to-podcasts": {

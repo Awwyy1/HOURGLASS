@@ -29,6 +29,15 @@ type Article = {
 
 const articles: Article[] = [
   {
+    slug: "how-much-time-does-the-average-person-spend-on-spotify",
+    topic: "People & culture",
+    title: "How much time does the average person spend on Spotify?",
+    date: "2026-11-20",
+    readingTime: "5 min",
+    excerpt:
+      "Spotify's filings count 211 billion hours streamed in 2025 and about 700 million monthly users, which is 300 hours each: 346 minutes a week, or 49 a day. The same division gives almost the same answer for every year since 2019, while the two hours a day quoted to advertisers comes from a survey.",
+  },
+  {
     slug: "how-much-of-your-life-do-you-spend-dreaming",
     topic: "Home & body",
     title: "How much of your life do you spend dreaming?",

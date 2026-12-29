@@ -55,6 +55,7 @@ function Article() {
         title="How much of your life do you spend in the shower?"
         description="The average shower lasts about eight minutes: 49 hours a year and roughly seven waking months over a lifetime. Set your own shower length and see yours."
         datePublished="2026-07-27"
+        dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-in-the-shower"
       />
       <Breadcrumbs
@@ -101,7 +102,14 @@ function Article() {
         <p>
           At eight minutes a day across 70 years of a showering life, the total
           comes to roughly 3,400 hours. In waking time that is about 210 days, or
-          close to seven months spent standing under running water. It is one of
+          close to seven months spent standing under running water, and about three
+          quarters of the 285 waking days that go to{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-on-the-toilet"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            the toilet
+          </Link>. It is one of
           the smaller totals in this series, which is worth stating plainly, but
           seven months is still seven months, and it is time almost nobody has
           ever counted. The water figure lands harder than the time. At a standard

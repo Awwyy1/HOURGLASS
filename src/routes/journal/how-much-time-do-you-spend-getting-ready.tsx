@@ -64,7 +64,7 @@ function Article() {
         title="How much time do you spend getting ready in the morning?"
         description="About 45 minutes a day, says the Bureau of Labor Statistics: 274 hours a year and nearly four waking years over a lifetime. Work out your own total."
         datePublished="2026-07-03"
-        dateModified="2026-11-20"
+        dateModified="2026-12-29"
         slug="how-much-time-do-you-spend-getting-ready"
       />
       <Breadcrumbs
@@ -108,13 +108,21 @@ function Article() {
         </p>
 
         <p>
-          At 45 minutes per day across 79 years of life — grooming starts young and
-          continues to the end — the lifetime total is around 21,655 hours, or roughly
+          At 45 minutes per day across 79 years of life, since grooming starts young and
+          continues to the end, the lifetime total is around 21,655 hours, or roughly
           1,353 waking days. That is close to three and three-quarter waking years spent
           showering, dressing, brushing hair, applying skincare, and generally preparing
           the body to be seen in public. It is a larger number than the lifetime total
-          for most individual social media platforms, and larger than the total most
-          people spend on deliberate exercise.
+          for most individual social media platforms, larger than the total most
+          people spend on deliberate exercise, and nearly five times the 285 waking
+          days that go to{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-on-the-toilet"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            the toilet
+          </Link>
+          .
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -123,7 +131,7 @@ function Article() {
 
         <p>
           The 45-minute average conceals a wide range depending on routine complexity.
-          A basic routine — shower, brush teeth, get dressed — can run under 20 minutes.
+          A basic routine of a shower, brushed teeth and getting dressed can run under 20 minutes.
           Add hair styling with tools, a multi-step skincare routine, and makeup, and the
           daily total can reach 60 to 90 minutes without anything about it feeling excessive
           or unusual. Market research on the beauty and personal care industry has tracked
@@ -135,9 +143,9 @@ function Article() {
 
         <p>
           At 90 minutes per day instead of 45, the lifetime total roughly doubles to
-          around 43,300 hours, or about seven and a half waking years. That range —
-          somewhere between three and a half and seven and a half years, depending on
-          routine complexity — represents one of the widest swings of any category in
+          around 43,300 hours, or about seven and a half waking years. That range,
+          somewhere between three and a half and seven and a half years depending on
+          routine complexity, represents one of the widest swings of any category in
           this project for what looks, from the outside, like a fairly uniform daily
           activity.
         </p>

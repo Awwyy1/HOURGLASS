@@ -224,6 +224,10 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "value": "≈7.5",
     "unit": "waking years"
   },
+  "how-much-time-does-the-average-person-spend-on-spotify": {
+    "value": "≈300",
+    "unit": "hours a year"
+  },
   "how-much-time-does-the-average-person-spend-watching-netflix": {
     "value": "≈7.5",
     "unit": "waking years"
