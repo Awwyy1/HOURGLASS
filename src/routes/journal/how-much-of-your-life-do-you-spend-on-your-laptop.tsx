@@ -64,7 +64,7 @@ function Article() {
         title="How much of your life do you spend on your laptop?"
         description="Knowledge workers spend over six hours a day at a computer, plus personal use. At eight hours a day over a 40-year career that is 20 waking years. See yours."
         datePublished="2026-06-23"
-        dateModified="2026-11-20"
+        dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-on-your-laptop"
       />
       <Breadcrumbs
@@ -113,8 +113,14 @@ function Article() {
         <p>
           At six hours per day across a 40-year career, the work-hours total alone is
           87,600 hours, or 15 waking years in front of a screen. Add personal
-          laptop use outside of working hours at two hours per day across the same period
-          and the combined total approaches 117,000 hours, or about 20 waking years.
+          laptop use outside of working hours,{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-shopping-online"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            online shopping
+          </Link>{" "}
+          included, at two hours per day across the same period and the combined total approaches 117,000 hours, or about 20 waking years.
           For someone who starts a desk job at 22 and retires at 65, the laptop is not
           a tool they use during their life. It is, in terms of raw hours, the primary
           location where their adult life happens.
@@ -126,7 +132,7 @@ function Article() {
 
         <p>
           Phone screen time and laptop screen time are often discussed as though they
-          belong to the same category, and in some respects they do — both involve
+          belong to the same category, and in some respects they do: both involve
           looking at a screen, both involve digital content, both accumulate to large
           lifetime totals. But the nature of the attention is different. Phone use is
           characterised by frequent short sessions: the average person picks up their
@@ -141,7 +147,7 @@ function Article() {
           The problem is that six-plus hours of sustained screen time also contains
           a large volume of low-value activity that is hard to separate from the
           productive portion. Switching between tabs, checking messages, reading content
-          that arrived via notification — these fill the gaps between genuine work in
+          that arrived via notification: these fill the gaps between genuine work in
           ways that are difficult to observe from the inside. Rescue Time's data found
           that the average worker switches between applications or websites about 566
           times per day. At that rate of interruption, the laptop's function as a
@@ -156,8 +162,8 @@ function Article() {
         <p>
           Phones have Screen Time on iOS and Digital Wellbeing on Android. Laptops have
           nothing comparable built in by default. The result is that the largest screen
-          in most adults' lives — the one associated with both their most productive and
-          their most distracted hours — is also the least observed. People who are
+          in most adults' lives, the one associated with both their most productive and
+          their most distracted hours, is also the least observed. People who are
           genuinely surprised by their phone screen time data have no equivalent moment
           of reckoning for the laptop, even though the hours there often run higher.
         </p>
@@ -166,8 +172,8 @@ function Article() {
           Twenty waking years is a number that becomes easier to understand when you
           think of it the other way: if you are 30 now and you follow average patterns,
           you have roughly 16 of those years still ahead of you. What happens inside
-          them — how much of it is work you find meaningful, how much is friction, how
-          much is distraction you would not choose if you could see it clearly — is
+          them (how much of it is work you find meaningful, how much is friction, how
+          much is distraction you would not choose if you could see it clearly) is
           a question the laptop itself will never raise on your behalf.
         </p>
       </div>
@@ -176,7 +182,7 @@ function Article() {
         faqs={[
           {
             q: "How many hours a day does the average person spend on their laptop?",
-            a: "Around five to six hours when combining work and personal use, based on Nielsen audience data and time-tracking software analysis from Rescue Time. For office workers and knowledge workers whose jobs are primarily computer-based, the figure is often higher — Rescue Time's data on its own users found an average of six hours and 27 minutes of computer screen time per day. Personal laptop use outside working hours adds another one to two hours on top of that for many people."
+            a: "Around five to six hours when combining work and personal use, based on Nielsen audience data and time-tracking software analysis from Rescue Time. For office workers and knowledge workers whose jobs are primarily computer-based, the figure is often higher; Rescue Time's data on its own users found an average of six hours and 27 minutes of computer screen time per day. Personal laptop use outside working hours adds another one to two hours on top of that for many people."
           },
           {
             q: "How much of a knowledge worker's computer time is actually productive?",

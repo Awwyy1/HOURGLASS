@@ -48,13 +48,14 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time does the average person spend watching Netflix?"
-        description="Netflix subscribers watch an average of two hours a day — 45 waking days per year. Over a lifetime it becomes more than seven years spent on a single streaming platform."
+        description="Netflix subscribers watch an average of two hours a day, or 45 waking days a year. Over a lifetime that is more than seven years on one streaming platform."
         ogType="article"
       />
       <ArticleSchema
         title="How much time does the average person spend watching Netflix?"
-        description="Netflix subscribers watch an average of two hours a day — 45 waking days per year. Over a lifetime it becomes more than seven years spent on a single streaming platform."
+        description="Netflix subscribers watch an average of two hours a day, or 45 waking days a year. Over a lifetime that is more than seven years on one streaming platform."
         datePublished="2026-04-10"
+        dateModified="2026-12-29"
         slug="how-much-time-does-the-average-person-spend-watching-netflix"
       />
       <Breadcrumbs
@@ -113,9 +114,15 @@ function Article() {
           Netflix launched its streaming service in 2007. Someone who was 20 that year and watches
           two hours a day for the rest of their life until 80 will spend 43,800 hours on the
           platform. In waking years, that is just over 7 and a half years of conscious life spent
-          watching Netflix alone, not counting YouTube, Disney Plus, HBO, or anything else. The
-          broader category of television and streaming, if you add those in, easily doubles or
-          triples the figure.
+          watching Netflix alone, not counting YouTube, Disney Plus, HBO, or anything else.
+          Across everyone in the US aged 15 and over, including people who watch nothing,{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-watching-tv"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            all television and streaming together
+          </Link>{" "}
+          averages 2.6 hours a day, or 10.4 waking years between 15 and 79.
         </p>
 
         <p>
@@ -158,7 +165,7 @@ function Article() {
       <FAQSection
         faqs={[
           { q: "How many hours does the average Netflix subscriber watch per day?", a: "About two hours, based on Netflix's own reported engagement data. That is higher than most subscribers estimate for themselves. The autoplay feature, which starts the next episode after a short countdown, reduces the decision friction that would otherwise end a session. Stopping requires action; continuing is the default." },
-          { q: "How does Netflix compare to YouTube on time spent?", a: "They are close, with Netflix slightly ahead for active subscribers on daily minutes. The difference is that Netflix is subscription-based and primarily evening viewing, while YouTube reaches more people and is more distributed through the day. Over a full year, a two-hour-per-day Netflix subscriber watches about 730 hours — roughly 30 full days of continuous viewing." }
+          { q: "How does Netflix compare to YouTube on time spent?", a: "They are close, with Netflix slightly ahead for active subscribers on daily minutes. The difference is that Netflix is subscription-based and primarily evening viewing, while YouTube reaches more people and is more distributed through the day. Over a full year, a two-hour-per-day Netflix subscriber watches about 730 hours, roughly 30 full days of continuous viewing." }
         ]}
       />
 

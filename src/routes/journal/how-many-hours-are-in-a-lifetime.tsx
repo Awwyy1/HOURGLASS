@@ -87,7 +87,7 @@ function Article() {
         title="How many hours are in a lifetime?"
         description="A 79-year life holds 692,040 hours: about 461,000 awake and 150,000 to 175,000 genuinely free. Enter your birth year to see how many you have left."
         datePublished="2026-06-10"
-        dateModified="2026-11-27"
+        dateModified="2026-12-29"
         slug="how-many-hours-are-in-a-lifetime"
       />
       <Breadcrumbs
@@ -125,7 +125,7 @@ function Article() {
           The arithmetic starts with life expectancy. In the United States, average
           life expectancy sits at around 79 years. Multiply that by 365 days and
           24 hours and the gross total is 692,040 hours. That is the number that
-          appears on the top line — the full allocation a statistically average
+          appears on the top line, the full allocation a statistically average
           American life contains. Most people, when they first encounter it, find it
           larger than they imagined. It becomes smaller very quickly once you start
           subtracting.
@@ -149,8 +149,8 @@ function Article() {
           before you make a single active decision. Childhood and adolescence, roughly
           the first 18 years of life, account for about 105,000 waking hours. During
           that period, most of your time is structured by school, family, and circumstances
-          you did not choose. That leaves around 356,000 waking hours of adult life —
-          from 18 to 79 — during which you have something closer to genuine agency over
+          you did not choose. That leaves around 356,000 waking hours of adult life,
+          from 18 to 79, during which you have something closer to genuine agency over
           where the time goes.
         </p>
 
@@ -167,10 +167,23 @@ function Article() {
           Essential maintenance fills most of what is left. Cooking, eating, cleaning,
           errands, and the general administration of a household consume somewhere
           between one and two hours per day across a lifetime. At 90 minutes per day
-          for 61 adult years, the total is around 33,000 hours. Add personal hygiene,
-          medical appointments, and the ambient friction of daily life and you are
-          looking at another 10,000 to 15,000 hours. These are not wasted hours exactly
-          — they are the cost of being a functioning person — but they are not discretionary.
+          for 61 adult years, the total is around 33,000 hours. Add personal hygiene,{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-waiting-at-the-doctor"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            medical appointments
+          </Link>, and the ambient friction of daily life and you are
+          looking at another 10,000 to 15,000 hours. These are not wasted hours exactly,
+          since they are the cost of being a functioning person, but they are not discretionary.
+          This journal&apos;s{" "}
+          <Link
+            to="/journal/what-percentage-of-your-life-do-you-spend-on-everything"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            ranking of everything a life is spent on
+          </Link>{" "}
+          puts each of them side by side.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -189,9 +202,22 @@ function Article() {
 
         <p>
           The reason this number matters is that most people spend it without tracking
-          it. Screen time alone — phones, televisions, computers used for entertainment
-          — now averages somewhere between six and seven hours per day across American
-          adults, according to Nielsen. That figure, if accurate, takes up nearly the
+          it.{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-watching-tv"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            Television
+          </Link>{" "}
+          averages 2.6 hours a day across Americans aged 15 and over in the
+          government&apos;s time-use survey, and{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-on-your-phone"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            a phone
+          </Link>{" "}
+          takes about four. The two overlap, but between them they can fill nearly the
           whole discretionary budget of about seven hours a day, which leaves very little
           of a free day for anything that does not happen on a screen.
         </p>
@@ -209,11 +235,11 @@ function Article() {
         faqs={[
           {
             q: "How many hours are in a human lifetime?",
-            a: "Based on a US average life expectancy of 79 years, the gross total is approximately 692,040 hours. Subtract sleep at eight hours per night and you have around 461,000 waking hours across a full lifetime. That is the more meaningful number — the hours when you are actually conscious and capable of doing something with the time. Of those, roughly 105,000 belong to childhood and adolescence, leaving around 356,000 waking hours of adult life with something approaching genuine choice about how they are spent."
+            a: "Based on a US average life expectancy of 79 years, the gross total is approximately 692,040 hours. Subtract sleep at eight hours per night and you have around 461,000 waking hours across a full lifetime. That is the more meaningful number, the hours when you are actually conscious and capable of doing something with the time. Of those, roughly 105,000 belong to childhood and adolescence, leaving around 356,000 waking hours of adult life with something approaching genuine choice about how they are spent."
           },
           {
             q: "How many hours of free time does the average person have in a lifetime?",
-            a: "After accounting for sleep, work, childhood, and daily maintenance tasks like cooking and errands, the remaining discretionary time in an average adult life sits somewhere between 150,000 and 175,000 hours. That works out to roughly seven hours per day across a 61-year adult lifespan. Screen time across phones, televisions, and computers already averages six to seven hours per day for many adults, which means that for a large share of people, genuinely free time — time not committed to obligation or passive consumption — is considerably smaller than that figure suggests."
+            a: "After accounting for sleep, work, childhood, and daily maintenance tasks like cooking and errands, the remaining discretionary time in an average adult life sits somewhere between 150,000 and 175,000 hours. That works out to roughly seven hours per day across a 61-year adult lifespan. Television takes 2.6 hours a day on average and a phone about four, so for a large share of people the genuinely free time, meaning time not committed to obligation or passive consumption, is considerably smaller than that figure suggests."
           },
         ]}
       />

@@ -56,6 +56,7 @@ function Article() {
         title="How much of your life do you spend sleeping?"
         description="About a third: 7.5 hours a night is 31% of every day, 114 days a year and 24.7 years of a 79-year life. Set your own hours and see your total."
         datePublished="2026-03-20"
+        dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-sleeping"
       />
       <Breadcrumbs
@@ -103,7 +104,14 @@ function Article() {
           that is 2,737 hours, or 114 full days. Over a life expectancy of 79 years, the
           current US average, a person will spend approximately 216,000 hours asleep. That is
           just under 25 years. One quarter of a century, experienced as nothing at all, repeated
-          every single night from the first to the last.
+          every single night from the first to the last. About 5.6 of those years pass in REM
+          sleep, the stage in which{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-dreaming"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            most dreams happen
+          </Link>.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -159,7 +167,13 @@ function Article() {
           waking years you have. A life of 79 years contains roughly 54 waking years after sleep
           is accounted for. That is the real budget. Most people have never thought about their
           life in those terms: not how long they will live, but how many years of conscious
-          experience they are likely to have, and what those years are currently being spent on.
+          experience they are likely to have, and{" "}
+          <Link
+            to="/journal/what-percentage-of-your-life-do-you-spend-on-everything"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            what those years are currently being spent on
+          </Link>.
         </p>
 
         <p className="text-muted-foreground">
@@ -169,8 +183,8 @@ function Article() {
 
       <FAQSection
         faqs={[
-          { q: "Is sleeping 8 hours a night actually necessary?", a: "For most adults, 7 to 9 hours is where functioning is best — 8 is the median. There is genuine genetic variation: some people run well on 6 hours and others need 9. The problem is that people who think they are fine on 6 hours have usually adapted to feeling somewhat impaired without noticing it anymore. The test is whether you fall asleep within five minutes of lying down in a quiet room during the day. If you do, you are sleep-deprived." },
-          { q: "What percentage of your life is spent sleeping?", a: "About 33 percent if you sleep 8 hours a night. Over a 79-year lifespan that is roughly 26 years spent unconscious. It is the single largest category of how humans spend time — larger than work, larger than any recreational activity. The reason most people find this surprising is that they have never added it up before." }
+          { q: "Is sleeping 8 hours a night actually necessary?", a: "For most adults, 7 to 9 hours is where functioning is best, and 8 is the median. There is genuine genetic variation: some people run well on 6 hours and others need 9. The problem is that people who think they are fine on 6 hours have usually adapted to feeling somewhat impaired without noticing it anymore. The test is whether you fall asleep within five minutes of lying down in a quiet room during the day. If you do, you are sleep-deprived." },
+          { q: "What percentage of your life is spent sleeping?", a: "About 33 percent if you sleep 8 hours a night. Over a 79-year lifespan that is roughly 26 years spent unconscious. It is the single largest category of how humans spend time, larger than work and larger than any recreational activity. The reason most people find this surprising is that they have never added it up before." }
         ]}
       />
 

@@ -57,13 +57,14 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend cooking?"
-        description="The average person spends about 40 minutes a day cooking. Over a lifetime that is two and a half waking years in the kitchen — one of the few large time categories that produces something."
+        description="The average person spends about 40 minutes a day cooking, or 243 hours a year. Over 60 adult years that is close to two and a half waking years in the kitchen."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend cooking?"
-        description="The average person spends about 40 minutes a day cooking. Over a lifetime that is two and a half waking years in the kitchen — one of the few large time categories that produces something."
+        description="The average person spends about 40 minutes a day cooking, or 243 hours a year. Over 60 adult years that is close to two and a half waking years in the kitchen."
         datePublished="2026-04-30"
+        dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-cooking"
       />
       <Breadcrumbs
@@ -111,6 +112,14 @@ function Article() {
           an adult lifetime of 60 years, starting around age 18, the total comes to 14,580 hours.
           In waking years that is just under two and a half years of conscious life spent
           preparing food. Add cleanup and the number grows by another 30 to 40 percent.
+          The shopping behind it is counted separately, and trips to{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-grocery-shopping"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            the grocery store
+          </Link>{" "}
+          take about another 260 waking days over the same 60 years.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -166,8 +175,8 @@ function Article() {
 
       <FAQSection
         faqs={[
-          { q: "How long does the average person spend cooking each day?", a: "Around 37 to 40 minutes in most Western countries, based on time-use survey data. That includes prep, cooking, and cleaning up. It has been declining for decades — the same surveys showed 60-plus minutes per day in the 1960s — partly because of convenience food and partly because fewer households eat meals that require extended preparation." },
-          { q: "Is cooking at home actually faster than ordering delivery?", a: "Often yes, once you factor in the full time. Cooking a meal takes 30 to 45 minutes. Ordering delivery takes 5 minutes to place and 30 to 50 minutes to arrive. The actual time saved by not cooking is usually smaller than it feels, and the cost difference is significant — restaurant and delivery meals typically cost three to four times what the ingredients cost for the same dish." }
+          { q: "How long does the average person spend cooking each day?", a: "Around 37 to 40 minutes in most Western countries, based on time-use survey data. That includes prep, cooking, and cleaning up. It has been declining for decades, from 60-plus minutes per day in the same surveys in the 1960s, partly because of convenience food and partly because fewer households eat meals that require extended preparation." },
+          { q: "Is cooking at home actually faster than ordering delivery?", a: "Often yes, once you factor in the full time. Cooking a meal takes 30 to 45 minutes. Ordering delivery takes 5 minutes to place and 30 to 50 minutes to arrive. The actual time saved by not cooking is usually smaller than it feels, and the cost difference is significant: restaurant and delivery meals typically cost three to four times what the ingredients cost for the same dish." }
         ]}
       />
 

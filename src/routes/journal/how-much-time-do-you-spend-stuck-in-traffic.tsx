@@ -63,7 +63,7 @@ function Article() {
         title="How much time do you spend stuck in traffic?"
         description="INRIX found the average US driver lost 43 hours to congestion in 2024. Over a 40-year driving career, that comes to about 108 waking days spent not moving."
         datePublished="2026-06-30"
-        dateModified="2026-11-30"
+        dateModified="2026-12-29"
         slug="how-much-time-do-you-spend-stuck-in-traffic"
       />
       <Breadcrumbs
@@ -130,6 +130,15 @@ function Article() {
           delays produce measurably higher stress responses than predictable ones of
           equal average length. Two commutes that average the same total time do not
           produce the same experience if one of them is reliable and the other is not.
+          Air travel is the extreme case: passengers leave a margin of an hour and a half
+          or more before a flight, and the average American ends up with about{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-at-airports"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            38 waking days at airports
+          </Link>{" "}
+          over an adult life.
         </p>
 
         <p>

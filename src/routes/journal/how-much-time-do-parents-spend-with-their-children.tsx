@@ -160,7 +160,14 @@ function Article() {
           The likeliest explanation is that the standard moved faster than the
           hours. What counted as adequate parenting in 1965 was largely
           supervision, and children spent much of the day unsupervised by modern
-          norms. What counts now includes homework help, structured activities,
+          norms. What counts now includes{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-on-homework"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            homework
+          </Link>{" "}
+          help, structured activities,
           and a quality of engaged attention that the earlier standard did not
           ask for. Fourteen hours measured against a demanding standard can feel
           thinner than ten hours measured against a relaxed one, which means the

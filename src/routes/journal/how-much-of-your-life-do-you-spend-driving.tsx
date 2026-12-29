@@ -169,7 +169,14 @@ function Article() {
           autonomous vehicles arrive at scale within the next few decades, the
           three waking years do not disappear from a life, but they change
           category entirely, from active operation to passive transit, which is
-          the same shift that turned the train journey into reading time. Whether
+          the same shift that turned{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-on-public-transport"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            the train journey
+          </Link>{" "}
+          into reading time. Whether
           that reclassification counts as reclaiming three years or simply moving
           them into the screen-time column is an open question, and the answer
           will probably differ by person in the same way it did for the train.
