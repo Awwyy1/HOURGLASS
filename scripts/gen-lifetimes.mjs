@@ -11,10 +11,16 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dir = join(root, "src", "routes", "journal");
 const LIFE = 79;
+/** Articles whose figure measures the same habit as another one, so the ranking lists it once. */
+const SAME_HABIT = new Set([
+  // Spotify's year-round average, ranked under how-much-time-does-the-average-person-spend-on-spotify.
+  "how-many-spotify-wrapped-minutes-is-normal",
+]);
 
 const rows = [];
 for (const file of (await readdir(dir)).sort()) {
   if (!file.endsWith(".tsx") || file === "index.tsx") continue;
+  if (SAME_HABIT.has(file.replace(/\.tsx$/, ""))) continue;
   const src = await readFile(join(dir, file), "utf8");
   const fig = src.match(/const FIGURE: LifeFigureData = (\{[\s\S]*?\n\});/);
   if (!fig) continue;

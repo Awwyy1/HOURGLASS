@@ -74,6 +74,7 @@ import { Route as JournalHowMuchTimeDoYouSpendWatchingSportsRouteImport } from '
 import { Route as JournalHowMuchTimeDoYouSpendWithYourFriendsRouteImport } from './routes/journal/how-much-time-do-you-spend-with-your-friends'
 import { Route as JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRouteImport } from './routes/journal/how-much-time-does-the-average-person-spend-on-email'
 import { Route as JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRouteImport } from './routes/journal/how-much-time-does-the-average-person-spend-on-social-media'
+import { Route as JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRouteImport } from './routes/journal/how-much-time-does-the-average-person-spend-on-spotify'
 import { Route as JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRouteImport } from './routes/journal/how-much-time-does-the-average-person-spend-watching-netflix'
 import { Route as JournalHowMuchVacationTimeDoYouGetInALifetimeRouteImport } from './routes/journal/how-much-vacation-time-do-you-get-in-a-lifetime'
 import { Route as JournalWhatPercentageOfYourLifeDoYouSpendOnEverythingRouteImport } from './routes/journal/what-percentage-of-your-life-do-you-spend-on-everything'
@@ -459,6 +460,12 @@ const JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute =
     path: '/how-much-time-does-the-average-person-spend-on-social-media',
     getParentRoute: () => JournalRoute,
   } as any)
+const JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute =
+  JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRouteImport.update({
+    id: '/how-much-time-does-the-average-person-spend-on-spotify',
+    path: '/how-much-time-does-the-average-person-spend-on-spotify',
+    getParentRoute: () => JournalRoute,
+  } as any)
 const JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute =
   JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRouteImport.update({
     id: '/how-much-time-does-the-average-person-spend-watching-netflix',
@@ -543,6 +550,7 @@ export interface FileRoutesByFullPath {
   '/journal/how-much-time-do-you-spend-with-your-friends': typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   '/journal/how-much-time-does-the-average-person-spend-on-email': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
   '/journal/how-much-time-does-the-average-person-spend-on-social-media': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute
+  '/journal/how-much-time-does-the-average-person-spend-on-spotify': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute
   '/journal/how-much-time-does-the-average-person-spend-watching-netflix': typeof JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute
   '/journal/how-much-vacation-time-do-you-get-in-a-lifetime': typeof JournalHowMuchVacationTimeDoYouGetInALifetimeRoute
   '/journal/what-percentage-of-your-life-do-you-spend-on-everything': typeof JournalWhatPercentageOfYourLifeDoYouSpendOnEverythingRoute
@@ -612,6 +620,7 @@ export interface FileRoutesByTo {
   '/journal/how-much-time-do-you-spend-with-your-friends': typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   '/journal/how-much-time-does-the-average-person-spend-on-email': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
   '/journal/how-much-time-does-the-average-person-spend-on-social-media': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute
+  '/journal/how-much-time-does-the-average-person-spend-on-spotify': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute
   '/journal/how-much-time-does-the-average-person-spend-watching-netflix': typeof JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute
   '/journal/how-much-vacation-time-do-you-get-in-a-lifetime': typeof JournalHowMuchVacationTimeDoYouGetInALifetimeRoute
   '/journal/what-percentage-of-your-life-do-you-spend-on-everything': typeof JournalWhatPercentageOfYourLifeDoYouSpendOnEverythingRoute
@@ -683,6 +692,7 @@ export interface FileRoutesById {
   '/journal/how-much-time-do-you-spend-with-your-friends': typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   '/journal/how-much-time-does-the-average-person-spend-on-email': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
   '/journal/how-much-time-does-the-average-person-spend-on-social-media': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute
+  '/journal/how-much-time-does-the-average-person-spend-on-spotify': typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute
   '/journal/how-much-time-does-the-average-person-spend-watching-netflix': typeof JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute
   '/journal/how-much-vacation-time-do-you-get-in-a-lifetime': typeof JournalHowMuchVacationTimeDoYouGetInALifetimeRoute
   '/journal/what-percentage-of-your-life-do-you-spend-on-everything': typeof JournalWhatPercentageOfYourLifeDoYouSpendOnEverythingRoute
@@ -755,6 +765,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-you-spend-with-your-friends'
     | '/journal/how-much-time-does-the-average-person-spend-on-email'
     | '/journal/how-much-time-does-the-average-person-spend-on-social-media'
+    | '/journal/how-much-time-does-the-average-person-spend-on-spotify'
     | '/journal/how-much-time-does-the-average-person-spend-watching-netflix'
     | '/journal/how-much-vacation-time-do-you-get-in-a-lifetime'
     | '/journal/what-percentage-of-your-life-do-you-spend-on-everything'
@@ -824,6 +835,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-you-spend-with-your-friends'
     | '/journal/how-much-time-does-the-average-person-spend-on-email'
     | '/journal/how-much-time-does-the-average-person-spend-on-social-media'
+    | '/journal/how-much-time-does-the-average-person-spend-on-spotify'
     | '/journal/how-much-time-does-the-average-person-spend-watching-netflix'
     | '/journal/how-much-vacation-time-do-you-get-in-a-lifetime'
     | '/journal/what-percentage-of-your-life-do-you-spend-on-everything'
@@ -894,6 +906,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-time-do-you-spend-with-your-friends'
     | '/journal/how-much-time-does-the-average-person-spend-on-email'
     | '/journal/how-much-time-does-the-average-person-spend-on-social-media'
+    | '/journal/how-much-time-does-the-average-person-spend-on-spotify'
     | '/journal/how-much-time-does-the-average-person-spend-watching-netflix'
     | '/journal/how-much-vacation-time-do-you-get-in-a-lifetime'
     | '/journal/what-percentage-of-your-life-do-you-spend-on-everything'
@@ -1368,6 +1381,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRouteImport
       parentRoute: typeof JournalRoute
     }
+    '/journal/how-much-time-does-the-average-person-spend-on-spotify': {
+      id: '/journal/how-much-time-does-the-average-person-spend-on-spotify'
+      path: '/how-much-time-does-the-average-person-spend-on-spotify'
+      fullPath: '/journal/how-much-time-does-the-average-person-spend-on-spotify'
+      preLoaderRoute: typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRouteImport
+      parentRoute: typeof JournalRoute
+    }
     '/journal/how-much-time-does-the-average-person-spend-watching-netflix': {
       id: '/journal/how-much-time-does-the-average-person-spend-watching-netflix'
       path: '/how-much-time-does-the-average-person-spend-watching-netflix'
@@ -1449,6 +1469,7 @@ interface JournalRouteChildren {
   JournalHowMuchTimeDoYouSpendWithYourFriendsRoute: typeof JournalHowMuchTimeDoYouSpendWithYourFriendsRoute
   JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute: typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute
   JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute: typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute
+  JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute: typeof JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute
   JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute: typeof JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute
   JournalHowMuchVacationTimeDoYouGetInALifetimeRoute: typeof JournalHowMuchVacationTimeDoYouGetInALifetimeRoute
   JournalWhatPercentageOfYourLifeDoYouSpendOnEverythingRoute: typeof JournalWhatPercentageOfYourLifeDoYouSpendOnEverythingRoute
@@ -1567,6 +1588,8 @@ const JournalRouteChildren: JournalRouteChildren = {
     JournalHowMuchTimeDoesTheAveragePersonSpendOnEmailRoute,
   JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute:
     JournalHowMuchTimeDoesTheAveragePersonSpendOnSocialMediaRoute,
+  JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute:
+    JournalHowMuchTimeDoesTheAveragePersonSpendOnSpotifyRoute,
   JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute:
     JournalHowMuchTimeDoesTheAveragePersonSpendWatchingNetflixRoute,
   JournalHowMuchVacationTimeDoYouGetInALifetimeRoute:

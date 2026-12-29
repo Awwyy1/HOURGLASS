@@ -109,7 +109,14 @@ function Article() {
           </Link>{" "}
           and ahead of most individual social platforms, which surprises people
           who think of the medium as something they put on rather than something
-          they spend time on.
+          they spend time on. At 416 hours a year it is also more than{" "}
+          <Link
+            to="/journal/how-much-time-does-the-average-person-spend-on-spotify"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            the average Spotify user streams
+          </Link>
+          , which is about 300 hours of music and podcasts together.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">

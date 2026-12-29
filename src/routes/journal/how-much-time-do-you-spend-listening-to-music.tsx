@@ -187,8 +187,14 @@ function Article() {
           Spotify publishes its own listening figures, and they cover a much smaller part of the
           day. Its users streamed 211 billion hours in 2025, which across the roughly 700 million
           people active in an average month comes to about 25 hours a month each, the same as the
-          company reported for the end of 2017. That is about 49 minutes a day of music, podcasts
-          and video together, a little over a quarter of the IFPI&apos;s daily figure. The average
+          company reported for the end of 2017. That is{" "}
+          <Link
+            to="/journal/how-much-time-does-the-average-person-spend-on-spotify"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            about 49 minutes a day
+          </Link>{" "}
+          of music, podcasts and video together, a little over a quarter of the IFPI&apos;s daily figure. The average
           covers free and paying users alike, and Spotify said in its 2018 prospectus that Premium
           subscribers had historically streamed more than three times as much as free listeners.
           Over the January to mid-November window that Wrapped counts, 49 minutes a day becomes{" "}

@@ -159,8 +159,8 @@ export const LIFETIMES: Lifetime[] = [
     "share": 4.1
   },
   {
-    "slug": "how-many-spotify-wrapped-minutes-is-normal",
-    "title": "How many Spotify Wrapped minutes is normal?",
+    "slug": "how-much-time-does-the-average-person-spend-on-spotify",
+    "title": "How much time does the average person spend on Spotify?",
     "hoursPerDay": 0.82,
     "years": 3.1,
     "span": 60,

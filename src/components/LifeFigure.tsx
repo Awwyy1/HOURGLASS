@@ -26,6 +26,8 @@ export interface LifeFigureData {
      * shows only the share of 24 hours, with no clock labels.
      */
     start?: number;
+    /** Hours the slider goes up to, for habits whose heavy users run far past the average. */
+    max?: number;
     value: string;
     text: string;
   };
@@ -244,10 +246,9 @@ export function LifeFigure({ data, accent }: Props) {
   const timed = data.day.start !== undefined;
   const step = base < 1 ? 1 / 12 : 0.25;
   const min = timed ? Math.floor(base / 2) : 0;
-  const max = Math.min(
-    16,
-    Math.ceil((timed ? base * 1.6 : Math.max(base * 2.5, base + 1)) / step) * step,
-  );
+  const max =
+    data.day.max ??
+    Math.min(16, Math.ceil((timed ? base * 1.6 : Math.max(base * 2.5, base + 1)) / step) * step);
 
   return (
     <FigurePanel answer={answer} accent={accent}>
