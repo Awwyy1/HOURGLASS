@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend on TikTok?"
-        description="The average US user spends 54 minutes a day on TikTok. Over a lifetime of use that comes to roughly two waking years given to an algorithm you never chose to follow."
+        description="The average US user spends 54 minutes a day on TikTok, or 329 hours a year. Over 40 years of use that comes to a little over two waking years."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend on TikTok?"
-        description="The average US user spends 54 minutes a day on TikTok. Over a lifetime of use that comes to roughly two waking years given to an algorithm you never chose to follow."
+        description="The average US user spends 54 minutes a day on TikTok, or 329 hours a year. Over 40 years of use that comes to a little over two waking years."
         datePublished="2026-04-03"
         slug="how-much-of-your-life-do-you-spend-on-tiktok"
       />

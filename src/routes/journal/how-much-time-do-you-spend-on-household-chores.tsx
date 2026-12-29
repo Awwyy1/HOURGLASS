@@ -20,7 +20,7 @@ const FIGURE: LifeFigureData = {
   day: {
     hours: 2,
     value: "8.3%",
-    text: "of every day: two hours of cleaning, laundry and upkeep.",
+    text: "of every day: two hours of cooking, cleaning, laundry and upkeep.",
   },
   toYear: {
     op: "× 365",
@@ -39,15 +39,15 @@ const FIGURE: LifeFigureData = {
     years: 7.5,
     total: 60,
     value: "7.5 yrs",
-    text: "of your 60 waking years: 43,800 hours. Cooking and childcare are extra.",
+    text: "of your 60 waking years: 43,800 hours. Childcare and shopping are extra.",
   },
   why: {
     title: "Why 2 hours",
     max: 3,
     marker: 2,
-    ticks: [0, 1.6, 2.3, 3],
+    ticks: [0, 1.6, 2.4, 3],
     unit: "h",
-    text: "Women about 2.3 h a day, men about 1.6 h (Bureau of Labor Statistics, American Time Use Survey).",
+    text: "Women about 2.4 h a day, men about 1.6 h in 2025 (Bureau of Labor Statistics, American Time Use Survey).",
   },
 };
 
@@ -56,13 +56,14 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on household chores?"
-        description="The Bureau of Labor Statistics puts household activities — cleaning, laundry, organizing — at around two hours a day for the average American. Over a lifetime that is more than six waking years, and the split between men and women remains wide."
+        description="Americans spend about two hours a day on household chores, cooking included: 730 hours a year and 7.5 waking years over 60. Women do 48 minutes a day more."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on household chores?"
-        description="The Bureau of Labor Statistics puts household activities — cleaning, laundry, organizing — at around two hours a day for the average American. Over a lifetime that is more than six waking years, and the split between men and women remains wide."
+        description="Americans spend about two hours a day on household chores, cooking included: 730 hours a year and 7.5 waking years over 60. Women do 48 minutes a day more."
         datePublished="2026-07-13"
+        dateModified="2026-12-29"
         slug="how-much-time-do-you-spend-on-household-chores"
       />
       <Breadcrumbs
@@ -95,24 +96,30 @@ function Article() {
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The Bureau of Labor Statistics American Time Use Survey tracks a category
-          called "household activities," which includes cleaning, laundry, lawn care,
-          organizing, and general home maintenance, separate from food preparation and
-          childcare. The most recent data puts the average American at around two hours
-          per day in this category. That figure is an average across the entire adult
-          population, including people who live alone in small apartments and people
-          managing large households with children, so the individual range beneath it
-          is considerable.
+          The Bureau of Labor Statistics American Time Use Survey tracks a category called
+          "household activities," which takes in cooking and washing up, cleaning, laundry,
+          lawn care, organizing and general home maintenance, but not childcare or shopping.
+          In 2025 the average American spent 1.99 hours a day on it. Food preparation and
+          cleanup took 43 of those minutes, housework such as cleaning and laundry 34, and
+          the garden 11. The figure is an average across everyone aged 15 and over,
+          including people who live alone in small apartments and people managing large
+          households with children, so the individual range beneath it is considerable.
         </p>
 
         <p>
-          At two hours per day across 60 years of adult life, the lifetime total is
-          43,800 hours, or roughly 2,738 waking days. Just over seven and a half waking
-          years spent cleaning, doing laundry, tidying, and maintaining the physical
-          space a person lives in. That is a larger lifetime total than most screen-time
-          categories examined in this project, including the combined total for every
-          major social media platform. Chores do not generate the same cultural anxiety
-          as scrolling, but they occupy comparable or greater hours across a life.
+          At two hours per day across 60 years of adult life, the lifetime total is 43,800
+          hours, or roughly 2,738 waking days. That is seven and a half waking years spent
+          on meals, cleaning, laundry and the upkeep of the space a person lives in, and
+          more than a third of it is{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-cooking"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            cooking and the washing up
+          </Link>
+          . The total is about the same as the combined figure for every major social media
+          platform. Chores do not generate the same cultural anxiety as scrolling, but they
+          occupy comparable hours across a life.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -120,17 +127,15 @@ function Article() {
         </h2>
 
         <p>
-          BLS data has consistently found a gap between how much time men and women
-          report spending on household activities, though the gap has narrowed over
-          recent decades. Current figures put women at around 2.3 hours per day on
-          household activities and men at around 1.6 hours, a difference of roughly
-          42 minutes daily. Over a 60-year adult life that gap compounds to approximately
-          15,330 hours, or about 4.2 waking years — a difference in lifetime chore time
-          between men and women larger than the total lifetime hours most people spend
-          on Instagram. The gap was considerably wider several decades ago, when time-use
-          surveys from the 1960s and 1970s found women spending upward of four hours a day
-          on housework compared to under an hour for men, so the trend has moved
-          meaningfully in the direction of parity even though it has not reached it.
+          BLS data has consistently found a gap between how much time men and women report
+          spending on household activities, though the gap has narrowed over recent decades.
+          The figures for 2025 put women at 2.38 hours a day and men at 1.58, a difference
+          of 48 minutes. Over a 60-year adult life that gap compounds to 17,520 hours, or
+          three waking years. It was considerably wider several decades ago. Pew Research,
+          working from historical time diaries, found that American mothers spent about 32
+          hours a week on housework in 1965 and fathers about four, against 18 and 10 in
+          2011, so the trend has moved meaningfully in the direction of parity even though
+          it has not reached it.
         </p>
 
         <p>
@@ -148,25 +153,21 @@ function Article() {
         </h2>
 
         <p>
-          Washing machines, dishwashers, robot vacuums, and other household technology
-          have existed in widespread use for decades, and the promise attached to most
-          of them was time saved. The BLS time-use data tells a more complicated story.
-          Total household activity time has declined only modestly since detailed
-          tracking began in the mid-2000s, despite substantial improvements in the
-          efficiency of individual appliances. Part of the explanation is that living
-          standards around cleanliness and organization have risen alongside the tools
-          available to meet them — homes are larger on average than they were decades
-          ago, wardrobes are bigger, and the volume of possessions requiring organization
-          has grown. The tools got better. The task also got bigger.
+          Washing machines, dishwashers, robot vacuums, and other household technology have
+          existed in widespread use for decades, and the promise attached to most of them
+          was time saved. The BLS time-use data tells a more complicated story. Total
+          household activity time has not fallen since the survey began: it was 1.8 hours a
+          day in 2003 and 2.0 in 2025, despite substantial improvements in the efficiency of
+          individual appliances. Part of the explanation may be that living standards around
+          cleanliness and organization have risen alongside the tools available to meet
+          them. Homes are larger on average than they were decades ago, wardrobes are
+          bigger, and the volume of possessions requiring organization has grown with them.
         </p>
 
         <p className="text-muted-foreground">
-          Seven and a half years is what chores cost the average adult across a lifetime.
-          Unlike screen time, almost nobody frames this as time they would like to
-          reclaim, because the output is visible and immediate: a clean kitchen, folded
-          laundry, a functioning home. Whether that output is worth the hours, and
-          whether the hours are distributed fairly within a household, are separate
-          questions worth asking even when the chores themselves are not in dispute.
+          Two hours a day comes to 730 hours a year, and to seven and a half waking years
+          over an adult life of 60. At the averages for 2025 it is 8.9 years for a woman and
+          5.9 for a man.
         </p>
       </div>
 
@@ -174,11 +175,11 @@ function Article() {
         faqs={[
           {
             q: "How many hours a day does the average person spend on household chores?",
-            a: "Around two hours per day, based on the Bureau of Labor Statistics American Time Use Survey category for household activities, which covers cleaning, laundry, organizing, and general home maintenance separate from cooking and childcare. Women average around 2.3 hours daily and men around 1.6 hours, a gap that has narrowed significantly since the 1960s and 1970s but has not closed. The figure varies considerably based on household size, whether children are present, and living arrangement."
+            a: "Around two hours a day, or 1.99 in 2025, based on the Bureau of Labor Statistics American Time Use Survey category for household activities. It covers cooking, cleaning, laundry, gardening, organizing and general home maintenance, but not childcare or shopping. Women average 2.38 hours daily and men 1.58. Cooking and cleaning up after meals take 43 minutes of the total, and housework such as cleaning and laundry takes 34."
           },
           {
             q: "Has household technology reduced the time spent on chores?",
-            a: "Only modestly, according to BLS time-use data collected since the mid-2000s. Individual appliances like washing machines, dishwashers, and robot vacuums have become more efficient, but total household activity time has not fallen proportionally. Larger average home sizes, bigger wardrobes, and a general rise in the volume of possessions requiring organization appear to have offset much of the efficiency gained from better tools."
+            a: "Not since 2003, when the American Time Use Survey began. Total household activity time was 1.8 hours a day that year and 2.0 in 2025, even though individual appliances have become more efficient. Over a longer span the load moved more than it shrank: Pew Research found that mothers went from about 32 hours of housework a week in 1965 to 18 in 2011, while fathers went from four to ten."
           },
         ]}
       />

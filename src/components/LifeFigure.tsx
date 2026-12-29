@@ -383,7 +383,7 @@ function Side({
 function Connector({ op, text }: { op: string; text: string }) {
   return (
     <div className="my-3.5 ml-3 flex h-[34px] items-center gap-2.5 border-l border-dashed border-[var(--fa)] pl-4">
-      <span className="bg-[color-mix(in_srgb,var(--fa)_12%,transparent)] px-2 py-1 font-mono text-xs font-medium text-[var(--fa)]">
+      <span className="shrink-0 whitespace-nowrap bg-[color-mix(in_srgb,var(--fa)_12%,transparent)] px-2 py-1 font-mono text-xs font-medium text-[var(--fa)]">
         {op}
       </span>
       <span className="font-serif text-sm italic text-muted-foreground">{text}</span>

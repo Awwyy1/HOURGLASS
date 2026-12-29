@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on dating apps?"
-        description="The average active user spends 30 to 90 minutes a day on dating apps. Over two to three years of use, the total reaches hundreds of hours spent swiping and messaging."
+        description="Active users spend 30 to 90 minutes a day on dating apps. At 45 minutes, three years of use comes to 820 hours of swiping and messaging, or 34 full days."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on dating apps?"
-        description="The average active user spends 30 to 90 minutes a day on dating apps. Over two to three years of use, the total reaches hundreds of hours spent swiping and messaging."
+        description="Active users spend 30 to 90 minutes a day on dating apps. At 45 minutes, three years of use comes to 820 hours of swiping and messaging, or 34 full days."
         datePublished="2026-05-20"
         dateModified="2026-11-20"
         slug="how-much-time-do-you-spend-on-dating-apps"

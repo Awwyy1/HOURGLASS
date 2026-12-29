@@ -260,7 +260,7 @@ const articles: Article[] = [
     date: "2026-07-24",
     readingTime: "3 min",
     excerpt:
-      "The Bureau of Labor Statistics puts eating and drinking as a main activity at about 67 minutes a day for the average American. Over a 79-year life that is roughly 32,200 hours, or about 2,000 waking days, and in France the daily figure is more than double.",
+      "The American Time Use Survey puts eating and drinking as a main activity at about 67 minutes a day for the average American. Over a 79-year life that is roughly 32,200 hours, or about 2,000 waking days, and in France the daily figure is about twice as long.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-sitting",
@@ -296,7 +296,7 @@ const articles: Article[] = [
     date: "2026-07-13",
     readingTime: "3 min",
     excerpt:
-      "The Bureau of Labor Statistics puts household activities at around two hours a day for the average American. Over a 60-year adult life that is about seven and a half waking years, and the gap between how much men and women spend on it has narrowed but not closed.",
+      "The Bureau of Labor Statistics puts household activities, cooking included, at two hours a day for the average American. Over a 60-year adult life that is seven and a half waking years, and women still spend 48 minutes a day more on it than men.",
   },
   {
     slug: "how-many-days-are-in-a-lifetime",
@@ -341,7 +341,7 @@ const articles: Article[] = [
     date: "2026-06-27",
     readingTime: "3 min",
     excerpt:
-      "The Bureau of Labor Statistics puts Americans at 17 minutes of sports and exercise a day. Over 60 adult years that is about 6,200 hours, or 388 waking days, a small fraction of what goes to television.",
+      "The Bureau of Labor Statistics puts Americans at 20 minutes of sports and exercise a day in 2025. Over 60 adult years that is 7,300 hours, or 456 waking days, about an eighth of what goes to television.",
   },
   {
     slug: "how-much-time-do-you-spend-waiting",
@@ -467,7 +467,7 @@ const articles: Article[] = [
     date: "2026-05-12",
     readingTime: "3 min",
     excerpt:
-      "The US Census puts the average one-way commute at 27.6 minutes, which at five round trips a week for 48 weeks comes to 220 hours a year. Over a 40-year career that is 8,800 hours, or one and a half waking years spent in transit.",
+      "The US Census puts the average one-way commute at 27.4 minutes in 2025, which at five round trips a week for 48 weeks comes to 220 hours a year. Over a 40-year career that is 8,800 hours, or one and a half waking years spent in transit.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-reading-news",
@@ -494,7 +494,7 @@ const articles: Article[] = [
     date: "2026-04-30",
     readingTime: "3 min",
     excerpt:
-      "The American Time Use Survey puts Americans at about 37 minutes a day cooking, and the UK's Office for National Statistics finds 41. At 40 minutes a day over 60 adult years that comes to 14,580 hours, or about two and a half waking years in the kitchen.",
+      "The American Time Use Survey puts Americans at 43 minutes a day of cooking and cleaning up in 2025, against 40 the year before. Over 60 adult years that comes to about 15,500 hours, or 2.7 waking years in the kitchen.",
   },
   {
     slug: "how-much-time-does-the-average-person-spend-on-email",
@@ -850,7 +850,7 @@ function Journal() {
     <div className="jx mx-auto max-w-6xl px-6 pb-4 pt-6">
       <PageSEO
         title="Journal — how much time habits actually cost"
-        description="A running series that takes one habit at a time — phone use, sleep, work, commuting, social media — and runs the lifetime math. Real sources, waking-year totals, and what the numbers actually mean."
+        description="One habit at a time, from phones and sleep to work and social media, with the lifetime math done: named sources, waking-year totals and what they mean."
       />
 
       <header ref={headerRef} className={`jx-hd${stuck ? " jx-stuck" : ""}`}>

@@ -48,12 +48,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend looking for lost things?"
-        description="Surveys put the average American at around two and a half days a year hunting for misplaced keys, phones, and wallets. Over a lifetime that is roughly seven months, and it is the only total here that returns nothing at all."
+        description="Surveys put the average at two and a half days a year of looking for lost keys, phones and wallets. Over an adult life that is about seven waking months."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend looking for lost things?"
-        description="Surveys put the average American at around two and a half days a year hunting for misplaced keys, phones, and wallets. Over a lifetime that is roughly seven months, and it is the only total here that returns nothing at all."
+        description="Surveys put the average at two and a half days a year of looking for lost keys, phones and wallets. Over an adult life that is about seven waking months."
         datePublished="2026-08-21"
         slug="how-much-time-do-you-spend-looking-for-lost-things"
       />

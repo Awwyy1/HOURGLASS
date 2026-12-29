@@ -20,7 +20,7 @@ const FIGURE: LifeFigureData = {
   day: {
     hours: 0.917,
     value: "3.8%",
-    text: "of a working day: 27.6 minutes each way, 55 minutes round trip (US Census).",
+    text: "of a working day: 27.4 minutes each way, 55 minutes round trip (US Census).",
   },
   toYear: {
     op: "× 240",
@@ -47,7 +47,7 @@ const FIGURE: LifeFigureData = {
     marker: 55,
     ticks: [0, 30, 60, 90],
     unit: "min",
-    text: "US average 55 min round trip (US Census). London commuters average 74 min, New York close to 80.",
+    text: "US average 55 min round trip in 2025 (US Census), New York City 82. In 2018 the UK averaged 59 and London 79 (TUC).",
   },
 };
 
@@ -56,12 +56,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend commuting?"
-        description="The US Census puts the average one-way commute at 27.6 minutes. Over a 40-year career that is 8,800 hours, or one and a half waking years in transit."
+        description="The average US commute is 27.4 minutes each way. Over a 40-year career that comes to 8,800 hours, or one and a half waking years spent in transit."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend commuting?"
-        description="The US Census puts the average one-way commute at 27.6 minutes. Over a 40-year career that is 8,800 hours, or one and a half waking years in transit."
+        description="The average US commute is 27.4 minutes each way. Over a 40-year career that comes to 8,800 hours, or one and a half waking years spent in transit."
         datePublished="2026-05-12"
         dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-commuting"
@@ -96,14 +96,15 @@ function Article() {
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The US Census Bureau puts the average one-way commute at 27.6 minutes, a figure that
-          has been climbing steadily for three decades. Round trip, that is 55 minutes per working
-          day. The UK's Office for National Statistics finds a similar figure for British workers,
-          with the average commute sitting at around 59 minutes return. For workers in major cities
-          the numbers are considerably higher: the average London commuter spends 74 minutes in
-          transit each day, New York closer to 80 minutes, and in cities like Chicago and Los
-          Angeles the figure regularly exceeds an hour each way for people living outside the
-          urban core. Americans who{" "}
+          The US Census Bureau puts the average one-way commute at 27.4 minutes in 2025.
+          That is close to the record of 27.6 minutes, set in 2019, after a dip to 25.6 in
+          2021, when far more people were working from home. Round trip, it is 55 minutes
+          per working day. In the UK the average was 59 minutes there and back in 2018,
+          according to a Trades Union Congress analysis of official labor force data. For
+          workers in major cities the numbers are considerably higher. Londoners averaged 79
+          minutes in the same analysis, and New York City has the longest commute of the 50
+          largest American cities, at 40.8 minutes each way in 2025, or close to 82 a day.
+          Americans who{" "}
           <Link
             to="/journal/how-much-of-your-life-do-you-spend-on-public-transport"
             className="underline underline-offset-2 hover:text-muted-foreground transition"
@@ -127,22 +128,22 @@ function Article() {
         </h2>
 
         <p>
-          The direct time cost is only part of the picture. Research published in the journal
-          Stress and Health found that commute length is one of the strongest predictors of
-          self-reported wellbeing among working adults, more reliably than income above a
-          certain threshold or job satisfaction score. A University of the West of England study
-          found that each additional minute of commute time correlates with reduced job
-          satisfaction, reduced leisure time satisfaction, and increased strain. The commute
-          does not stay in the commute. It arrives home with the person doing it.
+          The direct time cost is only part of the picture. A study at the University of the
+          West of England, which followed more than 26,000 employees in England over five
+          years, linked each additional minute of commuting to lower satisfaction with work
+          and leisure time, more strain, and poorer mental health. Twenty extra minutes a
+          day had the same effect on job satisfaction as a 19 percent pay cut, although the
+          effect on satisfaction with life as a whole was not large.
         </p>
 
         <p>
-          There is also the financial cost, which compounds the time cost into something larger.
-          The American Automobile Association estimates that the average American spends around
-          10,000 dollars per year operating a car. For commuters who drive, a meaningful fraction
-          of that cost is attributable directly to the commute. One and a half waking years of
-          time plus tens of thousands of dollars over a career is a significant total for an
-          activity most people treat as a fixed and unavoidable feature of working life.
+          There is also the financial cost, which compounds the time cost into something
+          larger. AAA put the cost of owning and running a new car at 12,863 dollars a year
+          in 2026, assuming 15,000 miles a year. For commuters who drive, a meaningful
+          fraction of that cost is attributable directly to the commute. One and a half
+          waking years of time plus tens of thousands of dollars over a career is a
+          significant total for an activity most people treat as a fixed and unavoidable
+          feature of working life.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -150,34 +151,32 @@ function Article() {
         </h2>
 
         <p>
-          Between 2020 and 2022, a large portion of office workers discovered what their working
-          life looked like without a commute. Surveys conducted during that period consistently
-          found that eliminated commute time was among the most valued aspects of remote work,
-          rated higher than flexibility in hours or location independence by many respondents.
-          People used the recovered time for sleep, exercise, time with family, and personal
-          projects. The time did not disappear into nothing. It went somewhere, and most people
-          found the somewhere preferable to the commute.
+          Between 2020 and 2022, a large portion of office workers discovered what their
+          working life looked like without a commute. A study of 27 countries published by
+          the National Bureau of Economic Research found that working from home saved an
+          average of 72 minutes of commuting a day, and 55 in the United States. Workers
+          gave about 40 percent of the time saved back to their jobs and about 11 percent to
+          caring for others.
         </p>
 
         <p>
-          The return to office mandates that followed have largely restored pre-pandemic commute
-          patterns for many workers. The calculation has not changed. One and a half years is
-          still the career total. Whether that is time well spent, time that produces something,
-          or simply a cost of employment that nobody thought to add up before the lockdowns
-          made it briefly visible is a question each person has to answer for themselves. Most
-          people had not done the arithmetic before 2020. Some of them still have not.
+          Part of that change has lasted. In 2025, 12.9 percent of American workers worked
+          from home, more than double the 5.7 percent of 2019. For everyone else the
+          calculation has hardly changed, because the average trip is only 12 seconds
+          shorter than it was at the 2019 record, and one and a half years is still the
+          career total.
         </p>
 
         <p className="text-muted-foreground">
-          One and a half years on a train or in traffic. It is worth knowing that is part
-          of the deal before you sign the lease.
+          Fifty-five minutes a working day comes to 220 hours a year. Over a 40-year career
+          that is 8,800 hours, or one and a half waking years.
         </p>
       </div>
 
       <FAQSection
         faqs={[
-          { q: "What is the average commute time in the US?", a: "27.6 minutes one way, according to the most recent US Census Bureau data, or just under an hour for the round trip. That figure has been rising slowly for three decades. In major cities the number is higher: the average New York commuter spends about 80 minutes in transit per day, London is around 74 minutes, and in cities like Chicago and LA the figure regularly exceeds an hour each way for people who live outside the urban core." },
-          { q: "Does commuting affect your health?", a: "The research is consistent here. Commute length is one of the strongest predictors of self-reported wellbeing among working adults, more reliably than income above a certain threshold or job satisfaction score. Longer commutes correlate with lower satisfaction, more stress, and reduced time for sleep and exercise. The commute does not stay in the commute; it arrives home with the person doing it." }
+          { q: "What is the average commute time in the US?", a: "27.4 minutes one way in 2025, according to the US Census Bureau, or just under an hour for the round trip. The record is 27.6 minutes, set in 2019. The average fell to 25.6 in 2021, when more people were working from home, and has climbed since. Among the 50 largest cities New York has the longest commute, at 40.8 minutes each way, or close to 82 minutes a day." },
+          { q: "Does commuting affect your health?", a: "It goes with more strain and poorer mental health. A University of the West of England study of more than 26,000 employees linked each extra minute of daily commuting to both, as well as to lower satisfaction with work and leisure. Twenty extra minutes a day affected job satisfaction as much as a 19 percent pay cut would. The effect on satisfaction with life overall was not large, and people who walked or cycled to work lost less of their satisfaction with leisure." }
         ]}
       />
 

@@ -56,12 +56,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you have left with your parents?"
-        description="Time-use data shows that most of the hours you will ever spend with your parents were already spent before you turned eighteen. For an adult who visits twice a year, what remains is measured in weeks, not years."
+        description="Most of the hours you will ever spend with your parents come before you turn 18. With two visits a year, a parent of 65 has about 70 waking days with you left."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you have left with your parents?"
-        description="Time-use data shows that most of the hours you will ever spend with your parents were already spent before you turned eighteen. For an adult who visits twice a year, what remains is measured in weeks, not years."
+        description="Most of the hours you will ever spend with your parents come before you turn 18. With two visits a year, a parent of 65 has about 70 waking days with you left."
         datePublished="2026-07-30"
         slug="how-much-time-do-you-have-left-with-your-parents"
       />

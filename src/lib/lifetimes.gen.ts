@@ -204,6 +204,15 @@ export const LIFETIMES: Lifetime[] = [
     "share": 3.5
   },
   {
+    "slug": "how-much-of-your-life-do-you-spend-cooking",
+    "title": "How much of your life do you spend cooking?",
+    "hoursPerDay": 0.71,
+    "years": 2.7,
+    "span": 60,
+    "sleep": false,
+    "share": 3.4
+  },
+  {
     "slug": "how-much-time-do-you-spend-with-your-friends",
     "title": "How much time do you spend with friends in a lifetime?",
     "hoursPerDay": 0.72,
@@ -220,15 +229,6 @@ export const LIFETIMES: Lifetime[] = [
     "span": 13,
     "sleep": false,
     "share": 3.3
-  },
-  {
-    "slug": "how-much-of-your-life-do-you-spend-cooking",
-    "title": "How much of your life do you spend cooking?",
-    "hoursPerDay": 0.67,
-    "years": 2.5,
-    "span": 60,
-    "sleep": false,
-    "share": 3.2
   },
   {
     "slug": "how-much-of-your-life-do-you-spend-playing-video-games",
@@ -314,11 +314,11 @@ export const LIFETIMES: Lifetime[] = [
   {
     "slug": "how-much-of-your-life-do-you-spend-exercising",
     "title": "How much of your life do you spend exercising?",
-    "hoursPerDay": 0.28,
-    "years": 1.1,
+    "hoursPerDay": 0.33,
+    "years": 1.25,
     "span": 60,
     "sleep": false,
-    "share": 1.4
+    "share": 1.6
   },
   {
     "slug": "how-much-time-do-you-spend-reading-books",

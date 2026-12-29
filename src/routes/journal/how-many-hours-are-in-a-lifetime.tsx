@@ -160,11 +160,11 @@ function Article() {
         </p>
 
         <p>
-          Essential maintenance takes a little more than work does. In the American
-          Time Use Survey for 2025, housework comes to 2 hours a day averaged over
-          everyone, eating to 1.2 and shopping to 0.7. Over 61 adult years those
-          three add up to about 87,000 hours, before washing and dressing, caring
-          for children,{" "}
+          Essential maintenance takes a little more than work does. In the American Time Use
+          Survey for 2025, housework comes to 2 hours a day averaged over everyone, cooking
+          included, eating to 1.2 and shopping to 0.7, with the travel for each counted in.
+          Over 61 adult years those three add up to about 87,000 hours, before washing and
+          dressing, caring for children,{" "}
           <Link
             to="/journal/how-much-time-do-you-spend-waiting-at-the-doctor"
             className="underline underline-offset-2 hover:text-muted-foreground transition"
@@ -172,8 +172,8 @@ function Article() {
             medical appointments
           </Link>{" "}
           and everything else that keeps a household and a body running. These are not
-          wasted hours exactly, since they are the cost of being a functioning person,
-          but they are not free ones either. This journal&apos;s{" "}
+          wasted hours exactly, since they are the cost of being a functioning person, but
+          they are not free ones either. This journal&apos;s{" "}
           <Link
             to="/journal/what-percentage-of-your-life-do-you-spend-on-everything"
             className="underline underline-offset-2 hover:text-muted-foreground transition"

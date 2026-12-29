@@ -21,7 +21,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking years"
   },
   "how-much-of-your-life-do-you-spend-cooking": {
-    "value": "≈2.5",
+    "value": "≈2.7",
     "unit": "waking years"
   },
   "how-much-of-your-life-do-you-spend-dreaming": {
@@ -37,7 +37,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking days"
   },
   "how-much-of-your-life-do-you-spend-exercising": {
-    "value": "388",
+    "value": "456",
     "unit": "waking days"
   },
   "how-much-of-your-life-do-you-spend-in-meetings": {

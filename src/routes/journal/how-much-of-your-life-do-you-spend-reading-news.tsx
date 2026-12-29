@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend reading news?"
-        description="The average person spends an hour a day with the news. Over 40 years that is two and a half waking years. Studies find people remember about 20 percent of what they read."
+        description="The average person spends about an hour a day with the news: 365 hours a year, and two and a half waking years over 40 years of adult life."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend reading news?"
-        description="The average person spends an hour a day with the news. Over 40 years that is two and a half waking years. Studies find people remember about 20 percent of what they read."
+        description="The average person spends about an hour a day with the news: 365 hours a year, and two and a half waking years over 40 years of adult life."
         datePublished="2026-05-08"
         slug="how-much-of-your-life-do-you-spend-reading-news"
       />

@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend watching sports?"
-        description="Nielsen found Americans spend an average of around 3.5 hours a week watching live sports. For dedicated fans the number is much higher. Over 50 years, even the average adds up to well over a year of waking time."
+        description="Americans watch about 3.5 hours of live sports a week, according to Nielsen. Over 50 adult years that comes to about a year and a half of waking time."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend watching sports?"
-        description="Nielsen found Americans spend an average of around 3.5 hours a week watching live sports. For dedicated fans the number is much higher. Over 50 years, even the average adds up to well over a year of waking time."
+        description="Americans watch about 3.5 hours of live sports a week, according to Nielsen. Over 50 adult years that comes to about a year and a half of waking time."
         datePublished="2026-06-25"
         slug="how-much-time-do-you-spend-watching-sports"
       />

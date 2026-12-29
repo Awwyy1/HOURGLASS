@@ -59,12 +59,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do parents spend with their children?"
-        description="Parents today spend more hours with their children than parents did in the 1960s, despite working far more. There are 940 Saturdays between a child's birth and their eighteenth birthday, and most of the total is spent before either side notices."
+        description="Mothers give about 14 hours a week to childcare, up from 10 in 1965, and fathers about 8, up from 2.5. A childhood holds about 940 Saturdays."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do parents spend with their children?"
-        description="Parents today spend more hours with their children than parents did in the 1960s, despite working far more. There are 940 Saturdays between a child's birth and their eighteenth birthday, and most of the total is spent before either side notices."
+        description="Mothers give about 14 hours a week to childcare, up from 10 in 1965, and fathers about 8, up from 2.5. A childhood holds about 940 Saturdays."
         datePublished="2026-08-11"
         slug="how-much-time-do-parents-spend-with-their-children"
       />
