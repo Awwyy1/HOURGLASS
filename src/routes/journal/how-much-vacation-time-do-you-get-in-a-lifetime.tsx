@@ -45,12 +45,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much vacation time do you get in a lifetime?"
-        description="An American career yields roughly 645 days of paid vacation, against 80,000 hours of work. It is the one large category in this journal that most people consume less of than they are owed."
+        description="At about 15 days a year, an American career holds roughly 645 days of paid vacation, or 1.8 waking years, against 80,000 hours of work."
         ogType="article"
       />
       <ArticleSchema
         title="How much vacation time do you get in a lifetime?"
-        description="An American career yields roughly 645 days of paid vacation, against 80,000 hours of work. It is the one large category in this journal that most people consume less of than they are owed."
+        description="At about 15 days a year, an American career holds roughly 645 days of paid vacation, or 1.8 waking years, against 80,000 hours of work."
         datePublished="2026-08-14"
         slug="how-much-vacation-time-do-you-get-in-a-lifetime"
       />

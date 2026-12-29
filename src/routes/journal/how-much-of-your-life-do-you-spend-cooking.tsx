@@ -13,42 +13,42 @@ export const Route = createFileRoute(
 
 const FIGURE: LifeFigureData = {
   answer: {
-    value: "≈2.5",
+    value: "≈2.7",
     unit: "waking years",
-    text: "of a 60-year adult life, at 40 minutes a day in the kitchen.",
+    text: "of a 60-year adult life, at 43 minutes a day in the kitchen.",
   },
   day: {
-    hours: 0.667,
-    value: "2.8%",
-    text: "of every day: 40 minutes preparing food, before any cleanup.",
+    hours: 0.71,
+    value: "3%",
+    text: "of every day: 43 minutes preparing food and cleaning up, the US average.",
   },
   toYear: {
     op: "× 365",
     text: "every day of the year",
   },
   year: {
-    days: 10,
-    value: "10 days",
-    text: "243 hours a year",
+    days: 10.8,
+    value: "11 days",
+    text: "259 hours a year",
   },
   toLife: {
     op: "× 60",
     text: "60 adult years, from about 18",
   },
   life: {
-    years: 2.5,
+    years: 2.7,
     total: 60,
-    value: "2.5 yrs",
-    text: "of your 60 waking years: 14,580 hours. Cleanup adds another 30–40%.",
+    value: "2.7 yrs",
+    text: "of your 60 waking years: about 15,500 hours. The rest is everything else.",
   },
   why: {
-    title: "Why 40 minutes",
-    max: 60,
-    band: [37, 41],
-    marker: 40,
-    ticks: [0, 37, 53, 60],
+    title: "Why 43 minutes",
+    max: 90,
+    band: [31, 55],
+    marker: 43,
+    ticks: [0, 30, 60, 90],
     unit: "min",
-    text: "US average 37 min, 53 on days people cook (American Time Use Survey). UK 41 min (ONS).",
+    text: "US average in 2025: men 31 min, women 55. On a day people cook, 65 (American Time Use Survey).",
   },
 };
 
@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend cooking?"
-        description="The average person spends about 40 minutes a day cooking, or 243 hours a year. Over 60 adult years that is close to two and a half waking years in the kitchen."
+        description="The average American spends 43 minutes a day cooking and cleaning up, or 259 hours a year. Over 60 adult years that is 2.7 waking years in the kitchen."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend cooking?"
-        description="The average person spends about 40 minutes a day cooking, or 243 hours a year. Over 60 adult years that is close to two and a half waking years in the kitchen."
+        description="The average American spends 43 minutes a day cooking and cleaning up, or 259 hours a year. Over 60 adult years that is 2.7 waking years in the kitchen."
         datePublished="2026-04-30"
         dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-cooking"
@@ -97,22 +97,20 @@ function Article() {
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The American Time Use Survey, which the Bureau of Labor Statistics has run annually
-          since 2003, consistently finds that Americans who cook on a given day spend an average
-          of 53 minutes doing it. Across the full population, including people who do not cook
-          on a given day, the daily average works out to around 37 minutes. In the UK, the Office
-          for National Statistics puts the figure at 41 minutes per day. European averages cluster
-          in a similar range, with France and Italy running slightly higher due to longer meal
-          preparation traditions.
+          The American Time Use Survey, which the Bureau of Labor Statistics has run
+          annually since 2003, puts food preparation and cleanup at 43 minutes a day in
+          2025, averaged over everyone aged 15 and over. On a given day 65 percent of people
+          do some, and it takes them an hour and five minutes. Men average 31 minutes a day
+          and women 55. In the UK, the Office for National Statistics had adults making food
+          and drinks for 46 minutes a day in the autumn of 2023.
         </p>
 
         <p>
-          Taking 40 minutes a day as a reasonable working figure: that is 243 hours a year, or
-          just over 10 full days. In waking time, roughly 15 days per year in the kitchen. Over
-          an adult lifetime of 60 years, starting around age 18, the total comes to 14,580 hours.
-          In waking years that is just under two and a half years of conscious life spent
-          preparing food. Add cleanup and the number grows by another 30 to 40 percent.
-          The shopping behind it is counted separately, and trips to{" "}
+          At 43 minutes a day the total is 259 hours a year, or almost 11 full days. In
+          waking time that is roughly 16 days a year in the kitchen. Over an adult lifetime
+          of 60 years, starting around age 18, it comes to about 15,500 hours, which is 2.7
+          years of conscious life spent preparing food and clearing up after it. The
+          shopping behind it is counted separately, and trips to{" "}
           <Link
             to="/journal/how-much-time-do-you-spend-grocery-shopping"
             className="underline underline-offset-2 hover:text-muted-foreground transition"
@@ -137,13 +135,13 @@ function Article() {
         </p>
 
         <p>
-          It is also one of the most variable categories by household. A single person eating
-          simply might spend 20 minutes a day cooking. A parent preparing meals for a family
-          might spend two hours. The lifetime gap between those two figures is significant:
-          the 20-minute cook accumulates about 730 hours per decade, while the two-hour cook
-          accumulates over 7,000. Over 30 years that is the difference between one year and
-          ten years of waking time. The same activity, the same category, a tenfold difference
-          in time cost depending on circumstance.
+          It is also one of the most variable categories by household. A single person
+          eating simply might spend 20 minutes a day cooking, and a parent preparing meals
+          for a family might spend two hours. The lifetime gap between those two figures is
+          significant: the 20-minute cook accumulates about 1,200 hours per decade, while
+          the two-hour cook accumulates 7,300. Over 30 years that is the difference between
+          seven and a half months of waking time and three and three-quarter years, a
+          sixfold gap for the same activity.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -151,32 +149,41 @@ function Article() {
         </h2>
 
         <p>
-          Time spent cooking has been declining steadily since the 1960s. The American Time Use
-          Survey shows a clear downward trend over decades, driven by the growth of processed
-          food, meal delivery, and the gradual erosion of cooking as a daily expectation
-          particularly among younger adults. The average 25-year-old today spends significantly
-          less time cooking than their counterpart did in 1980.
+          Time spent cooking fell for decades and has since started to climb. A 2013 study
+          in Nutrition Journal, which compared American time-use surveys from 1965 to 2008,
+          found that time spent preparing food had dropped in every income group. Later
+          surveys point the other way. The US Department of Agriculture put food
+          preparation, without cleanup, at 23.4 minutes a day in 2004 to 2007 and 27.5 in
+          2014 to 2017, and the American Time Use Survey has preparation and cleanup
+          together going from 40 minutes in 2024 to 43 in 2025.
         </p>
 
         <p>
-          Whether that is a gain or a loss depends entirely on what the recovered time goes toward.
-          Time not spent cooking does not disappear. It gets reallocated to something else. The
-          question worth asking is not whether convenience food saves time, because it clearly
-          does, but whether the hours that cooking used to occupy are being spent on something
-          that matters more to the person spending them. For some people the answer is yes.
-          For a large number, the time went to the phone.
+          Most of the new cooks are men. On an average day in 2003, 35 percent of men and 66
+          percent of women did some food preparation or cleanup. By 2025 it was 58 percent
+          of men and 72 percent of women.
         </p>
 
         <p className="text-muted-foreground">
-          Two and a half years in the kitchen is not a problem or a virtue. It is just the number.
-          What you make of it depends on what cooking means to you.
+          Forty-three minutes a day comes to 259 hours a year in the kitchen, and to 2.7
+          waking years over an adult life of 60.
         </p>
       </div>
 
       <FAQSection
         faqs={[
-          { q: "How long does the average person spend cooking each day?", a: "Around 37 to 40 minutes in most Western countries, based on time-use survey data. That includes prep, cooking, and cleaning up. It has been declining for decades, from 60-plus minutes per day in the same surveys in the 1960s, partly because of convenience food and partly because fewer households eat meals that require extended preparation." },
-          { q: "Is cooking at home actually faster than ordering delivery?", a: "Often yes, once you factor in the full time. Cooking a meal takes 30 to 45 minutes. Ordering delivery takes 5 minutes to place and 30 to 50 minutes to arrive. The actual time saved by not cooking is usually smaller than it feels, and the cost difference is significant: restaurant and delivery meals typically cost three to four times what the ingredients cost for the same dish." }
+          {
+            q: "How long does the average person spend cooking each day?",
+            a: "About 43 minutes in the United States in 2025, according to the American Time Use Survey, counting both preparation and cleanup and including people who did not cook that day. Those who did spent an hour and five minutes on it. The average was 40 minutes in 2024. In the UK, the Office for National Statistics put making food and drinks at 46 minutes a day in the autumn of 2023.",
+          },
+          {
+            q: "How many years of your life do you spend cooking?",
+            a: "About 2.7 waking years over 60 adult years, at the US average of 43 minutes a day, which adds up to about 15,500 hours. At the averages for each sex in the same survey it is 1.9 waking years for a man, at 31 minutes a day, and 3.4 for a woman, at 55. Food shopping comes on top of that.",
+          },
+          {
+            q: "Do people cook less than they used to?",
+            a: "Less than in the 1960s, but more than twenty years ago. A 2013 study found that the time Americans spent preparing food fell between 1965 and 2008 in every income group. Since the American Time Use Survey began in 2003, the share of men who cook or clean up on a given day has risen from 35 to 58 percent, and the share of women from 66 to 72.",
+          },
         ]}
       />
 

@@ -20,7 +20,7 @@ function ArticleFigure() {
       answer={{
         value: "692,040",
         unit: "hours",
-        text: "in a 79-year life. Between 150,000 and 175,000 of them are genuinely yours.",
+        text: "in a 79-year life. About 114,000 of them are free time.",
       }}
     >
       <FigureCard>
@@ -45,10 +45,10 @@ function ArticleFigure() {
               minus: "minus about 105,000 waking hours of childhood",
             },
             {
-              value: 162500,
-              display: "150,000–175,000",
-              label: "discretionary, about seven hours a day",
-              minus: "minus work, upkeep and the friction of daily life",
+              value: 114000,
+              display: "114,000",
+              label: "hours of free time, about five a day",
+              minus: "minus work, housework, meals, care and the rest",
               accent: true,
             },
           ]}
@@ -59,16 +59,11 @@ function ArticleFigure() {
           num="03"
           title="Adult waking hours, by use"
           rows={[
-            { label: "Work, ages 22 to 65", value: 80000, display: "80,000" },
-            { label: "Upkeep, hygiene and errands", value: 45000, display: "≈45,000" },
-            {
-              label: "Genuinely discretionary",
-              value: 162500,
-              display: "150,000–175,000",
-              accent: true,
-            },
+            { label: "Work, ages 22 to 65", value: 80000, display: "≈80,000" },
+            { label: "Housework, meals and shopping", value: 87000, display: "≈87,000" },
+            { label: "Free time", value: 114000, display: "≈114,000", accent: true },
           ]}
-          text="Screen time averages six to seven hours a day (Nielsen), nearly the whole free budget."
+          text="Free time and housework at the daily rates in the 2025 American Time Use Survey. Television takes half of the free time."
         />
       </FigureCard>
     </FigurePanel>
@@ -80,12 +75,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How many hours are in a lifetime, and how many are left?"
-        description="A 79-year life holds 692,040 hours: about 461,000 awake and 150,000 to 175,000 genuinely free. Enter your birth year to see how many you have left."
+        description="A 79-year life holds 692,040 hours: about 461,000 awake and 114,000 of free time. Enter your birth year to see how many you have left."
         ogType="article"
       />
       <ArticleSchema
         title="How many hours are in a lifetime?"
-        description="A 79-year life holds 692,040 hours: about 461,000 awake and 150,000 to 175,000 genuinely free. Enter your birth year to see how many you have left."
+        description="A 79-year life holds 692,040 hours: about 461,000 awake and 114,000 of free time. Enter your birth year to see how many you have left."
         datePublished="2026-06-10"
         dateModified="2026-12-29"
         slug="how-many-hours-are-in-a-lifetime"
@@ -117,13 +112,14 @@ function Article() {
       <ArticleFigure />
 
       <AnswerBlock>
-        A human life of 79 years contains about 692,040 hours in total. Subtract sleep and roughly 461,000 waking hours remain. After childhood, work, and daily maintenance, the genuinely discretionary portion falls to somewhere between 150,000 and 175,000 hours, or about seven hours a day across an adult life.
+        A human life of 79 years contains about 692,040 hours in total. Subtract sleep and roughly 461,000 waking hours remain. Free time, as the American Time Use Survey measures it, adds up to about 114,000 hours between the ages of 18 and 79, or about five hours a day.
       </AnswerBlock>
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The arithmetic starts with life expectancy. In the United States, average
-          life expectancy sits at around 79 years. Multiply that by 365 days and
+          The arithmetic starts with life expectancy. In the United States it was
+          79.3 years in 2025, according to the National Center for Health
+          Statistics. Multiply 79 years by 365 days and
           24 hours and the gross total is 692,040 hours. That is the number that
           appears on the top line, the full allocation a statistically average
           American life contains. Most people, when they first encounter it, find it
@@ -134,7 +130,7 @@ function Article() {
         <p>
           Sleep comes off first. At eight hours a night, you lose one third of
           everything. Over 79 years that is around 230,680 hours, or roughly 26
-          waking years, spent unconscious. What remains is approximately 461,000
+          calendar years, spent unconscious. What remains is approximately 461,000
           waking hours across an entire lifetime. That is the real budget: not
           692,000, but 461,000. Every decision about how you spend your time is a
           decision about how to allocate a portion of those 461,000 hours.
@@ -155,7 +151,7 @@ function Article() {
         </p>
 
         <p>
-          Work takes the largest share. A standard full-time career running from 22 to
+          Work comes off next. A standard full-time career running from 22 to
           65, at 40 hours per week across 48 working weeks per year, consumes around
           80,000 hours. That is roughly 22 percent of your adult waking hours handed
           to employment before accounting for commuting, thinking about work outside
@@ -164,19 +160,20 @@ function Article() {
         </p>
 
         <p>
-          Essential maintenance fills most of what is left. Cooking, eating, cleaning,
-          errands, and the general administration of a household consume somewhere
-          between one and two hours per day across a lifetime. At 90 minutes per day
-          for 61 adult years, the total is around 33,000 hours. Add personal hygiene,{" "}
+          Essential maintenance takes a little more than work does. In the American Time Use
+          Survey for 2025, housework comes to 2 hours a day averaged over everyone, cooking
+          included, eating to 1.2 and shopping to 0.7, with the travel for each counted in.
+          Over 61 adult years those three add up to about 87,000 hours, before washing and
+          dressing, caring for children,{" "}
           <Link
             to="/journal/how-much-time-do-you-spend-waiting-at-the-doctor"
             className="underline underline-offset-2 hover:text-muted-foreground transition"
           >
             medical appointments
-          </Link>, and the ambient friction of daily life and you are
-          looking at another 10,000 to 15,000 hours. These are not wasted hours exactly,
-          since they are the cost of being a functioning person, but they are not discretionary.
-          This journal&apos;s{" "}
+          </Link>{" "}
+          and everything else that keeps a household and a body running. These are not
+          wasted hours exactly, since they are the cost of being a functioning person, but
+          they are not free ones either. This journal&apos;s{" "}
           <Link
             to="/journal/what-percentage-of-your-life-do-you-spend-on-everything"
             className="underline underline-offset-2 hover:text-muted-foreground transition"
@@ -191,18 +188,16 @@ function Article() {
         </h2>
 
         <p>
-          After work, sleep, childhood, and essential maintenance, the remaining
-          discretionary time in an average adult life is somewhere in the range of
-          150,000 to 175,000 hours. That is the portion that goes to everything else:
-          relationships, leisure, learning, travel, creative work, screen time, and
-          whatever you consider personally meaningful. It sounds like a lot. It is
-          roughly 26 to 30 waking years across an entire adult life, or about
-          seven hours a day from 18 to 79.
+          The same survey measures the remainder directly. Leisure, which it counts as
+          television, reading, games, exercise, seeing people and simply relaxing, took
+          5.2 hours a day in 2025 across Americans aged 15 and over. It is shortest at 35
+          to 44, at 3.9 hours a day, and longest past 75, at 7.4. Added up age by age from
+          18 to 79 it comes to about 114,000 hours, which is 19.5 waking years, or a
+          little over five hours a day.
         </p>
 
         <p>
-          The reason this number matters is that most people spend it without tracking
-          it.{" "}
+          Half of that time goes to a single activity.{" "}
           <Link
             to="/journal/how-much-of-your-life-do-you-spend-watching-tv"
             className="underline underline-offset-2 hover:text-muted-foreground transition"
@@ -217,17 +212,22 @@ function Article() {
           >
             a phone
           </Link>{" "}
-          takes about four. The two overlap, but between them they can fill nearly the
-          whole discretionary budget of about seven hours a day, which leaves very little
-          of a free day for anything that does not happen on a screen.
+          takes about four, some of them in front of the television and some at work or on
+          the way there. In the same survey, socialising in person takes 35 minutes a day
+          and{" "}
+          <Link
+            to="/journal/how-much-time-do-you-spend-reading-books"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            reading
+          </Link>{" "}
+          takes 16.
         </p>
 
         <p className="text-muted-foreground">
-          692,040 hours is the number a statistician would give you. 461,000 is what
-          you actually get after sleep. Somewhere between 150,000 and 175,000 is what
-          you have left after the hours that were never really yours to spend freely.
-          The question worth sitting with is not how large the total is, but how much
-          of that last number you have actually directed toward something you chose.
+          A life of 79 years holds 692,040 hours, and about 461,000 of them are spent
+          awake. After childhood, work and the running of a household, free time comes to
+          about 114,000.
         </p>
       </div>
 
@@ -239,7 +239,7 @@ function Article() {
           },
           {
             q: "How many hours of free time does the average person have in a lifetime?",
-            a: "After accounting for sleep, work, childhood, and daily maintenance tasks like cooking and errands, the remaining discretionary time in an average adult life sits somewhere between 150,000 and 175,000 hours. That works out to roughly seven hours per day across a 61-year adult lifespan. Television takes 2.6 hours a day on average and a phone about four, so for a large share of people the genuinely free time, meaning time not committed to obligation or passive consumption, is considerably smaller than that figure suggests."
+            a: "About 114,000 hours between the ages of 18 and 79, or 19.5 waking years. The American Time Use Survey put leisure at 5.2 hours a day in 2025, averaged over weekdays and weekends, from 3.9 hours at ages 35 to 44 to 7.4 at 75 and over. Television takes 2.6 of those hours, which is half of all free time."
           },
         ]}
       />

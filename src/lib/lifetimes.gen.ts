@@ -141,6 +141,15 @@ export const LIFETIMES: Lifetime[] = [
     "share": 6.2
   },
   {
+    "slug": "how-much-of-your-life-do-you-spend-driving",
+    "title": "How much time do you spend driving in a lifetime?",
+    "hoursPerDay": 0.99,
+    "years": 3.7,
+    "span": 60,
+    "sleep": false,
+    "share": 4.7
+  },
+  {
     "slug": "how-much-time-do-you-spend-getting-ready",
     "title": "How long does it take to get ready in the morning?",
     "hoursPerDay": 0.75,
@@ -148,15 +157,6 @@ export const LIFETIMES: Lifetime[] = [
     "span": 79,
     "sleep": false,
     "share": 4.7
-  },
-  {
-    "slug": "how-much-of-your-life-do-you-spend-driving",
-    "title": "How much time do you spend driving in a lifetime?",
-    "hoursPerDay": 0.85,
-    "years": 3.2,
-    "span": 60,
-    "sleep": false,
-    "share": 4.1
   },
   {
     "slug": "how-much-time-does-the-average-person-spend-on-spotify",
@@ -204,6 +204,24 @@ export const LIFETIMES: Lifetime[] = [
     "share": 3.5
   },
   {
+    "slug": "how-much-of-your-life-do-you-spend-cooking",
+    "title": "How much of your life do you spend cooking?",
+    "hoursPerDay": 0.71,
+    "years": 2.7,
+    "span": 60,
+    "sleep": false,
+    "share": 3.4
+  },
+  {
+    "slug": "how-much-time-do-you-spend-with-your-friends",
+    "title": "How much time do you spend with friends in a lifetime?",
+    "hoursPerDay": 0.72,
+    "years": 2.7,
+    "span": 60,
+    "sleep": false,
+    "share": 3.4
+  },
+  {
     "slug": "how-much-of-your-life-do-you-spend-in-school",
     "title": "How many hours do you spend in school in a lifetime?",
     "hoursPerDay": 3.21,
@@ -211,15 +229,6 @@ export const LIFETIMES: Lifetime[] = [
     "span": 13,
     "sleep": false,
     "share": 3.3
-  },
-  {
-    "slug": "how-much-of-your-life-do-you-spend-cooking",
-    "title": "How much of your life do you spend cooking?",
-    "hoursPerDay": 0.67,
-    "years": 2.5,
-    "span": 60,
-    "sleep": false,
-    "share": 3.2
   },
   {
     "slug": "how-much-of-your-life-do-you-spend-playing-video-games",
@@ -236,24 +245,6 @@ export const LIFETIMES: Lifetime[] = [
     "hoursPerDay": 1,
     "years": 2.5,
     "span": 40,
-    "sleep": false,
-    "share": 3.2
-  },
-  {
-    "slug": "how-much-time-do-you-spend-texting",
-    "title": "How much time do people spend texting each day?",
-    "hoursPerDay": 0.67,
-    "years": 2.5,
-    "span": 60,
-    "sleep": false,
-    "share": 3.2
-  },
-  {
-    "slug": "how-much-time-do-you-spend-with-your-friends",
-    "title": "How much time do you spend with friends in a lifetime?",
-    "hoursPerDay": 0.67,
-    "years": 2.5,
-    "span": 60,
     "sleep": false,
     "share": 3.2
   },
@@ -285,6 +276,15 @@ export const LIFETIMES: Lifetime[] = [
     "share": 2.4
   },
   {
+    "slug": "how-much-time-do-you-spend-texting",
+    "title": "How much time do people spend texting each day?",
+    "hoursPerDay": 0.42,
+    "years": 1.6,
+    "span": 60,
+    "sleep": false,
+    "share": 2
+  },
+  {
     "slug": "how-much-time-do-you-spend-watching-sports",
     "title": "How much time do you spend watching sports?",
     "hoursPerDay": 0.5,
@@ -314,20 +314,20 @@ export const LIFETIMES: Lifetime[] = [
   {
     "slug": "how-much-of-your-life-do-you-spend-exercising",
     "title": "How much of your life do you spend exercising?",
-    "hoursPerDay": 0.28,
-    "years": 1.1,
+    "hoursPerDay": 0.33,
+    "years": 1.25,
     "span": 60,
     "sleep": false,
-    "share": 1.4
+    "share": 1.6
   },
   {
     "slug": "how-much-time-do-you-spend-reading-books",
     "title": "How much time do you spend reading books in a lifetime?",
-    "hoursPerDay": 0.28,
-    "years": 1.1,
+    "hoursPerDay": 0.27,
+    "years": 1,
     "span": 60,
     "sleep": false,
-    "share": 1.4
+    "share": 1.3
   },
   {
     "slug": "how-much-of-your-life-do-you-spend-on-instagram",

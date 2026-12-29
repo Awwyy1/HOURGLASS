@@ -49,12 +49,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on Twitter / X?"
-        description="Active users spend around 30 minutes a day on Twitter / X. Over a decade that adds up to about 114 waking days spent reading posts that mostly disappear within hours."
+        description="Active users spend about 30 minutes a day on Twitter / X, or 182 hours a year. Over a decade that adds up to 114 waking days of reading posts."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on Twitter / X?"
-        description="Active users spend around 30 minutes a day on Twitter / X. Over a decade that adds up to about 114 waking days spent reading posts that mostly disappear within hours."
+        description="Active users spend about 30 minutes a day on Twitter / X, or 182 hours a year. Over a decade that adds up to 114 waking days of reading posts."
         datePublished="2026-06-15"
         dateModified="2026-11-20"
         slug="how-much-time-do-you-spend-on-twitter-x"

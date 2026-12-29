@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend sitting?"
-        description="The average adult sits for around nine hours of every waking day. Over an adult lifetime that comes to more than 30 waking years spent in a chair, and the health research on that posture has grown hard to ignore."
+        description="The average adult sits for about nine hours of every waking day: 3,285 hours a year, and about 33 waking years over an adult life. Work out your own."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend sitting?"
-        description="The average adult sits for around nine hours of every waking day. Over an adult lifetime that comes to more than 30 waking years spent in a chair, and the health research on that posture has grown hard to ignore."
+        description="The average adult sits for about nine hours of every waking day: 3,285 hours a year, and about 33 waking years over an adult life. Work out your own."
         datePublished="2026-07-21"
         slug="how-much-of-your-life-do-you-spend-sitting"
       />

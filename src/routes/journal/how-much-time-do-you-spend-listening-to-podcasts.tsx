@@ -48,12 +48,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend listening to podcasts?"
-        description="Weekly podcast listeners average around eight hours a week, which comes to nearly three waking years over an adult life. The medium is unusual because most of those hours were not taken from anything else."
+        description="Weekly podcast listeners average about eight hours a week, or 416 hours a year. Over 40 years of listening that comes to nearly three waking years."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend listening to podcasts?"
-        description="Weekly podcast listeners average around eight hours a week, which comes to nearly three waking years over an adult life. The medium is unusual because most of those hours were not taken from anything else."
+        description="Weekly podcast listeners average about eight hours a week, or 416 hours a year. Over 40 years of listening that comes to nearly three waking years."
         datePublished="2026-08-18"
         dateModified="2026-11-30"
         slug="how-much-time-do-you-spend-listening-to-podcasts"

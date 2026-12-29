@@ -121,7 +121,7 @@ function Article() {
           A round trip of about 100 minutes on each of 240 working days comes to 400 hours a year,
           nearly 17 full days. Over a 40-year career that is 16,000 hours, about 1,000 waking days
           or 2.7 waking years, against the 8,800 hours this journal finds for the average American
-          commute, which rests on the Census Bureau&apos;s 2019 figure of 27.6 minutes each way. The
+          commute, which rests on the Census Bureau&apos;s 2025 figure of 27.4 minutes each way. The
           survey asks only about the journey to work, so the figure assumes the trip home takes as
           long and leaves out every trip that is not to or from work.
         </p>

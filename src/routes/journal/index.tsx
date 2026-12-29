@@ -213,9 +213,9 @@ const articles: Article[] = [
     topic: "People & culture",
     title: "How much time do you spend with your friends?",
     date: "2026-08-08",
-    readingTime: "3 min",
+    readingTime: "4 min",
     excerpt:
-      "The American Time Use Survey shows time with friends falling from over two hours a day in the late teens to 20 or 30 minutes by the late thirties. Over 60 adult years that comes to about 2.5 waking years, against roughly 200 hours to make one close friend.",
+      "The American Time Use Survey has time with friends falling from 117 minutes a day at 18 to about half an hour from the mid thirties on. Over 60 adult years that comes to 2.7 waking years, 39 percent of it before 30, against more than 200 hours to make one close friend.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-in-school",
@@ -231,9 +231,9 @@ const articles: Article[] = [
     topic: "Getting around",
     title: "How much of your life do you spend driving?",
     date: "2026-08-02",
-    readingTime: "3 min",
+    readingTime: "4 min",
     excerpt:
-      "The AAA Foundation found the average American driver spends about 51 minutes a day behind the wheel across all trips rather than the commute alone. Over 60 driving years that is more than three waking years, and it is the only large total here with a plausible expiry date.",
+      "The AAA Foundation's 2025 survey puts the average American driver at 59 minutes a day behind the wheel, across all trips rather than the commute alone. Over 60 driving years that is 3.7 waking years and about 626,000 miles.",
   },
   {
     slug: "how-much-time-do-you-have-left-with-your-parents",
@@ -260,7 +260,7 @@ const articles: Article[] = [
     date: "2026-07-24",
     readingTime: "3 min",
     excerpt:
-      "The Bureau of Labor Statistics puts eating and drinking as a main activity at about 67 minutes a day for the average American. Over a 79-year life that is roughly 32,200 hours, or about 2,000 waking days, and in France the daily figure is more than double.",
+      "The American Time Use Survey puts eating and drinking as a main activity at about 67 minutes a day for the average American. Over a 79-year life that is roughly 32,200 hours, or about 2,000 waking days, and in France the daily figure is about twice as long.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-sitting",
@@ -296,7 +296,7 @@ const articles: Article[] = [
     date: "2026-07-13",
     readingTime: "3 min",
     excerpt:
-      "The Bureau of Labor Statistics puts household activities at around two hours a day for the average American. Over a 60-year adult life that is about seven and a half waking years, and the gap between how much men and women spend on it has narrowed but not closed.",
+      "The Bureau of Labor Statistics puts household activities, cooking included, at two hours a day for the average American. Over a 60-year adult life that is seven and a half waking years, and women still spend 48 minutes a day more on it than men.",
   },
   {
     slug: "how-many-days-are-in-a-lifetime",
@@ -305,16 +305,16 @@ const articles: Article[] = [
     date: "2026-07-10",
     readingTime: "3 min",
     excerpt:
-      "At a US life expectancy of 79 years, a life contains about 28,900 days and roughly 4,100 Saturdays. Sleep takes the equivalent of 9,600 days, leaving about 19,300 awake, of which 9,000 to 10,000 are genuinely yours to direct.",
+      "At a US life expectancy of 79 years, a life contains about 28,900 days and roughly 4,100 Saturdays. Sleep takes the equivalent of 9,600 days, leaving about 19,300 awake, and free time between 18 and 79 adds up to about 4,750.",
   },
   {
     slug: "how-much-time-do-you-spend-texting",
     topic: "Screens",
     title: "How much time do you spend texting?",
     date: "2026-07-08",
-    readingTime: "3 min",
+    readingTime: "4 min",
     excerpt:
-      "Text Request puts the average American at around 94 texts sent and received a day. At 20 to 30 seconds per message, that is about 40 minutes daily, or two and a half waking years over a 60-year adult life, before counting the cost of interruptions.",
+      "eMarketer puts messaging apps at 25 minutes a day in the United States, or 1.6 waking years over a 60-year adult life. WhatsApp users worldwide average just over an hour, and the 94 texts a day repeated on statistics pages has no survey behind it that this journal could find.",
   },
   {
     slug: "how-much-time-do-you-spend-getting-ready",
@@ -341,7 +341,7 @@ const articles: Article[] = [
     date: "2026-06-27",
     readingTime: "3 min",
     excerpt:
-      "The Bureau of Labor Statistics puts Americans at 17 minutes of sports and exercise a day. Over 60 adult years that is about 6,200 hours, or 388 waking days, a small fraction of what goes to television.",
+      "The Bureau of Labor Statistics puts Americans at 20 minutes of sports and exercise a day in 2025. Over 60 adult years that is 7,300 hours, or 456 waking days, about an eighth of what goes to television.",
   },
   {
     slug: "how-much-time-do-you-spend-waiting",
@@ -386,7 +386,7 @@ const articles: Article[] = [
     date: "2026-06-17",
     readingTime: "3 min",
     excerpt:
-      "The Bureau of Labor Statistics found Americans spend an average of 17 minutes a day reading for pleasure. Over 60 years of adult life that adds up to 6,205 hours, or 388 waking days, against about 3.7 waking years for someone who reads an hour a day.",
+      "The Bureau of Labor Statistics found Americans spent an average of 16 minutes a day reading for pleasure in 2025. Over 60 years of adult life that adds up to 5,840 hours, exactly one waking year, against 3.75 for someone who reads an hour a day.",
   },
   {
     slug: "how-much-time-do-you-spend-on-twitter-x",
@@ -413,7 +413,7 @@ const articles: Article[] = [
     date: "2026-06-10",
     readingTime: "3 min",
     excerpt:
-      "A 79-year life, about the US average, holds 692,040 hours, of which roughly 461,000 remain once sleep is taken out. After childhood, work and daily maintenance, the discretionary portion falls to between 150,000 and 175,000 hours, or about seven hours a day from 18 to 79.",
+      "A 79-year life, about the US average, holds 692,040 hours, of which roughly 461,000 remain once sleep is taken out. Free time, as the American Time Use Survey measures it, adds up to about 114,000 hours between 18 and 79, or about five hours a day.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-playing-video-games",
@@ -467,7 +467,7 @@ const articles: Article[] = [
     date: "2026-05-12",
     readingTime: "3 min",
     excerpt:
-      "The US Census puts the average one-way commute at 27.6 minutes, which at five round trips a week for 48 weeks comes to 220 hours a year. Over a 40-year career that is 8,800 hours, or one and a half waking years spent in transit.",
+      "The US Census puts the average one-way commute at 27.4 minutes in 2025, which at five round trips a week for 48 weeks comes to 220 hours a year. Over a 40-year career that is 8,800 hours, or one and a half waking years spent in transit.",
   },
   {
     slug: "how-much-of-your-life-do-you-spend-reading-news",
@@ -494,7 +494,7 @@ const articles: Article[] = [
     date: "2026-04-30",
     readingTime: "3 min",
     excerpt:
-      "The American Time Use Survey puts Americans at about 37 minutes a day cooking, and the UK's Office for National Statistics finds 41. At 40 minutes a day over 60 adult years that comes to 14,580 hours, or about two and a half waking years in the kitchen.",
+      "The American Time Use Survey puts Americans at 43 minutes a day of cooking and cleaning up in 2025, against 40 the year before. Over 60 adult years that comes to about 15,500 hours, or 2.7 waking years in the kitchen.",
   },
   {
     slug: "how-much-time-does-the-average-person-spend-on-email",
@@ -850,7 +850,7 @@ function Journal() {
     <div className="jx mx-auto max-w-6xl px-6 pb-4 pt-6">
       <PageSEO
         title="Journal — how much time habits actually cost"
-        description="A running series that takes one habit at a time — phone use, sleep, work, commuting, social media — and runs the lifetime math. Real sources, waking-year totals, and what the numbers actually mean."
+        description="One habit at a time, from phones and sleep to work and social media, with the lifetime math done: named sources, waking-year totals and what they mean."
       />
 
       <header ref={headerRef} className={`jx-hd${stuck ? " jx-stuck" : ""}`}>

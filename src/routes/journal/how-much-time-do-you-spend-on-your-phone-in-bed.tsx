@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on your phone in bed?"
-        description="Most adults spend between thirty and sixty minutes on a phone after getting into bed. Over a lifetime that is nearly three waking years, and it is the only category in this journal that charges you twice for the same hour."
+        description="Most adults spend 30 to 60 minutes on a phone after getting into bed. At 45 minutes a night that is 274 hours a year and 2.8 waking years over a lifetime."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on your phone in bed?"
-        description="Most adults spend between thirty and sixty minutes on a phone after getting into bed. Over a lifetime that is nearly three waking years, and it is the only category in this journal that charges you twice for the same hour."
+        description="Most adults spend 30 to 60 minutes on a phone after getting into bed. At 45 minutes a night that is 274 hours a year and 2.8 waking years over a lifetime."
         datePublished="2026-08-20"
         dateModified="2026-12-29"
         slug="how-much-time-do-you-spend-on-your-phone-in-bed"
@@ -118,7 +118,7 @@ function Article() {
           >
             total phone use
           </Link>{" "}
-          and comparable to the lifetime figure for eating. The reason it
+          and at about half the lifetime figure for eating. The reason it
           deserves separating out is that the hour does not stay a single hour.
         </p>
 

@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on video calls?"
-        description="Remote and hybrid workers average two to three hours a day on video calls, which comes to several waking years over a career. It is the newest large category here, and the only one with a fatigue mechanism named after the software."
+        description="Remote and hybrid workers spend two to three hours a day on video calls. At two and a half, that is 575 hours a year and three waking years over a career."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on video calls?"
-        description="Remote and hybrid workers average two to three hours a day on video calls, which comes to several waking years over a career. It is the newest large category here, and the only one with a fatigue mechanism named after the software."
+        description="Remote and hybrid workers spend two to three hours a day on video calls. At two and a half, that is 575 hours a year and three waking years over a career."
         datePublished="2026-08-19"
         slug="how-much-time-do-you-spend-on-video-calls"
       />

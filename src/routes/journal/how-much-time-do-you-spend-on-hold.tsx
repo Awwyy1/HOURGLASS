@@ -14,7 +14,7 @@ export const Route = createFileRoute("/journal/how-much-time-do-you-spend-on-hol
 
 const TITLE = "How much time do you spend on hold in a lifetime?";
 const DESCRIPTION =
-  "Call data put the average American adult at about 3.6 hours a year on hold, roughly 14 waking days over an adult life. The popular 43 days comes from a 2013 poll.";
+  "Call data puts the average American at about 3.6 hours a year on hold, or 14 waking days over an adult life. The popular 43 days comes from a 2013 poll.";
 
 function ArticleFigure() {
   return (

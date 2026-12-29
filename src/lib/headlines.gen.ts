@@ -21,7 +21,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking years"
   },
   "how-much-of-your-life-do-you-spend-cooking": {
-    "value": "≈2.5",
+    "value": "≈2.7",
     "unit": "waking years"
   },
   "how-much-of-your-life-do-you-spend-dreaming": {
@@ -29,7 +29,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "years in REM sleep"
   },
   "how-much-of-your-life-do-you-spend-driving": {
-    "value": "≈3",
+    "value": "≈3.7",
     "unit": "waking years"
   },
   "how-much-of-your-life-do-you-spend-eating": {
@@ -37,7 +37,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking days"
   },
   "how-much-of-your-life-do-you-spend-exercising": {
-    "value": "388",
+    "value": "456",
     "unit": "waking days"
   },
   "how-much-of-your-life-do-you-spend-in-meetings": {
@@ -181,8 +181,8 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking years"
   },
   "how-much-time-do-you-spend-reading-books": {
-    "value": "388",
-    "unit": "waking days"
+    "value": "1",
+    "unit": "waking year"
   },
   "how-much-time-do-you-spend-shopping-online": {
     "value": "≈1.3",
@@ -193,7 +193,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking days"
   },
   "how-much-time-do-you-spend-texting": {
-    "value": "≈2.5",
+    "value": "≈1.6",
     "unit": "waking years"
   },
   "how-much-time-do-you-spend-using-ai": {
@@ -213,7 +213,7 @@ export const HEADLINES: Record<string, { value: string; unit: string }> = {
     "unit": "waking years"
   },
   "how-much-time-do-you-spend-with-your-friends": {
-    "value": "≈2.5",
+    "value": "≈2.7",
     "unit": "waking years"
   },
   "how-much-time-does-the-average-person-spend-on-email": {

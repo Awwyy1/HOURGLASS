@@ -45,9 +45,9 @@ const FIGURE: LifeFigureData = {
     title: "Why 67 minutes",
     max: 150,
     marker: 67,
-    ticks: [0, 60, 120, 150],
+    ticks: [0, 50, 100, 150],
     unit: "min",
-    text: "US average 67 min a day as a primary activity (BLS American Time Use Survey). France: well over 2 h.",
+    text: "US average as a main activity: 68.5 min in 2022 and 66.2 in 2023 (USDA). France: 2 h 13 min (OECD).",
   },
 };
 
@@ -63,7 +63,7 @@ function Article() {
         title="How much of your life do you spend eating?"
         description="A little over an hour a day: about 408 hours a year and 5.5 waking years, or 2,000 waking days, over a 79-year life. Set your own time and see yours."
         datePublished="2026-07-24"
-        dateModified="2026-11-20"
+        dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-eating"
       />
       <Breadcrumbs
@@ -97,25 +97,24 @@ function Article() {
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          The Bureau of Labor Statistics American Time Use Survey tracks eating
-          and drinking as a primary activity, meaning the time when eating is the
-          main thing a person is doing rather than something happening alongside
-          work or television. The average American spends around 67 minutes per
-          day in that category. Add the substantial amount of eating that happens
-          as a secondary activity, at a desk or in front of a screen, and the
-          total time with food in hand climbs considerably higher, but the
-          hour-a-day figure for eating as its own act is the cleaner number to
-          build on.
+          The American Time Use Survey tracks eating and drinking as a primary activity,
+          meaning the time when eating is the main thing a person is doing rather than
+          something happening alongside work or television. The US Department of
+          Agriculture, which publishes that part of the survey, put it at 68.5 minutes a day
+          in 2022 and 66.2 in 2023, so 67 is a fair working figure. The 73 minutes that the
+          Bureau of Labor Statistics reports for 2025 include the travel to get to the food.
+          Eating done alongside something else, at a desk or in front of a screen, added
+          another 16 minutes a day in 2023, but the hour-a-day figure for eating as its own
+          act is the cleaner number to build on.
         </p>
 
         <p>
-          At 67 minutes a day across 79 years of life, the total comes to roughly
-          32,200 hours, or about 2,000 waking days. In waking years, that is
-          around five and a half years spent eating and drinking. The figure is
-          comparable to the lifetime total for social media at current averages,
-          and larger than the total most people spend on deliberate exercise,
-          which is a comparison worth sitting with given that one of the three is
-          non-negotiable and the other two are not.
+          At 67 minutes a day across 79 years of life, the total comes to roughly 32,200
+          hours, or about 2,000 waking days. In waking years, that is around five and a half
+          years spent eating and drinking. The figure is smaller than the seven and a half
+          years that social media takes at current averages and more than four times the
+          total for deliberate exercise, and of the three it is the only one that nobody can
+          opt out of.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -123,27 +122,24 @@ function Article() {
         </h2>
 
         <p>
-          The striking thing about eating time is not its size but its direction.
-          Time-use data across several decades shows the hours devoted to eating
-          as a primary, focused activity slowly declining, while eating done
-          alongside something else has grown. The shared, seated meal, which for
-          most of human history was the default way food was consumed, has become
-          one option among several, competing with the desk lunch, the commute
-          snack, and the dinner eaten in front of a screen. The total time near
-          food has not fallen much. What has changed is how much of it counts as
-          a meal in any meaningful sense.
+          The amount has barely moved in twenty years. Eating as a main activity took 67
+          minutes a day in 2004 to 2007, 64 in 2014 to 2017 and 66 in 2023, according to the
+          Department of Agriculture, and eating alongside something else has stayed close to
+          16 minutes since 2014. Who is at the table has changed far more. Working from the
+          same survey, the World Happiness Report for 2025 found that about one American in
+          four ate every meal of the previous day alone in 2023, an increase of 53 percent
+          since 2003. The shared, seated meal now competes with the desk lunch, the commute
+          snack, and the dinner eaten in front of a screen.
         </p>
 
         <p>
-          France remains the standard counterexample. Time-use surveys there
-          consistently find people spending well over two hours a day eating and
-          drinking, more than double the American figure, and a large share of it
-          seated with other people. The difference is not that the French are
-          hungrier. It is that the meal has held its place as an event with a
-          beginning and an end, rather than dissolving into the background of
-          other activity. The same biological need produces very different
-          lifetime numbers depending on whether a culture treats eating as
-          something to get through or something to do.
+          France remains the standard counterexample. The OECD&apos;s comparison of time-use
+          surveys has people there spending 2 hours and 13 minutes a day eating and
+          drinking, about twice the American figure. The meal has held its place as an event
+          with a beginning and an end, rather than dissolving into the background of other
+          activity. The same biological need produces very different lifetime numbers
+          depending on whether a culture treats eating as something to get through or
+          something to do.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -151,23 +147,19 @@ function Article() {
         </h2>
 
         <p>
-          In most of the entries in this journal, spending less time on something
-          reads as a straightforward efficiency, more hours freed for whatever
-          matters more. Eating resists that framing. The research on eating pace
-          and satiety suggests that faster meals are associated with eating more,
-          not less, because the body's fullness signals take time to register.
-          The social research points the same direction: shared meals correlate
-          with a range of outcomes, from family stability to individual wellbeing,
-          that the solo desk lunch does not. The five and a half years are not
-          obviously worth trimming, and may be among the more defensible large
-          totals a life contains.
+          In most of the entries in this journal, spending less time on something reads as a
+          straightforward efficiency, more hours freed for whatever matters more. Eating
+          resists that framing. A 2014 review of 22 studies in the American Journal of
+          Clinical Nutrition found that people eat less when they eat more slowly. The World
+          Happiness Report found that sharing meals goes with higher wellbeing about as
+          strongly as income does, although its authors could not say which causes which.
+          The five and a half years are not obviously worth trimming, and may be among the
+          more defensible large totals a life contains.
         </p>
 
         <p className="text-muted-foreground">
-          Five and a half waking years at the table, give or take, and falling
-          for reasons that are not clearly to anyone's benefit. It is one of the
-          few numbers in this series where the honest advice runs the other way
-          from usual. This is probably not the hour of your day to optimise.
+          Sixty-seven minutes a day comes to 408 hours a year, and to five and a half waking
+          years over a life of 79. At the French rate it would be eleven.
         </p>
       </div>
 
@@ -175,11 +167,11 @@ function Article() {
         faqs={[
           {
             q: "How many hours a day does the average person spend eating?",
-            a: "About 67 minutes for eating and drinking as a primary activity, according to the Bureau of Labor Statistics American Time Use Survey. That figure counts the time when eating is the main thing a person is doing. Once you include eating done alongside work, television, or a commute, the total time with food in hand is meaningfully higher. The primary-activity number has been slowly declining for decades even as the amount of distracted, secondary eating has grown."
+            a: "About 67 minutes for eating and drinking as a main activity, according to the American Time Use Survey: 68.5 minutes in 2022 and 66.2 in 2023. That figure counts the time when eating is the main thing a person is doing. Eating done alongside work, television or something else adds about 16 minutes. The total is close to where it was in 2004 to 2007, when it averaged 67 minutes."
           },
           {
             q: "How many years of your life do you spend eating?",
-            a: "Around five and a half waking years, based on the roughly one hour a day of eating as a focused activity across a 79-year life. The number varies significantly by country and culture: in France, where time-use surveys find people spending well over two hours a day eating and drinking, the lifetime total is roughly double the American figure. Whether that counts as time lost or time well spent depends on how much of it is a shared, unhurried meal rather than food consumed in the gaps of other activity."
+            a: "Around five and a half waking years, based on 67 minutes a day of eating as a focused activity across a 79-year life, or about 32,200 hours. The number varies by country: in France, where the OECD has people eating and drinking for 2 hours and 13 minutes a day, the lifetime total is about eleven waking years."
           },
         ]}
       />

@@ -48,12 +48,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend on Facebook?"
-        description="Facebook has 3 billion monthly active users and the average session runs around 33 minutes a day. Over 15 years of use, the total approaches six months of waking time."
+        description="Active users spend about 33 minutes a day on Facebook, or 201 hours a year. Over 15 years of regular use that comes to about six waking months."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend on Facebook?"
-        description="Facebook has 3 billion monthly active users and the average session runs around 33 minutes a day. Over 15 years of use, the total approaches six months of waking time."
+        description="Active users spend about 33 minutes a day on Facebook, or 201 hours a year. Over 15 years of regular use that comes to about six waking months."
         datePublished="2026-06-20"
         slug="how-much-of-your-life-do-you-spend-on-facebook"
       />

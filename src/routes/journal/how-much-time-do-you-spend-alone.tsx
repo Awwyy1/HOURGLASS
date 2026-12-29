@@ -48,12 +48,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend alone?"
-        description="Americans spend around five and a half waking hours a day alone, and the figure has been climbing for two decades. Over an adult life that comes to roughly twenty waking years, though the data cannot tell you which of them were lonely."
+        description="Americans spend about five and a half waking hours a day alone, and the figure has risen for two decades. Over an adult life it comes to 20 waking years."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend alone?"
-        description="Americans spend around five and a half waking hours a day alone, and the figure has been climbing for two decades. Over an adult life that comes to roughly twenty waking years, though the data cannot tell you which of them were lonely."
+        description="Americans spend about five and a half waking hours a day alone, and the figure has risen for two decades. Over an adult life it comes to 20 waking years."
         datePublished="2026-08-17"
         slug="how-much-time-do-you-spend-alone"
       />

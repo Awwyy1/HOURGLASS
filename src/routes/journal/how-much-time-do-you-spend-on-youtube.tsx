@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on YouTube?"
-        description="Regular users spend around 45 minutes a day on YouTube. Over 40 years that becomes two waking years. The recommendation algorithm drives 70 percent of total watch time."
+        description="Regular users spend about 45 minutes a day on YouTube, or 273 hours a year. Over 40 years that comes to nearly two waking years. Work out your own total."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on YouTube?"
-        description="Regular users spend around 45 minutes a day on YouTube. Over 40 years that becomes two waking years. The recommendation algorithm drives 70 percent of total watch time."
+        description="Regular users spend about 45 minutes a day on YouTube, or 273 hours a year. Over 40 years that comes to nearly two waking years. Work out your own total."
         datePublished="2026-03-13"
         dateModified="2026-12-29"
         slug="how-much-time-do-you-spend-on-youtube"

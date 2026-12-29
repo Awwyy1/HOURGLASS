@@ -57,12 +57,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time do you spend on LinkedIn?"
-        description="LinkedIn has over a billion members but most use it in short bursts — a few minutes a week when employed, hours a day when job hunting. The split between those two groups explains why the averages are so misleading."
+        description="Most members open LinkedIn for 20 to 30 minutes a week, which comes to about 900 hours over a 40-year career. A six-month job search can add 180 more."
         ogType="article"
       />
       <ArticleSchema
         title="How much time do you spend on LinkedIn?"
-        description="LinkedIn has over a billion members but most use it in short bursts — a few minutes a week when employed, hours a day when job hunting. The split between those two groups explains why the averages are so misleading."
+        description="Most members open LinkedIn for 20 to 30 minutes a week, which comes to about 900 hours over a 40-year career. A six-month job search can add 180 more."
         datePublished="2026-05-27"
         dateModified="2026-11-20"
         slug="how-much-time-do-you-spend-on-linkedin"
