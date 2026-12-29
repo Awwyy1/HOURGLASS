@@ -56,12 +56,12 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much of your life do you spend commuting?"
-        description="The US Census puts the average one-way commute at 27.6 minutes. Over a 40-year career the total reaches 8,800 hours, or one and a half waking years spent in transit."
+        description="The US Census puts the average one-way commute at 27.6 minutes. Over a 40-year career that is 8,800 hours, or one and a half waking years in transit."
         ogType="article"
       />
       <ArticleSchema
         title="How much of your life do you spend commuting?"
-        description="The US Census puts the average one-way commute at 27.6 minutes. Over a 40-year career the total reaches 8,800 hours, or one and a half waking years spent in transit."
+        description="The US Census puts the average one-way commute at 27.6 minutes. Over a 40-year career that is 8,800 hours, or one and a half waking years in transit."
         datePublished="2026-05-12"
         dateModified="2026-12-29"
         slug="how-much-of-your-life-do-you-spend-commuting"

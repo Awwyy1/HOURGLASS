@@ -7,20 +7,38 @@ import { birthFromYear, isBirthYear, savedBirth } from "../lib/life";
 /**
  * "How many hours do I have left?" for the hours-in-a-lifetime article.
  * Uses the article's own arithmetic: 79 years × 365 × 24 = 692,040 hours,
- * 16 waking hours a day, and the article's 150,000 to 175,000 genuinely free
- * hours spread over adult life from 18 to 79, about seven a day. Goes inside
- * a FigurePanel, which supplies the accent colour.
+ * 16 waking hours a day, and the leisure time Americans report at each age,
+ * about 114,000 hours from 18 to 79. Goes inside a FigurePanel, which supplies
+ * the accent colour.
  */
 
 const LIFESPAN = 79;
 const TOTAL = LIFESPAN * 365 * 24;
-/** Midpoint of 150,000–175,000 free hours over 61 adult years. */
-const FREE_PER_DAY = 162_500 / (61 * 365);
-const ADULT_FROM = 18;
+/**
+ * Leisure and sports, hours a day by age: American Time Use Survey 2025, Table
+ * 11A. Each rate runs from its age to the next one; adult life starts at 18.
+ */
+const LEISURE: [from: number, hoursPerDay: number][] = [
+  [18, 5.66],
+  [20, 4.67],
+  [25, 4.5],
+  [35, 3.89],
+  [45, 4.3],
+  [55, 5.21],
+  [65, 6.9],
+  [75, 7.39],
+];
 const HOUR = 3_600_000;
 const YEAR_HOURS = 365 * 24;
 
 const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
+
+/** Leisure hours still ahead at a given age, up to 79. */
+const freeAfter = (age: number) =>
+  LEISURE.reduce((sum, [from, rate], i) => {
+    const to = LEISURE[i + 1]?.[0] ?? LIFESPAN;
+    return sum + Math.max(0, to - Math.max(from, age)) * 365 * rate;
+  }, 0);
 
 export function HoursLeftCalculator() {
   const defaultYear = new Date().getFullYear() - 30;
@@ -50,8 +68,7 @@ export function HoursLeftCalculator() {
   );
   const left = TOTAL - lived;
   const wakingLeft = (left * 16) / 24;
-  const adultHoursPassed = Math.max(lived, ADULT_FROM * YEAR_HOURS);
-  const freeLeft = Math.max(0, ((TOTAL - adultHoursPassed) / 24) * FREE_PER_DAY);
+  const freeLeft = freeAfter(lived / YEAR_HOURS);
   const livedShare = (lived / TOTAL) * 100;
 
   return (
@@ -111,8 +128,8 @@ export function HoursLeftCalculator() {
         ))}
       </dl>
       <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-        Waking hours are 16 a day. Free hours spread the article&apos;s 150,000 to 175,000 over
-        adult life, about seven a day.{" "}
+        Waking hours are 16 a day. Free hours use the leisure time Americans report at each age,
+        from 3.9 hours a day at 35 to 44 to 7.4 past 75.{" "}
         <Link
           to="/weeks"
           search={{ born: year }}

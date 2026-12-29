@@ -18,7 +18,7 @@ function ArticleFigure() {
       answer={{
         value: "28,900",
         unit: "days",
-        text: "in a 79-year life, and only about 10,000 of them are yours to direct.",
+        text: "in a 79-year life. Free time adds up to about 4,750 of them.",
       }}
     >
       <FigureCard>
@@ -34,10 +34,10 @@ function ArticleFigure() {
               minus: "minus about 9,600 days of sleep",
             },
             {
-              value: 9500,
-              display: "9,000–10,000",
-              label: "days genuinely yours",
-              minus: "minus childhood, school, work, chores and the rest",
+              value: 4750,
+              display: "4,750",
+              label: "days of free time, 18 to 79",
+              minus: "minus childhood, school, work, housework and the rest",
               accent: true,
             },
           ]}
@@ -51,11 +51,11 @@ function ArticleFigure() {
           marks={[
             { at: 18, top: "6,600", bottom: "age 18" },
             { at: 27, top: "10,000", bottom: "age 27" },
-            { at: 39.5, top: "14,450", bottom: "halfway, 39.5" },
+            { at: 39.5, top: "14,450", bottom: "age 39.5" },
             { at: 55, top: "20,000", bottom: "age 55" },
             { at: 79, top: "28,900", bottom: "age 79" },
           ]}
-          text="Days used by each age. A 79-year life also holds about 4,100 Saturdays."
+          text="Days used by each age, with the halfway mark at 39.5. A 79-year life also holds about 4,100 Saturdays."
         />
       </FigureCard>
     </FigurePanel>
@@ -105,9 +105,9 @@ function Article() {
 
       <div className="text-[17px] leading-[1.85] text-foreground/85 space-y-6">
         <p>
-          Start with the standard figure. US life expectancy sits at around 79
-          years, and 79 years multiplied by 365.25 days comes to roughly 28,900
-          days. That is the entire allocation for a statistically average life:
+          Start with the standard figure. US life expectancy was 79.3 years in
+          2025, according to the National Center for Health Statistics, and 79
+          years multiplied by 365.25 days comes to roughly 28,900 days. That is the entire allocation for a statistically average life:
           every birthday, every commute, every ordinary Tuesday you will ever
           have, all drawn from the same pool of about twenty-nine thousand.
           People tend to expect the number to be in the hundreds of thousands.
@@ -140,13 +140,20 @@ function Article() {
           </Link>. What remains is roughly
           19,300 days of waking time, and that figure still includes childhood,
           school, work, chores, and everything else this journal has been
-          adding up one habit at a time. A full-time career consumes the
-          equivalent of about 5,000 waking days on its own. Commuting, email,
-          and meetings claim their share on top of that. Run the whole
-          subtraction and the genuinely discretionary portion of a life comes
-          to somewhere near 9,000 to 10,000 days, which is close to what the
-          hours-based version of this calculation produces from the other
-          direction.
+          adding up one habit at a time. A full-time career of 80,000 hours
+          takes the equivalent of about 3,300 full days, and housework, meals
+          and shopping another 3,600 over adult life at the rates in the 2025
+          American Time Use Survey. What the same survey counts as leisure,
+          from television and exercise to seeing friends, adds up to about
+          4,750 days between the ages of 18 and 79. That is the same 114,000
+          hours of{" "}
+          <Link
+            to="/journal/how-many-hours-are-in-a-lifetime"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            free time
+          </Link>{" "}
+          that the calculation in hours arrives at.
         </p>
 
         <p>
@@ -166,22 +173,20 @@ function Article() {
 
         <p>
           Years are too large to feel. Nobody experiences a year; they
-          experience today, roughly twenty-nine thousand times. Research on
-          how people reason about time consistently finds that smaller units
-          change behaviour more than large ones. One well-known set of studies
-          found that people asked to think about their remaining life in days
-          rather than years reported more urgency about relationships and
-          long-delayed plans, because a countable number resists the vague
-          sense of endlessness that years permit. A thousand-something
-          Saturdays is a budget. Decades are a fog.
+          experience today, roughly twenty-nine thousand times. In a series of
+          seven studies published in Psychological Science in 2015, Neil Lewis
+          and Daphna Oyserman found that the unit changes what people do with
+          the information. Those told that a child would start college in 6,570
+          days planned to begin saving four times sooner than those told that
+          it was 18 years away, although the two are the same length of time.
+          The authors put the effect down to the future self feeling closer
+          when the distance is counted in days.
         </p>
 
         <p className="text-muted-foreground">
-          About 28,900 days in total. Around 19,300 of them awake, and
-          somewhere near 10,000 genuinely yours to direct. The number is not
-          morbid, and it is not a motivational poster either. It is just the
-          honest size of the thing, and most people go their whole life
-          without ever seeing it written down.
+          A life of 79 years is about 28,900 days, of which the equivalent of
+          19,300 are spent awake. Free time between the ages of 18 and 79 adds
+          up to about 4,750.
         </p>
       </div>
 

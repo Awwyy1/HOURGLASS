@@ -56,13 +56,14 @@ function Article() {
     <article className="article-with-figure mx-auto max-w-2xl px-6 py-24">
       <PageSEO
         title="How much time does the average person spend on social media?"
-        description="The average user now spends about 2 hours and 23 minutes a day on social media across all platforms. Over 50 years of adult use that adds up to roughly seven and a half waking years."
+        description="The average user spends 2 hours and 23 minutes a day on social media. Over 50 years of adult use that adds up to about seven and a half waking years."
         ogType="article"
       />
       <ArticleSchema
         title="How much time does the average person spend on social media?"
-        description="The average user now spends about 2 hours and 23 minutes a day on social media across all platforms. Over 50 years of adult use that adds up to roughly seven and a half waking years."
+        description="The average user spends 2 hours and 23 minutes a day on social media. Over 50 years of adult use that adds up to about seven and a half waking years."
         datePublished="2026-07-15"
+        dateModified="2026-12-29"
         slug="how-much-time-does-the-average-person-spend-on-social-media"
       />
       <Breadcrumbs
@@ -84,8 +85,8 @@ function Article() {
         </h1>
         <p className="mt-6 font-serif text-[17px] leading-relaxed text-muted-foreground">
           This journal has taken the platforms one at a time. This is the
-          article where they all get added together, and the total is the
-          largest number in the series so far.
+          article where they all get added together, and the total comes to
+          seven and a half waking years.
         </p>
       </header>
 
@@ -115,9 +116,8 @@ function Article() {
           days. That is seven and a half waking years given to feeds,
           notifications, stories, and comment threads. For someone at the
           teenage rate, the same 50-year horizon points toward fifteen waking
-          years, which would make social media the single largest voluntary
-          activity in their life, ahead of eating, exercising, reading, and
-          every hobby combined.
+          years, which is more than the average life gives to eating,
+          exercising and reading put together.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -164,14 +164,15 @@ function Article() {
 
         <p>
           The trend line matters as much as the level. In 2013 the global
-          average was about 90 minutes per day. It has risen more or less
-          every year since, through every wave of concern, every screen time
-          feature, and every public conversation about digital wellbeing. The
-          tools built to curb the habit have been running for years now, and
-          the average has not bent. It is worth being honest about what that
-          means: the feeds are winning the design contest against the
-          dashboards, and there is no current reason to expect the line to
-          turn on its own.
+          average was about 90 minutes per day. It rose in most of the years
+          that followed, and at the start of 2023 DataReportal reported more
+          than two and a half hours, the highest figure it had seen. By January
+          2024 the average was down to 2 hours and 23 minutes, much of the drop
+          coming from a change in how the survey is done, and a year later it
+          was 2 hours and 21. The newest reports count online video together
+          with social media, and on that wider measure the time is rising
+          again, by 42 minutes over the past year to 19 hours and 18 minutes a
+          week.
         </p>
 
         <h2 className="pt-8 font-serif text-2xl italic text-foreground">
@@ -190,11 +191,16 @@ function Article() {
         </p>
 
         <p className="text-muted-foreground">
-          Seven and a half waking years at today's average, and the average is
-          still climbing. The individual platforms each felt small enough to
-          keep. The sum is the second largest item in most people's waking
-          life after work, and it is the only one of the two that nobody is
-          paid for.
+          At 2 hours and 23 minutes a day, 50 years of social media take about
+          seven and a half waking years, assembled from platforms that each felt
+          small enough to keep. In this journal's ranking that is less than{" "}
+          <Link
+            to="/journal/how-much-of-your-life-do-you-spend-watching-tv"
+            className="underline underline-offset-2 hover:text-muted-foreground transition"
+          >
+            television
+          </Link>
+          , at 10.4, and more than eating, at 5.5.
         </p>
       </div>
 
@@ -202,11 +208,11 @@ function Article() {
         faqs={[
           {
             q: "How many hours a day does the average person spend on social media?",
-            a: "About 2 hours and 23 minutes across all platforms combined, according to DataReportal's global survey data, with the US average within a few minutes of that. The figure has roughly doubled since 2013. Teenagers report far more: Gallup found US teens averaging 4.8 hours per day, with the heaviest users above seven. Because most of these figures are self-reported and people consistently underestimate their own usage, the true averages are likely somewhat higher."
+            a: "About 2 hours and 23 minutes across all platforms combined, according to DataReportal's global survey data, with the US average within a few minutes of that. That is roughly three quarters of an hour more than in 2014. Teenagers report far more: Gallup found US teens averaging 4.8 hours per day, with the heaviest users above seven. Because most of these figures are self-reported and people consistently underestimate their own usage, the true averages are likely somewhat higher."
           },
           {
             q: "What percentage of a lifetime is spent on social media?",
-            a: "At the current adult average, social media takes about 15 percent of waking free time and roughly 4 to 5 percent of total waking life across 50 years of use, which works out to around seven and a half waking years. For someone using it at the teenage average of nearly five hours a day, the share of waking life climbs toward 10 percent. Those percentages exceed what most people spend on eating, exercising, or reading over the same span."
+            a: "At the current average of 2 hours and 23 minutes, social media takes about 15 percent of waking hours for as long as the habit lasts. Over 50 years of use that is around seven and a half waking years, or 9 percent of all the waking hours in a 79-year life. At the teenage average of nearly five hours a day it would be 15 waking years, or 19 percent. Those percentages exceed what most people spend on eating, exercising, or reading over the same span."
           },
         ]}
       />
